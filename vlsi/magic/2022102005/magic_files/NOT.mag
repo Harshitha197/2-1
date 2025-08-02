@@ -1,0 +1,9 @@
+magic
+tech scmos
+timestamp 1698047077
+<< labels >>
+rlabel metal1 -5 18 -3 19 4 VDD
+rlabel metal1 -8 -4 -7 -2 3 in
+rlabel metal1 13 -4 15 -3 7 out
+rlabel metal1 -2 -19 0 -18 1 gnd
+<< end >>

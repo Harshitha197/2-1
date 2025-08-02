@@ -1,0 +1,65 @@
+*2021102038
+*creating interconnection of elements(Net_List)
+*including file
+.include 22nm_MGK.pm 
+*giving input
+.param SUPPLY = 1 
+*declaring technology node
+.param X = 22n
+.include q4_c.sub
+ *intiating transisor sizing
+ *width of NMOS 
+.param W_N =  {2*X}
+ 
+ *width of PMOS 1
+.param W_P =  {2*X}
+
+ *declaring variable globally 
+ .global in gnd
+
+*creating voltage source
+VDS in gnd 'SUPPLY'
+
+*creating Pulses
+va A gnd pulse 0 1 0ns 50ps 50ps 5ns 10ns
+vb B gnd pulse 0 1 0ns 50ps 50ps 5ns 10ns
+vc C gnd pulse 0 1 0ns 50ps 50ps 5ns 10ns
+vd D gnd pulse 0 1 0ns 50ps 50ps 5ns 10ns
+ve E gnd pulse 0 1 0ns 50ps 50ps 5ns 10ns
+
+xn1 A C 2 in gnd nand
+xn2 C D 1 in gnd nand
+xn3 B 1 3 in gnd nand
+xn4 1 E 5 in gnd nand
+xn5 2 3 4 in gnd nand
+xn6 3 5 6 in gnd nand
+
+*Giving transient analysis
+.tran 1n 120n
+
+*measuring rise time in transient analysis
+.measure tran trise 
++ TRIG v(C) VAL = 'SUPPLY/2' FALL =1
++ TARG v(4) VAL = 'SUPPLY/2' RISE =1 
+
+*measuring fall time in transient analysis
+.measure tran tfall 
++ TRIG v(B) VAL = 'SUPPLY/2' RISE =1 
++ TARG v(4) VAL = 'SUPPLY/2' FALL=1
+
+*measuring delay time in transient analysis
+.measure tran tpd param = '(trise + tfall)/2' goal = 0
+
+*Creating control commands
+.control
+*to run
+run
+
+tran 1n 120n
+
+*to plot the results
+plot v(2) v(2)+3 v(3)+5 v(5)+9 v(4)+11 v(6)+13
+*exit form the progarm
+
+.endc
+.end

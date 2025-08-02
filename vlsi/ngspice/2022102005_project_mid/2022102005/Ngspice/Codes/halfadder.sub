@@ -1,0 +1,6 @@
+.subckt halfadder a b s c vdd gnd
+
+    X1 a b c vdd gnd AND
+    X2 a b s vdd gnd XOR
+    
+.ends halfadder

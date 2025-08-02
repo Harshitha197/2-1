@@ -1,0 +1,301 @@
+timestamp 1669639883
+version 8.3
+tech scmos
+style lambda=1.0(scna20_orb)
+scale 1000 1 100
+resistclasses 26670 59550 23860 19690 27260 2000000 49 26 2505830
+use 4_adder_new 4_adder_new_2 1 0 1623 0 1 1026
+use and_layer and_layer_3 1 0 1351 0 1 834
+use 4_adder_new 4_adder_new_1 1 0 455 0 1 1012
+use and_layer and_layer_2 1 0 123 0 1 837
+use and_layer and_layer_0 1 0 -857 0 1 1006
+use and_layer and_layer_1 1 0 -832 0 1 1157
+use 4_adder_new 4_adder_new_0 1 0 -528 0 1 1070
+node "no2" 0 3040 228 840 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 184 100 0 0
+node "o2" 0 1292 1122 947 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 68 42 0 0
+node "o0" 0 1976 -753 949 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 104 60 0 0
+node "o3" 0 1748 2290 961 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 92 54 0 0
+node "o6" 0 3040 2290 978 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 160 88 0 0
+node "o1" 0 1824 139 1005 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 96 56 0 0
+node "m2_139_1022#" 0 1216 139 1022 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 64 40 0 0
+node "o4" 0 1444 2272 1124 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 76 46 0 0
+node "o5" 0 2356 2271 1136 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 124 70 0 0
+node "m1_1061_1031#" 14 216576 1061 1031 m1 0 0 0 0 0 0 0 0 0 0 0 0 4640 2328 0 0 0 0
+node "o7" 4 30738 2244 1064 m1 0 0 0 0 0 0 0 0 0 0 0 0 654 442 0 0 0 0
+node "m1_10_1034#" 11 161492 10 1034 m1 0 0 0 0 0 0 0 0 0 0 0 0 3468 1742 0 0 0 0
+node "GND" 7 105280 -759 939 m1 0 0 0 0 0 0 0 0 0 0 0 0 2264 1140 0 0 0 0
+node "m1_n913_1081#" 2 22842 -913 1081 m1 0 0 0 0 0 0 0 0 0 0 0 0 544 280 0 0 0 0
+node "VDD" 48 735080 -994 895 m1 0 0 0 0 0 0 0 0 0 0 0 0 15704 7860 0 0 0 0
+node "m1_990_1267#" 7 106220 990 1267 m1 0 0 0 0 0 0 0 0 0 0 0 0 2268 1142 0 0 0 0
+node "m1_79_1304#" 5 69184 79 1304 m1 0 0 0 0 0 0 0 0 0 0 0 0 1472 744 0 0 0 0
+node "A0" 191 4128 1230 832 p 0 0 0 0 32 36 0 0 0 0 0 0 0 0 0 0 0 0
+node "A1" 251 5318 1225 840 p 0 0 0 0 42 46 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_1546_1030#" 86 72569 1546 1030 pc 0 0 0 0 52 34 0 0 0 0 0 0 1519 1012 0 0 0 0
+node "A2" 239 5080 1226 847 p 0 0 0 0 40 44 0 0 0 0 0 0 0 0 0 0 0 0
+node "A3" 239 5080 1226 851 p 0 0 0 0 40 44 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_1455_844#" 3448 70050 1455 844 pc 0 0 0 0 590 588 0 0 0 0 0 0 20 18 0 0 0 0
+node "B3" 131 2938 1384 886 p 0 0 0 0 22 26 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_1456_871#" 3452 92669 1456 871 pc 0 0 0 0 647 616 0 0 0 0 0 0 231 80 640 322 0 0
+node "a_1266_1086#" 3048 113974 1266 1086 pc 0 0 0 0 644 578 0 0 0 0 0 0 970 332 234 122 0 0
+node "a_1189_751#" 13625 293175 1189 751 p 0 0 0 0 2324 2308 0 0 0 0 0 0 385 124 197 98 0 0
+node "a_1397_1252#" 1567 74894 1397 1252 pc 0 0 0 0 342 304 0 0 0 0 0 0 240 106 1668 836 0 0
+node "a_378_1016#" 48 47502 378 1016 pc 0 0 0 0 28 22 0 0 0 0 0 0 1156 774 0 0 0 0
+node "no1" 2592 69124 289 897 pc 0 0 0 0 462 452 0 0 0 0 0 0 366 246 0 0 0 0
+node "A1" 155 3414 6 843 p 0 0 0 0 26 30 0 0 0 0 0 0 0 0 0 0 0 0
+node "A2" 179 3890 4 850 p 0 0 0 0 30 34 0 0 0 0 0 0 0 0 0 0 0 0
+node "A3" 203 4366 2 854 p 0 0 0 0 34 38 0 0 0 0 0 0 0 0 0 0 0 0
+node "B2" 107 2462 156 890 p 0 0 0 0 18 22 0 0 0 0 0 0 0 0 0 0 0 0
+node "no3" 3880 100866 264 852 pc 0 0 0 0 678 668 0 0 0 0 0 0 484 250 48 32 0 0
+node "a_373_1075#" 33 40238 373 1075 pc 0 0 0 0 63 32 0 0 0 0 0 0 358 150 1152 584 0 0
+node "no4" 9951 208128 128 1002 p 0 0 0 0 1700 1688 0 0 0 0 0 0 140 76 144 80 0 0
+node "a_371_1239#" 31 31642 371 1239 pc 0 0 0 0 30 22 0 0 0 0 0 0 214 114 1088 552 0 0
+node "a_116_987#" 9043 186916 116 987 p 0 0 0 0 1528 1526 0 0 0 0 0 0 96 56 104 60 0 0
+node "a_n605_1084#" 27 29963 -605 1084 pc 0 0 0 0 16 16 0 0 0 0 0 0 631 426 0 0 0 0
+node "a_n223_1113#" 127 3711 -223 1113 pc 0 0 0 0 30 30 0 0 0 0 0 0 19 18 0 0 0 0
+node "a_n608_1111#" 203 16058 -608 1111 pc 0 0 0 0 50 46 0 0 0 0 0 0 68 42 492 254 0 0
+node "a_n709_958#" 3305 74790 -709 958 pc 0 0 0 0 574 568 0 0 0 0 0 0 160 88 56 36 0 0
+node "a_106_1041#" 6014 126372 106 1041 pc 0 0 0 0 1040 1028 0 0 0 0 0 0 116 66 16 16 0 0
+node "a_n615_1285#" 50 26572 -615 1285 pc 0 0 0 0 32 24 0 0 0 0 0 0 116 66 1084 550 0 0
+node "a_1175_736#" 15522 319442 1175 736 p 0 0 0 0 2642 2626 0 0 0 0 0 0 162 68 96 52 0 0
+node "a_1541_1297#" 38 117806 1541 1297 pc 0 0 0 0 108 42 0 0 0 0 0 0 1066 190 3648 1812 0 0
+node "a_n715_1005#" 4737 101166 -715 1005 pc 0 0 0 0 810 806 0 0 0 0 0 0 92 54 124 70 0 0
+node "a_n611_1333#" 68 31630 -611 1333 pc 0 0 0 0 44 30 0 0 0 0 0 0 230 102 1040 528 0 0
+node "B0" 72 1748 -824 1058 p 0 0 0 0 12 16 0 0 0 0 0 0 0 0 0 0 0 0
+node "A1" 1886 73198 -957 1010 pc 0 0 0 0 378 350 0 0 0 0 0 0 726 254 0 0 0 0
+node "A0" 17240 358435 -981 1101 pc 0 0 0 0 2930 2914 0 0 0 0 0 0 325 140 0 0 0 0
+equiv "A0" "A0"
+node "A2" 2298 57490 -982 1166 pc 0 0 0 0 440 416 0 0 0 0 0 0 234 90 0 0 0 0
+node "A3" 2135 42922 -965 1023 p 0 0 0 0 358 362 0 0 0 0 0 0 0 0 0 0 0 0
+node "B1" 60 1510 -799 1210 p 0 0 0 0 10 14 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_n751_1017#" 5559 111860 -751 1017 pc 0 0 0 0 940 940 0 0 0 0 0 0 16 16 0 0 0 0
+cap "a_1456_871#" "a_1455_844#" 152
+cap "GND" "a_n715_1005#" 240
+cap "a_n608_1111#" "a_n605_1084#" 540
+cap "a_n608_1111#" "a_n709_958#" 152
+cap "m1_990_1267#" "a_1175_736#" 240
+cap "no1" "m1_10_1034#" 240
+cap "m1_1061_1031#" "a_1175_736#" 240
+cap "a_n608_1111#" "a_n715_1005#" 152
+cap "a_1189_751#" "a_1266_1086#" 360
+cap "a_n751_1017#" "VDD" 240
+cap "no1" "a_378_1016#" 180
+cap "a_n615_1285#" "a_n605_1084#" 540
+cap "no4" "a_373_1075#" 152
+cap "A1" "m1_n913_1081#" 1260
+cap "a_1541_1297#" "a_1266_1086#" 1080
+cap "m1_10_1034#" "a_116_987#" 240
+cap "a_n615_1285#" "a_n715_1005#" 152
+cap "a_1456_871#" "a_1175_736#" 152
+cap "m1_1061_1031#" "a_1189_751#" 240
+cap "a_1541_1297#" "a_1175_736#" 304
+cap "a_371_1239#" "no4" 304
+cap "a_378_1016#" "a_116_987#" 4620
+cap "m1_990_1267#" "a_1541_1297#" 720
+cap "m1_1061_1031#" "a_1456_871#" 240
+cap "m1_1061_1031#" "a_1541_1297#" 720
+cap "a_n751_1017#" "a_n611_1333#" 152
+cap "a_n751_1017#" "a_n605_1084#" 180
+cap "a_1455_844#" "a_1546_1030#" 180
+cap "VDD" "a_1455_844#" 240
+cap "a_1189_751#" "a_1456_871#" 1260
+cap "a_1189_751#" "a_1541_1297#" 304
+cap "no3" "no4" 960
+cap "a_n611_1333#" "VDD" 720
+cap "A0" "VDD" 480
+cap "VDD" "a_n715_1005#" 240
+cap "a_1397_1252#" "a_1175_736#" 152
+cap "a_1175_736#" "a_1546_1030#" 180
+cap "a_1175_736#" "VDD" 480
+cap "a_n611_1333#" "a_n605_1084#" 540
+cap "a_n751_1017#" "GND" 240
+cap "a_n709_958#" "a_n605_1084#" 180
+cap "A0" "A2" 300
+cap "a_1397_1252#" "a_1189_751#" 304
+cap "a_n605_1084#" "a_n715_1005#" 180
+cap "m1_10_1034#" "no4" 240
+cap "a_n751_1017#" "a_n608_1111#" 152
+cap "no1" "no4" 180
+cap "no2" "no4" 152
+cap "no3" "m1_10_1034#" 240
+cap "a_1189_751#" "a_1546_1030#" 180
+cap "a_106_1041#" "a_378_1016#" 180
+cap "a_1397_1252#" "a_1541_1297#" 152
+cap "no3" "no1" 180
+cap "a_378_1016#" "no4" 180
+cap "no3" "no2" 720
+cap "m1_1061_1031#" "a_1455_844#" 240
+cap "a_1456_871#" "a_1546_1030#" 180
+cap "no3" "a_378_1016#" 180
+cap "a_1456_871#" "VDD" 240
+cap "a_1541_1297#" "a_1546_1030#" 540
+cap "a_n751_1017#" "a_n615_1285#" 152
+cap "A3" "A2" 360
+cap "A0" "A3" 300
+cap "A1" "A0" 300
+cap "a_1175_736#" "a_1266_1086#" 360
+cap "A0" "m1_n913_1081#" 480
+cap "a_n709_958#" "GND" 240
+cap "a_n615_1285#" "VDD" 720
+cap "m1_1061_1031#" "and_layer_3/A0" 60
+subcap "A1" -3254
+subcap "B2" -238
+cap "and_layer_2/a2b" "and_layer_2/a3b" 540
+subcap "a_1455_844#" -61764
+subcap "a_1456_871#" -86667
+subcap "A1" -63458
+subcap "A3" -36574
+cap "and_layer_0/A3" "and_layer_0/A1" 360
+cap "and_layer_0/A2" "and_layer_0/A1" 360
+cap "A0" "and_layer_0/and_1/in" 240
+cap "A0" "and_layer_0/and_3/w_n77_n7#" 4760
+cap "A0" "and_layer_0/a1b" 38
+cap "and_layer_0/and_3/gnd" "A0" 240
+cap "A0" "and_layer_0/and_3/vdd" 240
+cap "A0" "and_layer_0/and_1/w_n77_n7#" 2618
+cap "and_layer_0/and_1/gnd" "A0" 240
+cap "and_layer_0/a2b" "A0" 152
+cap "A0" "and_layer_0/and_3/in" 240
+subcap "GND" -87796
+subcap "a_n751_1017#" -104403
+subcap "m1_10_1034#" -151434
+cap "4_adder_new_0/s0" "4_adder_new_0/full_adder_2/GND" 720
+cap "a_106_1041#" "4_adder_new_0/full_adder_2/GND" 720
+cap "4_adder_new_0/a_285_n54#" "4_adder_new_0/full_adder_2/GND" 240
+cap "4_adder_new_0/s0" "no4" 152
+cap "4_adder_new_0/s3" "no4" 152
+cap "4_adder_new_0/s0" "a_116_987#" 152
+cap "4_adder_new_0/s3" "a_116_987#" 152
+subcap "a_378_1016#" -38402
+cap "m1_10_1034#" "4_adder_new_1/A3" 240
+cap "m1_10_1034#" "4_adder_new_1/B3" 240
+subcap "m1_1061_1031#" -208304
+cap "4_adder_new_1/full_adder_2/or_0/gnd" "4_adder_new_1/a_285_n54#" 240
+subcap "a_1546_1030#" -55385
+cap "4_adder_new_2/s0" "m1_1061_1031#" 720
+subcap "o3" -1292
+subcap "o6" -2584
+subcap "m1_n913_1081#" -12267
+cap "and_layer_0/and_0/vdd" "A0" 240
+cap "A0" "and_layer_0/w_n13_19#" 2142
+subcap "a_n605_1084#" -25143
+subcap "a_n608_1111#" -5608
+cap "4_adder_new_0/half_adder_0/nand_0/a_n71_n23#" "4_adder_new_0/A3" 240
+cap "4_adder_new_0/half_adder_0/nand_0/a_n71_n23#" "4_adder_new_0/B3" 240
+cap "4_adder_new_0/half_adder_0/nand_0/a_n71_n23#" "4_adder_new_0/half_adder_0/A" 240
+subcap "a_106_1041#" -125572
+subcap "a_373_1075#" -33808
+cap "4_adder_new_1/half_adder_0/A" "m1_10_1034#" 240
+subcap "o5" -2356
+subcap "o7" -19317
+cap "and_layer_1/m1_n82_n15#" "and_layer_1/A0" 240
+cap "4_adder_new_0/s2" "a_116_987#" 152
+cap "a_116_987#" "4_adder_new_0/s1" 152
+cap "4_adder_new_0/s2" "a_106_1041#" 152
+cap "a_106_1041#" "4_adder_new_0/s1" 152
+subcap "a_n615_1285#" -21500
+subcap "a_n611_1333#" -28181
+subcap "m1_79_1304#" -63920
+subcap "a_371_1239#" -15534
+cap "4_adder_new_1/B2" "4_adder_new_1/full_adder_0/m1_n65_51#" 240
+cap "4_adder_new_1/A2" "4_adder_new_1/full_adder_0/m1_n65_51#" 240
+subcap "m1_990_1267#" -102648
+subcap "a_1541_1297#" -109598
+cap "4_adder_new_2/full_adder_0/m1_n65_51#" "4_adder_new_2/B1" 240
+merge "4_adder_new_0/A2" "and_layer_1/a2b" -5756 0 0 0 0 -33 -39 0 0 0 0 0 0 -30 -19 -24 -20 0 0
+merge "and_layer_1/a2b" "a_n611_1333#"
+merge "4_adder_new_1/s4" "4_adder_new_2/B3" -6798 0 0 0 0 -26 -30 0 0 0 0 0 0 -72 -57 0 0 0 0
+merge "4_adder_new_2/B3" "a_1546_1030#"
+merge "and_layer_1/a3b" "4_adder_new_0/A3" -13680 0 0 0 0 -8 -12 0 0 0 0 0 0 -276 -193 0 0 0 0
+merge "4_adder_new_0/A3" "a_n605_1084#"
+merge "4_adder_new_0/m1_n67_88#" "and_layer_1/and_1/vdd" -3525 0 0 0 0 0 0 0 0 0 0 0 0 -87 -80 0 0 0 0
+merge "and_layer_1/and_1/vdd" "and_layer_3/VDD"
+merge "and_layer_3/VDD" "and_layer_2/m1_n82_n15#"
+merge "and_layer_2/m1_n82_n15#" "VDD"
+merge "4_adder_new_2/full_adder_0/m1_n65_51#" "4_adder_new_1/full_adder_1/VDD" -3572 0 0 0 0 0 0 0 0 0 0 0 0 -68 -46 0 0 0 0
+merge "4_adder_new_1/full_adder_1/VDD" "m1_990_1267#"
+merge "and_layer_1/m1_n82_n15#" "and_layer_0/and_0/vdd" -2256 0 0 0 0 0 0 0 0 0 0 0 0 -32 -32 0 0 0 0
+merge "and_layer_0/and_0/vdd" "m1_n913_1081#"
+merge "4_adder_new_0/half_adder_0/nand_0/a_n71_n23#" "and_layer_1/GND" -8272 0 0 0 0 0 0 0 0 0 0 0 0 -152 -104 0 0 0 0
+merge "and_layer_1/GND" "and_layer_0/GND"
+merge "and_layer_0/GND" "GND"
+merge "4_adder_new_2/A2" "and_layer_3/a2b" -1100 0 0 0 0 -4 -8 0 0 0 0 0 0 0 0 -16 -16 0 0
+merge "and_layer_3/a2b" "a_1175_736#"
+merge "4_adder_new_0/B0" "and_layer_0/a1b" -1100 0 0 0 0 -4 -8 0 0 0 0 0 0 0 0 -16 -16 0 0
+merge "and_layer_0/a1b" "a_n709_958#"
+merge "4_adder_new_0/A0" "and_layer_1/a0b" -1100 0 0 0 0 -4 -8 0 0 0 0 0 0 0 0 -16 -16 0 0
+merge "and_layer_1/a0b" "a_n608_1111#"
+merge "4_adder_new_1/A2" "and_layer_2/a2b" -33208 0 0 0 0 -268 -274 0 0 0 0 0 0 0 0 -32 -32 0 0
+merge "and_layer_2/a2b" "a_116_987#"
+merge "a_116_987#" "no2"
+merge "4_adder_new_2/GND" "4_adder_new_1/full_adder_2/or_0/gnd" -56917 0 0 0 0 0 0 0 0 0 0 0 0 -1208 -640 0 0 0 0
+merge "4_adder_new_1/full_adder_2/or_0/gnd" "and_layer_3/and_2/gnd"
+merge "and_layer_3/and_2/gnd" "m1_1061_1031#"
+merge "4_adder_new_1/A3" "and_layer_2/a3b" -1598 0 0 0 0 -6 -10 0 0 0 0 0 0 -12 -14 0 0 0 0
+merge "and_layer_2/a3b" "no1"
+merge "and_layer_1/A0" "and_layer_0/A0" -105005 0 0 0 0 -800 -808 0 0 0 0 0 0 -245 -108 0 0 0 0
+merge "and_layer_0/A0" "and_layer_3/A0"
+merge "and_layer_3/A0" "and_layer_2/A0"
+merge "and_layer_2/A0" "A0"
+merge "and_layer_1/A1" "and_layer_0/A1" -61484 0 0 0 0 -300 -298 0 0 0 0 0 0 -570 -196 0 0 0 0
+merge "and_layer_0/A1" "and_layer_3/A1"
+merge "and_layer_3/A1" "and_layer_2/A1"
+merge "and_layer_2/A1" "A1"
+merge "4_adder_new_2/s0" "o3" -608 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -32 -32 0 0
+merge "and_layer_0/a0b" "o0" -380 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -20 -18 0 0
+merge "4_adder_new_0/s1" "4_adder_new_1/B0" -1880 0 0 0 0 -8 -12 0 0 0 0 0 0 0 0 -16 -16 0 0
+merge "4_adder_new_1/B0" "a_373_1075#"
+merge "4_adder_new_1/A1" "and_layer_2/a1b" -49736 0 0 0 0 -404 -420 0 0 0 0 0 0 0 0 -20 -18 0 0
+merge "and_layer_2/a1b" "no4"
+merge "and_layer_1/A2" "and_layer_0/A2" -5170 0 0 0 0 -30 -50 0 0 0 0 0 0 -12 -16 0 0 0 0
+merge "and_layer_0/A2" "and_layer_3/A2"
+merge "and_layer_3/A2" "and_layer_2/A2"
+merge "and_layer_2/A2" "A2"
+merge "4_adder_new_2/s1" "o4" -304 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -16 -16 0 0
+merge "4_adder_new_0/s0" "o1" -608 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -16 -16 0 0
+merge "4_adder_new_1/B1" "4_adder_new_0/s2" -1718 0 0 0 0 -6 -10 0 0 0 0 0 0 0 0 -20 -18 0 0
+merge "4_adder_new_0/s2" "a_371_1239#"
+merge "4_adder_new_1/A0" "and_layer_2/a0b" -1490 0 0 0 0 -6 -10 0 0 0 0 0 0 0 0 -24 -20 0 0
+merge "and_layer_2/a0b" "no3"
+merge "4_adder_new_0/B1" "and_layer_0/a2b" -17996 0 0 0 0 -144 -150 0 0 0 0 0 0 0 0 -20 -18 0 0
+merge "and_layer_0/a2b" "a_n715_1005#"
+merge "and_layer_1/A3" "and_layer_0/A3" -26984 0 0 0 0 -216 -232 0 0 0 0 0 0 0 0 0 0 0 0
+merge "and_layer_0/A3" "and_layer_3/A3"
+merge "and_layer_3/A3" "and_layer_2/A3"
+merge "and_layer_2/A3" "A3"
+merge "4_adder_new_2/s2" "o5" -304 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -16 -20 0 0
+merge "4_adder_new_2/B0" "4_adder_new_1/s1" -2228 0 0 0 0 -4 -8 0 0 0 0 0 0 -24 -20 -36 -34 0 0
+merge "4_adder_new_1/s1" "a_1266_1086#"
+merge "4_adder_new_1/full_adder_0/m1_n65_51#" "4_adder_new_0/full_adder_1/or_0/vdd" -3196 0 0 0 0 0 0 0 0 0 0 0 0 -52 -42 0 0 0 0
+merge "4_adder_new_0/full_adder_1/or_0/vdd" "m1_79_1304#"
+merge "4_adder_new_1/half_adder_0/nand_1/a_n71_n23#" "4_adder_new_0/full_adder_2/or_0/gnd" -30268 0 0 0 0 0 0 0 0 0 0 0 0 -648 -356 0 0 0 0
+merge "4_adder_new_0/full_adder_2/or_0/gnd" "4_adder_new_0/full_adder_2/GND"
+merge "4_adder_new_0/full_adder_2/GND" "and_layer_2/GND"
+merge "and_layer_2/GND" "m1_10_1034#"
+merge "4_adder_new_1/B2" "4_adder_new_0/s3" -25508 0 0 0 0 -204 -208 0 0 0 0 0 0 0 0 -32 -32 0 0
+merge "4_adder_new_0/s3" "a_106_1041#"
+merge "a_106_1041#" "m2_139_1022#"
+merge "4_adder_new_1/s0" "o2" -304 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -16 -16 0 0
+merge "4_adder_new_2/s3" "o6" -1900 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -100 -66 0 0
+merge "and_layer_3/B" "B3" -1034 0 0 0 0 -6 -10 0 0 0 0 0 0 0 0 0 0 0 0
+merge "4_adder_new_0/s4" "4_adder_new_1/B3" -2409 0 0 0 0 -14 -18 0 0 0 0 0 0 -9 -12 0 0 0 0
+merge "4_adder_new_1/B3" "a_378_1016#"
+merge "4_adder_new_2/s4" "o7" -564 0 0 0 0 0 0 0 0 0 0 0 0 -12 -14 0 0 0 0
+merge "and_layer_1/B" "B1" -796 0 0 0 0 -4 -8 0 0 0 0 0 0 0 0 0 0 0 0
+merge "4_adder_new_2/B2" "4_adder_new_1/s3" -5176 0 0 0 0 -18 -22 0 0 0 0 0 0 0 0 -128 -76 0 0
+merge "4_adder_new_1/s3" "a_1541_1297#"
+merge "and_layer_0/B" "B0" -1034 0 0 0 0 -6 -10 0 0 0 0 0 0 0 0 0 0 0 0
+merge "4_adder_new_0/B2" "and_layer_0/a3b" -18039 0 0 0 0 -144 -150 0 0 0 0 0 0 -9 -12 0 0 0 0
+merge "and_layer_0/a3b" "a_n751_1017#"
+merge "and_layer_2/B" "B2" -796 0 0 0 0 -4 -8 0 0 0 0 0 0 0 0 0 0 0 0
+merge "4_adder_new_0/A1" "and_layer_1/a1b" -8902 0 0 0 0 -14 -18 0 0 0 0 0 0 0 0 -408 -220 0 0
+merge "and_layer_1/a1b" "a_n615_1285#"
+merge "4_adder_new_2/A3" "and_layer_3/a3b" -1501 0 0 0 0 -4 -8 0 0 0 0 0 0 -15 -16 0 0 0 0
+merge "and_layer_3/a3b" "a_1455_844#"
+merge "4_adder_new_2/B1" "4_adder_new_1/s2" -1338 0 0 0 0 -6 -10 0 0 0 0 0 0 0 0 -16 -16 0 0
+merge "4_adder_new_1/s2" "a_1397_1252#"
+merge "4_adder_new_2/A0" "and_layer_3/a0b" -1338 0 0 0 0 -6 -10 0 0 0 0 0 0 0 0 -16 -16 0 0
+merge "and_layer_3/a0b" "a_1456_871#"
+merge "4_adder_new_2/A1" "and_layer_3/a1b" -1576 0 0 0 0 -8 -12 0 0 0 0 0 0 0 0 -16 -16 0 0
+merge "and_layer_3/a1b" "a_1189_751#"
+merge "4_adder_new_0/full_adder_2/half_adder_1/nand_0/a_n71_n23#" "4_adder_new_0/full_adder_2/half_adder_1/A" -1501 0 0 0 0 -4 -8 0 0 0 0 0 0 -7 -18 0 0 0 0
+merge "4_adder_new_0/full_adder_2/half_adder_1/A" "a_n223_1113#"

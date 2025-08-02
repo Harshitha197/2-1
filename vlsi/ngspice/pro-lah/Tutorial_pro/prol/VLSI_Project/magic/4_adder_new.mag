@@ -1,0 +1,121 @@
+magic
+tech scmos
+timestamp 1669618001
+<< polysilicon >>
+rect -84 273 327 275
+rect 291 265 293 269
+rect -83 263 293 265
+rect -73 251 -26 253
+rect -73 230 -71 251
+rect -28 246 -26 251
+rect -82 228 -71 230
+rect 291 220 293 263
+rect 325 250 327 273
+rect -86 216 -59 218
+rect 266 147 268 192
+rect 266 145 291 147
+rect -65 107 -63 143
+rect -65 105 154 107
+rect -68 92 -40 94
+rect -68 65 -66 92
+rect -42 84 -40 92
+rect -77 63 -66 65
+rect -78 56 -61 58
+rect 152 47 154 105
+rect 288 92 323 94
+rect 288 64 290 92
+rect 321 87 323 92
+rect 146 45 154 47
+rect 204 62 290 64
+rect 204 17 206 62
+rect -77 15 206 17
+rect 217 57 289 59
+rect 217 7 219 57
+rect -77 5 219 7
+rect 285 -52 287 -16
+rect 619 -52 621 201
+rect 285 -54 621 -52
+<< metal1 >>
+rect 182 256 290 260
+rect -67 88 -63 179
+rect 113 142 117 156
+rect 114 137 118 138
+rect 190 124 241 128
+rect 181 100 185 124
+rect 140 88 144 97
+rect 181 96 191 100
+rect 99 53 103 54
+rect 99 45 100 53
+rect 142 49 146 53
+rect 141 32 145 40
+rect 187 33 191 96
+rect 276 95 280 256
+rect 466 147 470 155
+rect 276 91 291 95
+rect 613 38 625 41
+rect 187 32 212 33
+rect 141 29 212 32
+rect 141 28 191 29
+rect 208 -33 212 29
+rect 462 -16 466 -8
+rect 208 -37 307 -33
+<< metal2 >>
+rect 114 114 118 130
+rect 296 128 308 131
+rect 247 127 308 128
+rect 247 124 300 127
+rect 467 114 471 134
+rect 114 110 297 114
+rect 467 110 652 114
+rect 293 102 297 110
+rect 293 98 653 102
+rect 100 -61 104 45
+rect 463 -44 467 -29
+rect 463 -48 671 -44
+rect 100 -65 671 -61
+<< polycontact >>
+rect 616 201 621 206
+rect 264 192 269 201
+rect 142 44 146 49
+<< m2contact >>
+rect 114 130 118 137
+rect 241 124 247 128
+rect 100 45 104 53
+rect 467 134 471 143
+rect 308 127 314 131
+rect 463 -29 467 -21
+use half_adder  half_adder_0
+timestamp 1668775392
+transform 1 0 16 0 1 25
+box -81 2 130 67
+use full_adder  full_adder_0
+timestamp 1669615893
+transform 1 0 -2 0 1 124
+box -65 -11 270 140
+use full_adder  full_adder_1
+timestamp 1669615893
+transform 1 0 351 0 1 128
+box -65 -11 270 140
+use full_adder  full_adder_2
+timestamp 1669615893
+transform 1 0 347 0 1 -35
+box -65 -11 270 140
+<< labels >>
+rlabel polysilicon -77 63 -75 65 3 B0
+rlabel polysilicon -77 56 -75 58 3 A0
+rlabel metal1 143 30 143 30 8 GND
+rlabel metal1 142 95 142 95 6 VDD
+rlabel polysilicon -81 216 -79 218 1 A1
+rlabel polysilicon -79 228 -77 230 1 B1
+rlabel metal1 265 192 268 195 7 c1
+rlabel metal1 464 -10 464 -10 1 s3
+rlabel metal1 624 40 624 40 7 s4
+rlabel polysilicon -84 273 -82 275 4 B2
+rlabel polysilicon -82 263 -80 265 3 A2
+rlabel polysilicon -77 15 -75 17 1 A3
+rlabel polysilicon -77 5 -75 7 1 B3
+rlabel metal2 667 -65 671 -61 8 s0
+rlabel metal2 649 98 653 102 1 s1
+rlabel metal2 648 110 652 114 1 s2
+rlabel metal2 667 -47 667 -47 7 s3
+<< end >>

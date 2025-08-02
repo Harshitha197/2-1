@@ -1,0 +1,67 @@
+* Include the technology file for 180nm technology.
+.include TSMC_180nm.txt
+
+* Set the supply voltage for 180nm technology.
+.param SUPPLY = 1.8  ; Adjust as needed
+
+* Adjust technology node parameter.
+.param X = 180n
+
+* Define the models for NMOS and PMOS transistors using TSMC 180nm parameters.
+.MODEL nmos nmos (LEVEL = 8)
+.MODEL pmos pmos (LEVEL = 8)
+
+* Define the parameter values for your transistors.
+.param W_N1 = 2*X
+.param W_N2 = 2*X
+.param W_P1 = 2*X
+.param W_P2 = 2*X
+
+* Voltage source connections.
+VDS in gnd 'SUPPLY'
+
+* Pulse sources (assuming the pulse parameters remain the same).
+va 2 gnd pulse 0 1 0ns 50ps 50ps 5ns 10ns
+vb 4 gnd pulse 0 1 0ns 50ps 50ps 5ns 10ns
+
+* NMOS and PMOS connections (assuming you want to keep the same connections).
+m1 3 2 5 gnd nmos W={W_N1} L={X}
++ AS={5*W_N1*X} PS={10*X+2*W_N1} AD={5*W_N1*X} PD={10*X+2*W_N1}
+
+m2 5 4 gnd gnd nmos W={W_N2} L={X}
++ AS={5*W_N2*X} PS={10*X+2*W_N2} AD={5*W_N2*X} PD={10*X+2*W_N2}
+
+m3 3 2 in in pmos W={W_P1} L={X}
++ AS={5*W_P1*X} PS={10*X+2*W_P1} AD={5*W_P1*X} PD={10*X+2*W_P1}
+
+m4 3 4 in in pmos W={W_P2} L={X}
++ AS={5*W_P2*X} PS={10*X+2*W_P2} AD={5*W_P2*X} PD={10*X+2*W_P2}
+
+* Creating Capacitor
+C1 3 gnd 1.75f
+
+* Transient analysis settings (assuming you want to keep the same settings).
+.tran 0.1n 100n
+
+* Measuring rise time in transient analysis
+.measure tran trise 
++ TRIG v(2) VAL='SUPPLY/2' FALL=1
++ TARG v(3) VAL='SUPPLY/2' RISE=1
+
+* Measuring fall time in transient analysis
+.measure tran tfall 
++ TRIG v(2) VAL='SUPPLY/2' RISE=1
++ TARG v(3) VAL='SUPPLY/2' FALL=1
+
+* Measuring delay time in transient analysis
+.measure tran delay param='(trise + tfall)/2' goal=0
+
+* Control commands (assuming you want to keep the same commands).
+.control
+* To run
+run
+* To plot the results
+plot v(3) v(2)+2
+* Exit from the program
+.endc
+.end

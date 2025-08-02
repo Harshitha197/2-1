@@ -1,0 +1,13 @@
+.subckt addersub M A3 A2 A1 A0 B3 B2 B1 B0 S0 S1 S2 S3 C vdd gnd 
+
+    X1 M B0 t0 vdd gnd XOR
+    X2 M B1 t1 vdd gnd XOR 
+    X3 M B2 t2 vdd gnd XOR
+    X4 M B3 t3 vdd gnd XOR
+
+    X5 A0 t0 M S0 c1 vdd gnd fulladder
+    X6 A1 t1 c1 S1 c2 vdd gnd fulladder
+    X7 A2 t2 c2 S2 c3 vdd gnd fulladder
+    X8 A3 t3 c3 S3 C vdd gnd fulladder
+
+.ends addersub

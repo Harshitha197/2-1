@@ -1,0 +1,7 @@
+.subckt fulladder a b c_in s c vdd gnd
+
+    X1 a b n1 n2 vdd gnd halfadder
+    X2 c_in n1 s n3 vdd gnd halfadder
+    X3 n2 n3 c vdd gnd OR
+
+.ends fulladder 

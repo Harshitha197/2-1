@@ -1,0 +1,187 @@
+* SPICE3 file created from ORgate4.ext - technology: scmos
+
+
+.include TSMC_180nm.txt
+.option scale=0.09u
+
+.param SUPPLY = 1.8
+.param LAMBDA = 0.18u
+
+.param wn1 = {10*LAMBDA}
+.param wn2 = {10*LAMBDA}
+.param ln1 = {2*LAMBDA}
+.param ln2 = {2*LAMBDA}
+
+.param wp1 = wn1
+.param wp2 = wn1
+.param lp1 = {LAMBDA}
+.param lp2 = {LAMBDA}
+
+.global gnd
+
+Vdd vdd gnd 'SUPPLY'
+
+V_in_b B gnd PULSE(0 1.8 0ns 100ps 100ps 20ns 40ns)
+V_in_c C gnd PULSE(0 1.8 0ns 100ps 100ps 60ns 100ns)
+V_in_d D gnd PULSE(0 1.8 0ns 100ps 100ps 35ns 100ns)
+V_in_e E gnd PULSE(0 1.8 0ns 100ps 100ps 40ns 80ns)
+
+M1000 n E a_21_20# w_n26_12# CMOSP w=6 l=2
++  ad=48 pd=28 as=90 ps=42
+M1001 a_21_20# D a_7_20# w_n26_12# CMOSP w=6 l=2
++  ad=0 pd=0 as=72 ps=36
+M1002 a_n8_20# B vdd w_n26_12# CMOSP w=6 l=2
++  ad=78 pd=38 as=117 ps=62
+M1003 gnd C n gnd CMOSN w=6 l=2
++  ad=225 pd=124 as=168 ps=80
+M1004 n D gnd gnd CMOSN w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1005 out n gnd gnd CMOSN w=5 l=2
++  ad=50 pd=30 as=0 ps=0
+M1006 n B gnd gnd CMOSN w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1007 gnd E n gnd CMOSN w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1008 a_7_20# C a_n8_20# w_n26_12# CMOSP w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1009 out n vdd w_60_12# CMOSP w=7 l=2
++  ad=70 pd=34 as=0 ps=0
+C0 n w_n26_12# 0.03fF
+C1 vdd w_n26_12# 0.10fF
+C2 B C 0.03fF
+C3 w_60_12# out 0.03fF
+C4 n C 0.15fF
+C5 n E 0.19fF
+C6 n D 0.15fF
+C7 w_60_12# n 0.07fF
+C8 w_60_12# vdd 0.06fF
+C9 n gnd 0.14fF
+C10 w_n26_12# C 0.08fF
+C11 vdd a_7_20# 0.02fF
+C12 w_n26_12# E 0.08fF
+C13 w_n26_12# D 0.08fF
+C14 a_21_20# vdd 0.02fF
+C15 a_n8_20# vdd 0.02fF
+C16 vdd n 0.02fF
+C17 B w_n26_12# 0.08fF
+C18 D C 0.05fF
+C19 gnd gnd 0.42fF
+C20 out gnd 0.09fF
+C21 vdd gnd 0.27fF
+C22 n gnd 0.22fF
+C23 E gnd 0.24fF
+C24 D gnd 0.24fF
+C25 C gnd 0.24fF
+C26 B gnd 0.24fF
+C27 w_60_12# gnd 0.78fF
+C28 w_n26_12# gnd 1.61fF
+
+.tran 0.1n 100n 
+.measure tran trise2
++ TRIG v(B) VAL = 'SUPPLY/2' RISE = 1
++ TARG v(out) VAL = 'SUPPLY/2' FALL = 1 
+
+.measure tran tfall2
++ TRIG v(B) VAL = 'SUPPLY/2' FALL = 1 
++ TARG v(out) VAL = 'SUPPLY/2' RISE = 1
+
+.measure tran tpd2 param = '(trise2 + tfall2)/2' goal = 0
+
+
+
+.measure tran trise3
++ TRIG v(C) VAL = 'SUPPLY/2' RISE = 1
++ TARG v(out) VAL = 'SUPPLY/2' FALL = 1 
+
+.measure tran tfall3
++ TRIG v(C) VAL = 'SUPPLY/2' FALL = 1 
++ TARG v(out) VAL = 'SUPPLY/2' RISE = 1
+
+.measure tran tpd3 param = '(trise3 + tfall3)/2' goal = 0
+
+
+.measure tran trise4
++ TRIG v(D) VAL = 'SUPPLY/2' RISE = 1
++ TARG v(out) VAL = 'SUPPLY/2' FALL = 1 
+
+.measure tran tfall4
++ TRIG v(D) VAL = 'SUPPLY/2' FALL = 1 
++ TARG v(out) VAL = 'SUPPLY/2' RISE = 1
+
+.measure tran tpd4 param = '(trise4 + tfall4)/2' goal = 0
+
+
+
+.measure tran trise5
++ TRIG v(E) VAL = 'SUPPLY/2' RISE = 1
++ TARG v(out) VAL = 'SUPPLY/2' FALL = 1 
+
+.measure tran tfall5
++ TRIG v(E) VAL = 'SUPPLY/2' FALL = 1 
++ TARG v(out) VAL = 'SUPPLY/2' RISE = 1
+
+.measure tran tpd5 param = '(trise5 + tfall5)/2' goal = 0
+
+
+.measure tran tpd_all param = '(tpd2+tpd3+tpd4+tpd5)/4' goal = 0
+
+.control
+run
+plot v(out)+8 v(B)+6 v(C)+4 v(D)+2 v(E)
+hardcopy inputoutput.ps v(out)+8 v(B)+6 v(C)+4 v(D)+2 v(E)
+.endc
+.end
+
+
+
+.include TSMC_180nm.txt
+.option scale=0.09u
+
+.param SUPPLY = 1.8
+.param LAMBDA = 0.18u
+
+.param wn1 = {10*LAMBDA}
+.param wn2 = {10*LAMBDA}
+.param ln1 = {2*LAMBDA}
+.param ln2 = {2*LAMBDA}
+
+.param wp1 = wn1
+.param wp2 = wn1
+.param lp1 = {LAMBDA}
+.param lp2 = {LAMBDA}
+
+.global gnd
+
+Vdd vdd gnd 'SUPPLY'
+V_in_s0 S0 gnd PULSE(0 1.8 200ns 100ps 100ps 200ns 400ns)
+V_in_s1 S1 gnd PULSE(0 1.8 100ns 100ps 100ps 200ns 400ns)
+
+V_in_a3 IA3 gnd PULSE(1.8 0 0 100ps 100ps 200ns 400ns)
+V_in_a2 IA2 gnd PULSE(0 1.8 0 100ps 100ps 200ns 400ns)
+V_in_a1 IA1 gnd PULSE(0 1.8 0 100ps 100ps 200ns 400ns)
+V_in_a0 IA0 gnd PULSE(0 1.8 0 100ps 100ps 200ns 400ns)
+
+V_in_b3 IB3 gnd PULSE(0 1.8 0 100ps 100ps 200ns 400ns)
+V_in_b2 IB2 gnd PULSE(0 1.8 0 100ps 100ps 200ns 400ns)
+V_in_b1 IB1 gnd PULSE(0 1.8 0 100ps 100ps 200ns 400ns)
+V_in_b0 IB0 gnd PULSE(1.8 0 0 100ps 100ps 200ns 400ns)
+
+
+.tran 10n 400ns
+
+.control
+run
+plot v(S0)+2 v(S1)
+plot v(IA3)+16 v(IA2)+14 v(IA1)+12 v(IA0)+10 v(IB3)+8 v(IB2)+6 v(IB1)+4 v(IB0)+2
+* plot v(D) v(D1)+2 v(D0)
+* plot V(C)+22 v(X3)+20 v(X2)+18 v(X1)+16 v(Y3)+14 v(Y2)+12 v(Y1)+10 v(Y0)+8 v(Z3)+6 v(Z2)+4 v(Z1)+2 v(Z0)
+* plot v(C)+8 v(Y3)+6 v(Y2)+4 v(Y1)+2 v(Y0)
+* plot v(X3)+6 v(X2)+4 v(X1)+2 
+plot v(opZ3)+6 v(opZ2)+4 v(opZ1)+2 v(opZ0)
+* hardcopy Selectlines.ps v(S0) v(S1)
+* hardcopy Inputs_AB.ps v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0)
+* hardcopy image Outputs C X[3:1] Y[3:0] Z[3:0].ps V(C) v(X3) v(X2) v(X1) v(Y3) v(Y2) v(Y1) v(Y0) v(Z3) v(Z2) v(Z1) v(Z0)
+*  hardcopy Outputs_CY[3:0].ps v(C) v(Y3) v(Y2) v(Y1) v(Y0)
+* hardcopy image Outputs C Z[3:0].ps v(Z3) v(Z2) v(Z1) v(Z0)
+.end
+.endc

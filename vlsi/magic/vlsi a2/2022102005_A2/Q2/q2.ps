@@ -1,0 +1,7879 @@
+%!PS-Adobe-3.0 EPSF-3.0
+%%Creator: ngspice
+%%BoundingBox: 22 22 594 612
+/Re-encode { % inFont outFont encoding | -
+   /MyEncoding exch def
+      exch findfont
+      dup length dict
+      begin
+         {def} forall
+         /Encoding MyEncoding def
+         currentdict
+      end
+      definefont
+} def
+/Helvetica /HelveticaLatin1 ISOLatin1Encoding Re-encode
+1 1 scale
+/HelveticaLatin1 findfont 10 scalefont setfont
+
+[] 0 setdash
+[1 2] 0 setdash
+[] 0 setdash
+243 66 moveto
+0 rotate
+(time) show
+-0 rotate
+[1 2] 0 setdash
+[] 0 setdash
+54 596 moveto
+0 rotate
+(tran1: ring oscillator implementation) show
+-0 rotate
+[1 2] 0 setdash
+newpath
+78 104 moveto
+78 549 lineto
+1.000000 setlinewidth
+stroke
+[] 0 setdash
+69 87 moveto
+0 rotate
+(1.0) show
+-0 rotate
+[1 2] 0 setdash
+newpath
+127 104 moveto
+127 549 lineto
+1.000000 setlinewidth
+stroke
+[] 0 setdash
+118 87 moveto
+0 rotate
+(1.2) show
+-0 rotate
+[1 2] 0 setdash
+newpath
+176 104 moveto
+176 549 lineto
+1.000000 setlinewidth
+stroke
+[] 0 setdash
+167 87 moveto
+0 rotate
+(1.4) show
+-0 rotate
+[1 2] 0 setdash
+newpath
+225 104 moveto
+225 549 lineto
+1.000000 setlinewidth
+stroke
+[] 0 setdash
+216 87 moveto
+0 rotate
+(1.6) show
+-0 rotate
+[1 2] 0 setdash
+newpath
+274 104 moveto
+274 549 lineto
+1.000000 setlinewidth
+stroke
+[] 0 setdash
+265 87 moveto
+0 rotate
+(1.8) show
+-0 rotate
+[1 2] 0 setdash
+newpath
+323 104 moveto
+323 549 lineto
+1.000000 setlinewidth
+stroke
+[] 0 setdash
+314 87 moveto
+0 rotate
+(2.0) show
+-0 rotate
+[1 2] 0 setdash
+newpath
+372 104 moveto
+372 549 lineto
+1.000000 setlinewidth
+stroke
+[] 0 setdash
+363 87 moveto
+0 rotate
+(2.2) show
+-0 rotate
+[1 2] 0 setdash
+newpath
+421 104 moveto
+421 549 lineto
+1.000000 setlinewidth
+stroke
+[] 0 setdash
+412 87 moveto
+0 rotate
+(2.4) show
+-0 rotate
+[1 2] 0 setdash
+newpath
+470 104 moveto
+470 549 lineto
+1.000000 setlinewidth
+stroke
+[] 0 setdash
+461 87 moveto
+0 rotate
+(2.6) show
+-0 rotate
+[1 2] 0 setdash
+newpath
+519 104 moveto
+519 549 lineto
+1.000000 setlinewidth
+stroke
+[] 0 setdash
+510 87 moveto
+0 rotate
+(2.8) show
+-0 rotate
+[1 2] 0 setdash
+newpath
+568 104 moveto
+568 549 lineto
+1.000000 setlinewidth
+stroke
+[] 0 setdash
+559 87 moveto
+0 rotate
+(3.0) show
+-0 rotate
+[1 2] 0 setdash
+[] 0 setdash
+382 66 moveto
+0 rotate
+(ns) show
+-0 rotate
+[1 2] 0 setdash
+newpath
+78 104 moveto
+568 104 lineto
+1.000000 setlinewidth
+stroke
+[] 0 setdash
+52 101 moveto
+0 rotate
+(-0.5) show
+-0 rotate
+[1 2] 0 setdash
+[] 0 setdash
+newpath
+78 193 moveto
+568 193 lineto
+1.000000 setlinewidth
+stroke
+[1 2] 0 setdash
+[] 0 setdash
+58 190 moveto
+0 rotate
+(0.0) show
+-0 rotate
+[1 2] 0 setdash
+newpath
+78 282 moveto
+568 282 lineto
+1.000000 setlinewidth
+stroke
+[] 0 setdash
+58 279 moveto
+0 rotate
+(0.5) show
+-0 rotate
+[1 2] 0 setdash
+newpath
+78 371 moveto
+568 371 lineto
+1.000000 setlinewidth
+stroke
+[] 0 setdash
+58 368 moveto
+0 rotate
+(1.0) show
+-0 rotate
+[1 2] 0 setdash
+newpath
+78 460 moveto
+568 460 lineto
+1.000000 setlinewidth
+stroke
+[] 0 setdash
+58 457 moveto
+0 rotate
+(1.5) show
+-0 rotate
+[1 2] 0 setdash
+newpath
+78 549 moveto
+568 549 lineto
+1.000000 setlinewidth
+stroke
+[] 0 setdash
+58 546 moveto
+0 rotate
+(2.0) show
+-0 rotate
+[1 2] 0 setdash
+[] 0 setdash
+54 582 moveto
+0 rotate
+(V) show
+-0 rotate
+[1 2] 0 setdash
+[7 7] 0 setdash
+newpath
+293 586 moveto
+317 586 lineto
+1.000000 setlinewidth
+stroke
+[] 0 setdash
+323 582 moveto
+0 rotate
+(v(y1)) show
+-0 rotate
+[7 7] 0 setdash
+newpath
+78 345 moveto
+79 345 lineto
+1.000000 setlinewidth
+80 345 lineto
+1.000000 setlinewidth
+81 345 lineto
+1.000000 setlinewidth
+82 345 lineto
+1.000000 setlinewidth
+83 345 lineto
+1.000000 setlinewidth
+84 345 lineto
+1.000000 setlinewidth
+85 345 lineto
+1.000000 setlinewidth
+86 345 lineto
+1.000000 setlinewidth
+87 345 lineto
+1.000000 setlinewidth
+88 345 lineto
+1.000000 setlinewidth
+89 345 lineto
+1.000000 setlinewidth
+90 345 lineto
+1.000000 setlinewidth
+91 345 lineto
+1.000000 setlinewidth
+92 345 lineto
+1.000000 setlinewidth
+93 345 lineto
+1.000000 setlinewidth
+94 345 lineto
+1.000000 setlinewidth
+95 345 lineto
+1.000000 setlinewidth
+96 345 lineto
+1.000000 setlinewidth
+97 345 lineto
+1.000000 setlinewidth
+98 345 lineto
+1.000000 setlinewidth
+99 345 lineto
+1.000000 setlinewidth
+100 345 lineto
+1.000000 setlinewidth
+101 345 lineto
+1.000000 setlinewidth
+102 345 lineto
+1.000000 setlinewidth
+103 345 lineto
+1.000000 setlinewidth
+104 345 lineto
+1.000000 setlinewidth
+105 345 lineto
+1.000000 setlinewidth
+106 345 lineto
+1.000000 setlinewidth
+107 345 lineto
+1.000000 setlinewidth
+108 345 lineto
+1.000000 setlinewidth
+109 345 lineto
+1.000000 setlinewidth
+110 345 lineto
+1.000000 setlinewidth
+111 345 lineto
+1.000000 setlinewidth
+112 345 lineto
+1.000000 setlinewidth
+113 345 lineto
+1.000000 setlinewidth
+114 345 lineto
+1.000000 setlinewidth
+115 345 lineto
+1.000000 setlinewidth
+116 345 lineto
+1.000000 setlinewidth
+117 345 lineto
+1.000000 setlinewidth
+118 345 lineto
+1.000000 setlinewidth
+119 345 lineto
+1.000000 setlinewidth
+120 345 lineto
+1.000000 setlinewidth
+121 345 lineto
+1.000000 setlinewidth
+122 345 lineto
+1.000000 setlinewidth
+123 345 lineto
+1.000000 setlinewidth
+124 345 lineto
+1.000000 setlinewidth
+125 345 lineto
+1.000000 setlinewidth
+126 345 lineto
+1.000000 setlinewidth
+127 345 lineto
+1.000000 setlinewidth
+128 345 lineto
+1.000000 setlinewidth
+129 345 lineto
+1.000000 setlinewidth
+130 345 lineto
+1.000000 setlinewidth
+131 345 lineto
+1.000000 setlinewidth
+132 345 lineto
+1.000000 setlinewidth
+133 345 lineto
+1.000000 setlinewidth
+134 345 lineto
+1.000000 setlinewidth
+135 345 lineto
+1.000000 setlinewidth
+136 345 lineto
+1.000000 setlinewidth
+137 345 lineto
+1.000000 setlinewidth
+138 345 lineto
+1.000000 setlinewidth
+139 345 lineto
+1.000000 setlinewidth
+140 345 lineto
+1.000000 setlinewidth
+141 345 lineto
+1.000000 setlinewidth
+142 345 lineto
+1.000000 setlinewidth
+143 345 lineto
+1.000000 setlinewidth
+144 345 lineto
+1.000000 setlinewidth
+145 345 lineto
+1.000000 setlinewidth
+146 345 lineto
+1.000000 setlinewidth
+147 345 lineto
+1.000000 setlinewidth
+148 345 lineto
+1.000000 setlinewidth
+149 345 lineto
+1.000000 setlinewidth
+150 345 lineto
+1.000000 setlinewidth
+151 345 lineto
+1.000000 setlinewidth
+152 345 lineto
+1.000000 setlinewidth
+153 345 lineto
+1.000000 setlinewidth
+154 345 lineto
+1.000000 setlinewidth
+155 345 lineto
+1.000000 setlinewidth
+156 345 lineto
+1.000000 setlinewidth
+157 345 lineto
+1.000000 setlinewidth
+158 345 lineto
+1.000000 setlinewidth
+159 345 lineto
+1.000000 setlinewidth
+160 345 lineto
+1.000000 setlinewidth
+161 345 lineto
+1.000000 setlinewidth
+162 345 lineto
+1.000000 setlinewidth
+163 345 lineto
+1.000000 setlinewidth
+164 345 lineto
+1.000000 setlinewidth
+165 345 lineto
+1.000000 setlinewidth
+166 345 lineto
+1.000000 setlinewidth
+167 345 lineto
+1.000000 setlinewidth
+168 345 lineto
+1.000000 setlinewidth
+169 345 lineto
+1.000000 setlinewidth
+170 345 lineto
+1.000000 setlinewidth
+171 345 lineto
+1.000000 setlinewidth
+172 345 lineto
+1.000000 setlinewidth
+173 345 lineto
+1.000000 setlinewidth
+174 345 lineto
+1.000000 setlinewidth
+175 345 lineto
+1.000000 setlinewidth
+176 345 lineto
+1.000000 setlinewidth
+177 345 lineto
+1.000000 setlinewidth
+178 345 lineto
+1.000000 setlinewidth
+179 345 lineto
+1.000000 setlinewidth
+180 345 lineto
+1.000000 setlinewidth
+181 345 lineto
+1.000000 setlinewidth
+182 345 lineto
+1.000000 setlinewidth
+183 345 lineto
+1.000000 setlinewidth
+184 345 lineto
+1.000000 setlinewidth
+185 345 lineto
+1.000000 setlinewidth
+186 345 lineto
+1.000000 setlinewidth
+187 345 lineto
+1.000000 setlinewidth
+188 345 lineto
+1.000000 setlinewidth
+189 345 lineto
+1.000000 setlinewidth
+190 345 lineto
+1.000000 setlinewidth
+191 345 lineto
+1.000000 setlinewidth
+192 345 lineto
+1.000000 setlinewidth
+193 345 lineto
+1.000000 setlinewidth
+194 345 lineto
+1.000000 setlinewidth
+195 345 lineto
+1.000000 setlinewidth
+196 345 lineto
+1.000000 setlinewidth
+197 345 lineto
+1.000000 setlinewidth
+198 345 lineto
+1.000000 setlinewidth
+199 345 lineto
+1.000000 setlinewidth
+200 345 lineto
+1.000000 setlinewidth
+201 345 lineto
+1.000000 setlinewidth
+202 345 lineto
+1.000000 setlinewidth
+203 345 lineto
+1.000000 setlinewidth
+204 345 lineto
+1.000000 setlinewidth
+205 345 lineto
+1.000000 setlinewidth
+205 346 lineto
+1.000000 setlinewidth
+206 346 lineto
+1.000000 setlinewidth
+207 346 lineto
+1.000000 setlinewidth
+208 346 lineto
+1.000000 setlinewidth
+209 346 lineto
+1.000000 setlinewidth
+210 346 lineto
+1.000000 setlinewidth
+211 346 lineto
+1.000000 setlinewidth
+212 346 lineto
+1.000000 setlinewidth
+213 346 lineto
+1.000000 setlinewidth
+214 346 lineto
+1.000000 setlinewidth
+215 346 lineto
+1.000000 setlinewidth
+216 346 lineto
+1.000000 setlinewidth
+217 346 lineto
+1.000000 setlinewidth
+218 346 lineto
+1.000000 setlinewidth
+219 346 lineto
+1.000000 setlinewidth
+220 346 lineto
+1.000000 setlinewidth
+221 346 lineto
+1.000000 setlinewidth
+222 346 lineto
+1.000000 setlinewidth
+223 346 lineto
+1.000000 setlinewidth
+224 346 lineto
+1.000000 setlinewidth
+225 346 lineto
+1.000000 setlinewidth
+226 345 lineto
+1.000000 setlinewidth
+227 345 lineto
+1.000000 setlinewidth
+228 345 lineto
+1.000000 setlinewidth
+229 344 lineto
+1.000000 setlinewidth
+230 344 lineto
+1.000000 setlinewidth
+231 344 lineto
+1.000000 setlinewidth
+231 343 lineto
+1.000000 setlinewidth
+232 343 lineto
+1.000000 setlinewidth
+233 343 lineto
+1.000000 setlinewidth
+233 342 lineto
+1.000000 setlinewidth
+234 342 lineto
+1.000000 setlinewidth
+235 342 lineto
+1.000000 setlinewidth
+235 341 lineto
+1.000000 setlinewidth
+236 341 lineto
+1.000000 setlinewidth
+236 340 lineto
+1.000000 setlinewidth
+237 340 lineto
+1.000000 setlinewidth
+238 340 lineto
+1.000000 setlinewidth
+238 339 lineto
+1.000000 setlinewidth
+239 339 lineto
+1.000000 setlinewidth
+240 338 lineto
+1.000000 setlinewidth
+241 338 lineto
+1.000000 setlinewidth
+241 337 lineto
+1.000000 setlinewidth
+242 337 lineto
+1.000000 setlinewidth
+243 337 lineto
+1.000000 setlinewidth
+243 336 lineto
+1.000000 setlinewidth
+244 336 lineto
+1.000000 setlinewidth
+245 336 lineto
+1.000000 setlinewidth
+245 335 lineto
+1.000000 setlinewidth
+246 335 lineto
+1.000000 setlinewidth
+247 335 lineto
+1.000000 setlinewidth
+248 335 lineto
+1.000000 setlinewidth
+249 335 lineto
+1.000000 setlinewidth
+249 336 lineto
+1.000000 setlinewidth
+250 336 lineto
+1.000000 setlinewidth
+251 336 lineto
+1.000000 setlinewidth
+251 337 lineto
+1.000000 setlinewidth
+252 337 lineto
+1.000000 setlinewidth
+252 338 lineto
+1.000000 setlinewidth
+253 338 lineto
+1.000000 setlinewidth
+253 339 lineto
+1.000000 setlinewidth
+254 340 lineto
+1.000000 setlinewidth
+254 341 lineto
+1.000000 setlinewidth
+255 341 lineto
+1.000000 setlinewidth
+255 342 lineto
+1.000000 setlinewidth
+255 343 lineto
+1.000000 setlinewidth
+256 343 lineto
+1.000000 setlinewidth
+256 344 lineto
+1.000000 setlinewidth
+256 345 lineto
+1.000000 setlinewidth
+257 345 lineto
+1.000000 setlinewidth
+257 346 lineto
+1.000000 setlinewidth
+257 347 lineto
+1.000000 setlinewidth
+258 348 lineto
+1.000000 setlinewidth
+258 349 lineto
+1.000000 setlinewidth
+258 350 lineto
+1.000000 setlinewidth
+259 351 lineto
+1.000000 setlinewidth
+259 352 lineto
+1.000000 setlinewidth
+259 353 lineto
+1.000000 setlinewidth
+260 354 lineto
+1.000000 setlinewidth
+260 355 lineto
+1.000000 setlinewidth
+260 356 lineto
+1.000000 setlinewidth
+261 357 lineto
+1.000000 setlinewidth
+261 358 lineto
+1.000000 setlinewidth
+261 359 lineto
+1.000000 setlinewidth
+261 360 lineto
+1.000000 setlinewidth
+262 361 lineto
+1.000000 setlinewidth
+262 362 lineto
+1.000000 setlinewidth
+262 363 lineto
+1.000000 setlinewidth
+262 364 lineto
+1.000000 setlinewidth
+263 365 lineto
+1.000000 setlinewidth
+263 366 lineto
+1.000000 setlinewidth
+263 367 lineto
+1.000000 setlinewidth
+263 368 lineto
+1.000000 setlinewidth
+264 369 lineto
+1.000000 setlinewidth
+264 370 lineto
+1.000000 setlinewidth
+264 371 lineto
+1.000000 setlinewidth
+264 372 lineto
+1.000000 setlinewidth
+265 373 lineto
+1.000000 setlinewidth
+265 374 lineto
+1.000000 setlinewidth
+265 376 lineto
+1.000000 setlinewidth
+265 377 lineto
+1.000000 setlinewidth
+265 378 lineto
+1.000000 setlinewidth
+266 379 lineto
+1.000000 setlinewidth
+266 380 lineto
+1.000000 setlinewidth
+266 381 lineto
+1.000000 setlinewidth
+266 383 lineto
+1.000000 setlinewidth
+267 384 lineto
+1.000000 setlinewidth
+267 385 lineto
+1.000000 setlinewidth
+267 386 lineto
+1.000000 setlinewidth
+267 387 lineto
+1.000000 setlinewidth
+268 388 lineto
+1.000000 setlinewidth
+268 390 lineto
+1.000000 setlinewidth
+268 391 lineto
+1.000000 setlinewidth
+268 392 lineto
+1.000000 setlinewidth
+269 393 lineto
+1.000000 setlinewidth
+269 394 lineto
+1.000000 setlinewidth
+269 396 lineto
+1.000000 setlinewidth
+269 397 lineto
+1.000000 setlinewidth
+270 398 lineto
+1.000000 setlinewidth
+270 399 lineto
+1.000000 setlinewidth
+270 400 lineto
+1.000000 setlinewidth
+270 401 lineto
+1.000000 setlinewidth
+271 402 lineto
+1.000000 setlinewidth
+271 403 lineto
+1.000000 setlinewidth
+271 404 lineto
+1.000000 setlinewidth
+271 406 lineto
+1.000000 setlinewidth
+272 407 lineto
+1.000000 setlinewidth
+272 408 lineto
+1.000000 setlinewidth
+272 409 lineto
+1.000000 setlinewidth
+272 410 lineto
+1.000000 setlinewidth
+273 410 lineto
+1.000000 setlinewidth
+273 411 lineto
+1.000000 setlinewidth
+273 412 lineto
+1.000000 setlinewidth
+273 413 lineto
+1.000000 setlinewidth
+274 414 lineto
+1.000000 setlinewidth
+274 415 lineto
+1.000000 setlinewidth
+274 416 lineto
+1.000000 setlinewidth
+275 417 lineto
+1.000000 setlinewidth
+275 418 lineto
+1.000000 setlinewidth
+276 419 lineto
+1.000000 setlinewidth
+276 420 lineto
+1.000000 setlinewidth
+277 420 lineto
+1.000000 setlinewidth
+278 420 lineto
+1.000000 setlinewidth
+278 419 lineto
+1.000000 setlinewidth
+279 419 lineto
+1.000000 setlinewidth
+279 418 lineto
+1.000000 setlinewidth
+279 417 lineto
+1.000000 setlinewidth
+280 416 lineto
+1.000000 setlinewidth
+280 415 lineto
+1.000000 setlinewidth
+280 414 lineto
+1.000000 setlinewidth
+281 413 lineto
+1.000000 setlinewidth
+281 412 lineto
+1.000000 setlinewidth
+281 410 lineto
+1.000000 setlinewidth
+281 409 lineto
+1.000000 setlinewidth
+282 408 lineto
+1.000000 setlinewidth
+282 406 lineto
+1.000000 setlinewidth
+282 404 lineto
+1.000000 setlinewidth
+282 403 lineto
+1.000000 setlinewidth
+283 401 lineto
+1.000000 setlinewidth
+283 399 lineto
+1.000000 setlinewidth
+283 397 lineto
+1.000000 setlinewidth
+283 395 lineto
+1.000000 setlinewidth
+284 393 lineto
+1.000000 setlinewidth
+284 391 lineto
+1.000000 setlinewidth
+284 389 lineto
+1.000000 setlinewidth
+284 386 lineto
+1.000000 setlinewidth
+285 384 lineto
+1.000000 setlinewidth
+285 382 lineto
+1.000000 setlinewidth
+285 379 lineto
+1.000000 setlinewidth
+285 376 lineto
+1.000000 setlinewidth
+286 374 lineto
+1.000000 setlinewidth
+286 371 lineto
+1.000000 setlinewidth
+286 368 lineto
+1.000000 setlinewidth
+286 365 lineto
+1.000000 setlinewidth
+287 362 lineto
+1.000000 setlinewidth
+287 359 lineto
+1.000000 setlinewidth
+287 356 lineto
+1.000000 setlinewidth
+287 353 lineto
+1.000000 setlinewidth
+288 350 lineto
+1.000000 setlinewidth
+288 346 lineto
+1.000000 setlinewidth
+288 343 lineto
+1.000000 setlinewidth
+288 340 lineto
+1.000000 setlinewidth
+289 336 lineto
+1.000000 setlinewidth
+289 333 lineto
+1.000000 setlinewidth
+289 329 lineto
+1.000000 setlinewidth
+289 326 lineto
+1.000000 setlinewidth
+290 322 lineto
+1.000000 setlinewidth
+290 319 lineto
+1.000000 setlinewidth
+290 315 lineto
+1.000000 setlinewidth
+290 311 lineto
+1.000000 setlinewidth
+290 308 lineto
+1.000000 setlinewidth
+291 304 lineto
+1.000000 setlinewidth
+291 300 lineto
+1.000000 setlinewidth
+291 297 lineto
+1.000000 setlinewidth
+291 293 lineto
+1.000000 setlinewidth
+292 289 lineto
+1.000000 setlinewidth
+292 286 lineto
+1.000000 setlinewidth
+292 282 lineto
+1.000000 setlinewidth
+292 278 lineto
+1.000000 setlinewidth
+293 275 lineto
+1.000000 setlinewidth
+293 271 lineto
+1.000000 setlinewidth
+293 268 lineto
+1.000000 setlinewidth
+293 264 lineto
+1.000000 setlinewidth
+294 261 lineto
+1.000000 setlinewidth
+294 258 lineto
+1.000000 setlinewidth
+294 255 lineto
+1.000000 setlinewidth
+294 252 lineto
+1.000000 setlinewidth
+295 249 lineto
+1.000000 setlinewidth
+295 246 lineto
+1.000000 setlinewidth
+295 244 lineto
+1.000000 setlinewidth
+295 242 lineto
+1.000000 setlinewidth
+296 239 lineto
+1.000000 setlinewidth
+296 237 lineto
+1.000000 setlinewidth
+296 235 lineto
+1.000000 setlinewidth
+296 233 lineto
+1.000000 setlinewidth
+297 231 lineto
+1.000000 setlinewidth
+297 229 lineto
+1.000000 setlinewidth
+297 228 lineto
+1.000000 setlinewidth
+297 226 lineto
+1.000000 setlinewidth
+298 225 lineto
+1.000000 setlinewidth
+298 223 lineto
+1.000000 setlinewidth
+298 222 lineto
+1.000000 setlinewidth
+298 221 lineto
+1.000000 setlinewidth
+299 220 lineto
+1.000000 setlinewidth
+299 218 lineto
+1.000000 setlinewidth
+299 217 lineto
+1.000000 setlinewidth
+299 216 lineto
+1.000000 setlinewidth
+300 215 lineto
+1.000000 setlinewidth
+300 214 lineto
+1.000000 setlinewidth
+300 213 lineto
+1.000000 setlinewidth
+301 212 lineto
+1.000000 setlinewidth
+301 211 lineto
+1.000000 setlinewidth
+301 210 lineto
+1.000000 setlinewidth
+302 209 lineto
+1.000000 setlinewidth
+302 208 lineto
+1.000000 setlinewidth
+302 207 lineto
+1.000000 setlinewidth
+302 206 lineto
+1.000000 setlinewidth
+303 206 lineto
+1.000000 setlinewidth
+303 205 lineto
+1.000000 setlinewidth
+303 204 lineto
+1.000000 setlinewidth
+304 204 lineto
+1.000000 setlinewidth
+304 203 lineto
+1.000000 setlinewidth
+304 202 lineto
+1.000000 setlinewidth
+305 201 lineto
+1.000000 setlinewidth
+305 200 lineto
+1.000000 setlinewidth
+306 199 lineto
+1.000000 setlinewidth
+306 198 lineto
+1.000000 setlinewidth
+307 197 lineto
+1.000000 setlinewidth
+307 196 lineto
+1.000000 setlinewidth
+308 195 lineto
+1.000000 setlinewidth
+308 194 lineto
+1.000000 setlinewidth
+309 193 lineto
+1.000000 setlinewidth
+309 192 lineto
+1.000000 setlinewidth
+310 191 lineto
+1.000000 setlinewidth
+310 190 lineto
+1.000000 setlinewidth
+311 189 lineto
+1.000000 setlinewidth
+311 188 lineto
+1.000000 setlinewidth
+312 187 lineto
+1.000000 setlinewidth
+312 186 lineto
+1.000000 setlinewidth
+312 185 lineto
+1.000000 setlinewidth
+313 185 lineto
+1.000000 setlinewidth
+313 184 lineto
+1.000000 setlinewidth
+314 183 lineto
+1.000000 setlinewidth
+314 182 lineto
+1.000000 setlinewidth
+315 182 lineto
+1.000000 setlinewidth
+315 181 lineto
+1.000000 setlinewidth
+316 181 lineto
+1.000000 setlinewidth
+316 182 lineto
+1.000000 setlinewidth
+317 182 lineto
+1.000000 setlinewidth
+317 183 lineto
+1.000000 setlinewidth
+318 184 lineto
+1.000000 setlinewidth
+318 185 lineto
+1.000000 setlinewidth
+318 186 lineto
+1.000000 setlinewidth
+319 186 lineto
+1.000000 setlinewidth
+319 187 lineto
+1.000000 setlinewidth
+319 188 lineto
+1.000000 setlinewidth
+319 189 lineto
+1.000000 setlinewidth
+320 191 lineto
+1.000000 setlinewidth
+320 192 lineto
+1.000000 setlinewidth
+320 194 lineto
+1.000000 setlinewidth
+320 195 lineto
+1.000000 setlinewidth
+321 198 lineto
+1.000000 setlinewidth
+321 200 lineto
+1.000000 setlinewidth
+321 202 lineto
+1.000000 setlinewidth
+321 205 lineto
+1.000000 setlinewidth
+322 208 lineto
+1.000000 setlinewidth
+322 210 lineto
+1.000000 setlinewidth
+322 213 lineto
+1.000000 setlinewidth
+322 217 lineto
+1.000000 setlinewidth
+323 220 lineto
+1.000000 setlinewidth
+323 223 lineto
+1.000000 setlinewidth
+323 227 lineto
+1.000000 setlinewidth
+323 230 lineto
+1.000000 setlinewidth
+324 234 lineto
+1.000000 setlinewidth
+324 238 lineto
+1.000000 setlinewidth
+324 242 lineto
+1.000000 setlinewidth
+324 246 lineto
+1.000000 setlinewidth
+325 250 lineto
+1.000000 setlinewidth
+325 254 lineto
+1.000000 setlinewidth
+325 258 lineto
+1.000000 setlinewidth
+325 262 lineto
+1.000000 setlinewidth
+326 266 lineto
+1.000000 setlinewidth
+326 270 lineto
+1.000000 setlinewidth
+326 274 lineto
+1.000000 setlinewidth
+326 278 lineto
+1.000000 setlinewidth
+326 282 lineto
+1.000000 setlinewidth
+327 286 lineto
+1.000000 setlinewidth
+327 290 lineto
+1.000000 setlinewidth
+327 294 lineto
+1.000000 setlinewidth
+327 298 lineto
+1.000000 setlinewidth
+328 302 lineto
+1.000000 setlinewidth
+328 306 lineto
+1.000000 setlinewidth
+328 309 lineto
+1.000000 setlinewidth
+328 313 lineto
+1.000000 setlinewidth
+329 317 lineto
+1.000000 setlinewidth
+329 321 lineto
+1.000000 setlinewidth
+329 325 lineto
+1.000000 setlinewidth
+329 329 lineto
+1.000000 setlinewidth
+330 333 lineto
+1.000000 setlinewidth
+330 336 lineto
+1.000000 setlinewidth
+330 340 lineto
+1.000000 setlinewidth
+330 344 lineto
+1.000000 setlinewidth
+331 348 lineto
+1.000000 setlinewidth
+331 351 lineto
+1.000000 setlinewidth
+331 355 lineto
+1.000000 setlinewidth
+331 359 lineto
+1.000000 setlinewidth
+332 362 lineto
+1.000000 setlinewidth
+332 366 lineto
+1.000000 setlinewidth
+332 370 lineto
+1.000000 setlinewidth
+332 373 lineto
+1.000000 setlinewidth
+333 377 lineto
+1.000000 setlinewidth
+333 380 lineto
+1.000000 setlinewidth
+333 384 lineto
+1.000000 setlinewidth
+333 387 lineto
+1.000000 setlinewidth
+334 390 lineto
+1.000000 setlinewidth
+334 394 lineto
+1.000000 setlinewidth
+334 397 lineto
+1.000000 setlinewidth
+334 400 lineto
+1.000000 setlinewidth
+335 403 lineto
+1.000000 setlinewidth
+335 406 lineto
+1.000000 setlinewidth
+335 409 lineto
+1.000000 setlinewidth
+335 412 lineto
+1.000000 setlinewidth
+336 415 lineto
+1.000000 setlinewidth
+336 418 lineto
+1.000000 setlinewidth
+336 421 lineto
+1.000000 setlinewidth
+336 424 lineto
+1.000000 setlinewidth
+337 427 lineto
+1.000000 setlinewidth
+337 429 lineto
+1.000000 setlinewidth
+337 432 lineto
+1.000000 setlinewidth
+337 434 lineto
+1.000000 setlinewidth
+338 437 lineto
+1.000000 setlinewidth
+338 439 lineto
+1.000000 setlinewidth
+338 441 lineto
+1.000000 setlinewidth
+338 444 lineto
+1.000000 setlinewidth
+339 446 lineto
+1.000000 setlinewidth
+339 448 lineto
+1.000000 setlinewidth
+339 450 lineto
+1.000000 setlinewidth
+339 452 lineto
+1.000000 setlinewidth
+339 454 lineto
+1.000000 setlinewidth
+340 455 lineto
+1.000000 setlinewidth
+340 457 lineto
+1.000000 setlinewidth
+340 459 lineto
+1.000000 setlinewidth
+340 460 lineto
+1.000000 setlinewidth
+341 462 lineto
+1.000000 setlinewidth
+341 463 lineto
+1.000000 setlinewidth
+341 465 lineto
+1.000000 setlinewidth
+341 466 lineto
+1.000000 setlinewidth
+342 467 lineto
+1.000000 setlinewidth
+342 469 lineto
+1.000000 setlinewidth
+342 470 lineto
+1.000000 setlinewidth
+342 471 lineto
+1.000000 setlinewidth
+343 472 lineto
+1.000000 setlinewidth
+343 473 lineto
+1.000000 setlinewidth
+343 474 lineto
+1.000000 setlinewidth
+343 475 lineto
+1.000000 setlinewidth
+344 476 lineto
+1.000000 setlinewidth
+344 477 lineto
+1.000000 setlinewidth
+344 478 lineto
+1.000000 setlinewidth
+344 479 lineto
+1.000000 setlinewidth
+345 480 lineto
+1.000000 setlinewidth
+345 481 lineto
+1.000000 setlinewidth
+345 482 lineto
+1.000000 setlinewidth
+345 483 lineto
+1.000000 setlinewidth
+346 483 lineto
+1.000000 setlinewidth
+346 484 lineto
+1.000000 setlinewidth
+346 485 lineto
+1.000000 setlinewidth
+346 486 lineto
+1.000000 setlinewidth
+347 486 lineto
+1.000000 setlinewidth
+347 487 lineto
+1.000000 setlinewidth
+347 488 lineto
+1.000000 setlinewidth
+348 489 lineto
+1.000000 setlinewidth
+348 490 lineto
+1.000000 setlinewidth
+348 491 lineto
+1.000000 setlinewidth
+349 491 lineto
+1.000000 setlinewidth
+349 492 lineto
+1.000000 setlinewidth
+349 493 lineto
+1.000000 setlinewidth
+350 493 lineto
+1.000000 setlinewidth
+350 494 lineto
+1.000000 setlinewidth
+350 495 lineto
+1.000000 setlinewidth
+351 495 lineto
+1.000000 setlinewidth
+351 496 lineto
+1.000000 setlinewidth
+351 497 lineto
+1.000000 setlinewidth
+352 498 lineto
+1.000000 setlinewidth
+352 499 lineto
+1.000000 setlinewidth
+352 500 lineto
+1.000000 setlinewidth
+353 500 lineto
+1.000000 setlinewidth
+353 501 lineto
+1.000000 setlinewidth
+353 502 lineto
+1.000000 setlinewidth
+354 503 lineto
+1.000000 setlinewidth
+354 504 lineto
+1.000000 setlinewidth
+354 505 lineto
+1.000000 setlinewidth
+355 506 lineto
+1.000000 setlinewidth
+355 507 lineto
+1.000000 setlinewidth
+355 508 lineto
+1.000000 setlinewidth
+356 508 lineto
+1.000000 setlinewidth
+356 509 lineto
+1.000000 setlinewidth
+356 510 lineto
+1.000000 setlinewidth
+356 511 lineto
+1.000000 setlinewidth
+357 512 lineto
+1.000000 setlinewidth
+357 513 lineto
+1.000000 setlinewidth
+357 514 lineto
+1.000000 setlinewidth
+358 514 lineto
+1.000000 setlinewidth
+358 515 lineto
+1.000000 setlinewidth
+358 516 lineto
+1.000000 setlinewidth
+359 516 lineto
+1.000000 setlinewidth
+359 517 lineto
+1.000000 setlinewidth
+360 517 lineto
+1.000000 setlinewidth
+361 517 lineto
+1.000000 setlinewidth
+361 516 lineto
+1.000000 setlinewidth
+362 515 lineto
+1.000000 setlinewidth
+362 514 lineto
+1.000000 setlinewidth
+362 513 lineto
+1.000000 setlinewidth
+363 512 lineto
+1.000000 setlinewidth
+363 511 lineto
+1.000000 setlinewidth
+363 510 lineto
+1.000000 setlinewidth
+363 509 lineto
+1.000000 setlinewidth
+363 507 lineto
+1.000000 setlinewidth
+364 506 lineto
+1.000000 setlinewidth
+364 504 lineto
+1.000000 setlinewidth
+364 503 lineto
+1.000000 setlinewidth
+364 501 lineto
+1.000000 setlinewidth
+365 499 lineto
+1.000000 setlinewidth
+365 497 lineto
+1.000000 setlinewidth
+365 495 lineto
+1.000000 setlinewidth
+365 492 lineto
+1.000000 setlinewidth
+366 490 lineto
+1.000000 setlinewidth
+366 487 lineto
+1.000000 setlinewidth
+366 485 lineto
+1.000000 setlinewidth
+366 482 lineto
+1.000000 setlinewidth
+367 479 lineto
+1.000000 setlinewidth
+367 476 lineto
+1.000000 setlinewidth
+367 473 lineto
+1.000000 setlinewidth
+367 470 lineto
+1.000000 setlinewidth
+368 467 lineto
+1.000000 setlinewidth
+368 463 lineto
+1.000000 setlinewidth
+368 460 lineto
+1.000000 setlinewidth
+368 456 lineto
+1.000000 setlinewidth
+369 453 lineto
+1.000000 setlinewidth
+369 449 lineto
+1.000000 setlinewidth
+369 445 lineto
+1.000000 setlinewidth
+369 441 lineto
+1.000000 setlinewidth
+370 438 lineto
+1.000000 setlinewidth
+370 434 lineto
+1.000000 setlinewidth
+370 430 lineto
+1.000000 setlinewidth
+370 426 lineto
+1.000000 setlinewidth
+371 422 lineto
+1.000000 setlinewidth
+371 417 lineto
+1.000000 setlinewidth
+371 413 lineto
+1.000000 setlinewidth
+371 409 lineto
+1.000000 setlinewidth
+372 405 lineto
+1.000000 setlinewidth
+372 401 lineto
+1.000000 setlinewidth
+372 397 lineto
+1.000000 setlinewidth
+372 392 lineto
+1.000000 setlinewidth
+373 388 lineto
+1.000000 setlinewidth
+373 384 lineto
+1.000000 setlinewidth
+373 380 lineto
+1.000000 setlinewidth
+373 375 lineto
+1.000000 setlinewidth
+374 371 lineto
+1.000000 setlinewidth
+374 366 lineto
+1.000000 setlinewidth
+374 362 lineto
+1.000000 setlinewidth
+374 358 lineto
+1.000000 setlinewidth
+375 353 lineto
+1.000000 setlinewidth
+375 349 lineto
+1.000000 setlinewidth
+375 344 lineto
+1.000000 setlinewidth
+375 340 lineto
+1.000000 setlinewidth
+375 336 lineto
+1.000000 setlinewidth
+376 331 lineto
+1.000000 setlinewidth
+376 327 lineto
+1.000000 setlinewidth
+376 322 lineto
+1.000000 setlinewidth
+376 318 lineto
+1.000000 setlinewidth
+377 314 lineto
+1.000000 setlinewidth
+377 310 lineto
+1.000000 setlinewidth
+377 305 lineto
+1.000000 setlinewidth
+377 301 lineto
+1.000000 setlinewidth
+378 297 lineto
+1.000000 setlinewidth
+378 293 lineto
+1.000000 setlinewidth
+378 290 lineto
+1.000000 setlinewidth
+378 286 lineto
+1.000000 setlinewidth
+379 282 lineto
+1.000000 setlinewidth
+379 278 lineto
+1.000000 setlinewidth
+379 274 lineto
+1.000000 setlinewidth
+379 270 lineto
+1.000000 setlinewidth
+380 267 lineto
+1.000000 setlinewidth
+380 263 lineto
+1.000000 setlinewidth
+380 259 lineto
+1.000000 setlinewidth
+380 256 lineto
+1.000000 setlinewidth
+381 253 lineto
+1.000000 setlinewidth
+381 250 lineto
+1.000000 setlinewidth
+381 247 lineto
+1.000000 setlinewidth
+381 244 lineto
+1.000000 setlinewidth
+382 241 lineto
+1.000000 setlinewidth
+382 239 lineto
+1.000000 setlinewidth
+382 237 lineto
+1.000000 setlinewidth
+382 235 lineto
+1.000000 setlinewidth
+383 232 lineto
+1.000000 setlinewidth
+383 231 lineto
+1.000000 setlinewidth
+383 229 lineto
+1.000000 setlinewidth
+383 227 lineto
+1.000000 setlinewidth
+384 226 lineto
+1.000000 setlinewidth
+384 224 lineto
+1.000000 setlinewidth
+384 223 lineto
+1.000000 setlinewidth
+384 221 lineto
+1.000000 setlinewidth
+385 220 lineto
+1.000000 setlinewidth
+385 219 lineto
+1.000000 setlinewidth
+385 218 lineto
+1.000000 setlinewidth
+385 217 lineto
+1.000000 setlinewidth
+386 216 lineto
+1.000000 setlinewidth
+386 215 lineto
+1.000000 setlinewidth
+386 214 lineto
+1.000000 setlinewidth
+386 213 lineto
+1.000000 setlinewidth
+387 213 lineto
+1.000000 setlinewidth
+387 212 lineto
+1.000000 setlinewidth
+387 211 lineto
+1.000000 setlinewidth
+387 210 lineto
+1.000000 setlinewidth
+388 210 lineto
+1.000000 setlinewidth
+388 209 lineto
+1.000000 setlinewidth
+388 208 lineto
+1.000000 setlinewidth
+388 207 lineto
+1.000000 setlinewidth
+389 207 lineto
+1.000000 setlinewidth
+389 206 lineto
+1.000000 setlinewidth
+389 205 lineto
+1.000000 setlinewidth
+390 205 lineto
+1.000000 setlinewidth
+390 204 lineto
+1.000000 setlinewidth
+391 203 lineto
+1.000000 setlinewidth
+391 202 lineto
+1.000000 setlinewidth
+392 201 lineto
+1.000000 setlinewidth
+392 200 lineto
+1.000000 setlinewidth
+393 200 lineto
+1.000000 setlinewidth
+393 199 lineto
+1.000000 setlinewidth
+393 198 lineto
+1.000000 setlinewidth
+394 198 lineto
+1.000000 setlinewidth
+394 197 lineto
+1.000000 setlinewidth
+395 196 lineto
+1.000000 setlinewidth
+395 195 lineto
+1.000000 setlinewidth
+396 194 lineto
+1.000000 setlinewidth
+396 193 lineto
+1.000000 setlinewidth
+397 193 lineto
+1.000000 setlinewidth
+397 192 lineto
+1.000000 setlinewidth
+397 191 lineto
+1.000000 setlinewidth
+398 191 lineto
+1.000000 setlinewidth
+398 190 lineto
+1.000000 setlinewidth
+398 189 lineto
+1.000000 setlinewidth
+399 189 lineto
+1.000000 setlinewidth
+399 188 lineto
+1.000000 setlinewidth
+399 187 lineto
+1.000000 setlinewidth
+400 187 lineto
+1.000000 setlinewidth
+400 186 lineto
+1.000000 setlinewidth
+400 185 lineto
+1.000000 setlinewidth
+400 184 lineto
+1.000000 setlinewidth
+401 184 lineto
+1.000000 setlinewidth
+401 183 lineto
+1.000000 setlinewidth
+402 182 lineto
+1.000000 setlinewidth
+402 181 lineto
+1.000000 setlinewidth
+403 181 lineto
+1.000000 setlinewidth
+404 181 lineto
+1.000000 setlinewidth
+405 181 lineto
+1.000000 setlinewidth
+405 182 lineto
+1.000000 setlinewidth
+406 182 lineto
+1.000000 setlinewidth
+406 183 lineto
+1.000000 setlinewidth
+406 184 lineto
+1.000000 setlinewidth
+407 185 lineto
+1.000000 setlinewidth
+407 186 lineto
+1.000000 setlinewidth
+407 187 lineto
+1.000000 setlinewidth
+408 188 lineto
+1.000000 setlinewidth
+408 190 lineto
+1.000000 setlinewidth
+408 191 lineto
+1.000000 setlinewidth
+408 193 lineto
+1.000000 setlinewidth
+409 194 lineto
+1.000000 setlinewidth
+409 196 lineto
+1.000000 setlinewidth
+409 199 lineto
+1.000000 setlinewidth
+409 201 lineto
+1.000000 setlinewidth
+410 204 lineto
+1.000000 setlinewidth
+410 206 lineto
+1.000000 setlinewidth
+410 209 lineto
+1.000000 setlinewidth
+410 212 lineto
+1.000000 setlinewidth
+411 215 lineto
+1.000000 setlinewidth
+411 219 lineto
+1.000000 setlinewidth
+411 222 lineto
+1.000000 setlinewidth
+411 226 lineto
+1.000000 setlinewidth
+412 229 lineto
+1.000000 setlinewidth
+412 233 lineto
+1.000000 setlinewidth
+412 237 lineto
+1.000000 setlinewidth
+412 240 lineto
+1.000000 setlinewidth
+412 244 lineto
+1.000000 setlinewidth
+413 248 lineto
+1.000000 setlinewidth
+413 252 lineto
+1.000000 setlinewidth
+413 257 lineto
+1.000000 setlinewidth
+413 261 lineto
+1.000000 setlinewidth
+414 265 lineto
+1.000000 setlinewidth
+414 269 lineto
+1.000000 setlinewidth
+414 273 lineto
+1.000000 setlinewidth
+414 277 lineto
+1.000000 setlinewidth
+415 281 lineto
+1.000000 setlinewidth
+415 285 lineto
+1.000000 setlinewidth
+415 289 lineto
+1.000000 setlinewidth
+415 293 lineto
+1.000000 setlinewidth
+416 297 lineto
+1.000000 setlinewidth
+416 301 lineto
+1.000000 setlinewidth
+416 305 lineto
+1.000000 setlinewidth
+416 309 lineto
+1.000000 setlinewidth
+417 312 lineto
+1.000000 setlinewidth
+417 316 lineto
+1.000000 setlinewidth
+417 320 lineto
+1.000000 setlinewidth
+417 324 lineto
+1.000000 setlinewidth
+418 328 lineto
+1.000000 setlinewidth
+418 332 lineto
+1.000000 setlinewidth
+418 335 lineto
+1.000000 setlinewidth
+418 339 lineto
+1.000000 setlinewidth
+419 343 lineto
+1.000000 setlinewidth
+419 347 lineto
+1.000000 setlinewidth
+419 351 lineto
+1.000000 setlinewidth
+419 354 lineto
+1.000000 setlinewidth
+420 358 lineto
+1.000000 setlinewidth
+420 362 lineto
+1.000000 setlinewidth
+420 365 lineto
+1.000000 setlinewidth
+420 369 lineto
+1.000000 setlinewidth
+421 372 lineto
+1.000000 setlinewidth
+421 376 lineto
+1.000000 setlinewidth
+421 379 lineto
+1.000000 setlinewidth
+421 383 lineto
+1.000000 setlinewidth
+422 386 lineto
+1.000000 setlinewidth
+422 390 lineto
+1.000000 setlinewidth
+422 393 lineto
+1.000000 setlinewidth
+422 396 lineto
+1.000000 setlinewidth
+423 399 lineto
+1.000000 setlinewidth
+423 403 lineto
+1.000000 setlinewidth
+423 406 lineto
+1.000000 setlinewidth
+423 409 lineto
+1.000000 setlinewidth
+424 412 lineto
+1.000000 setlinewidth
+424 415 lineto
+1.000000 setlinewidth
+424 418 lineto
+1.000000 setlinewidth
+424 421 lineto
+1.000000 setlinewidth
+424 423 lineto
+1.000000 setlinewidth
+425 426 lineto
+1.000000 setlinewidth
+425 429 lineto
+1.000000 setlinewidth
+425 431 lineto
+1.000000 setlinewidth
+425 434 lineto
+1.000000 setlinewidth
+426 436 lineto
+1.000000 setlinewidth
+426 439 lineto
+1.000000 setlinewidth
+426 441 lineto
+1.000000 setlinewidth
+426 443 lineto
+1.000000 setlinewidth
+427 445 lineto
+1.000000 setlinewidth
+427 447 lineto
+1.000000 setlinewidth
+427 449 lineto
+1.000000 setlinewidth
+427 451 lineto
+1.000000 setlinewidth
+428 453 lineto
+1.000000 setlinewidth
+428 455 lineto
+1.000000 setlinewidth
+428 457 lineto
+1.000000 setlinewidth
+428 458 lineto
+1.000000 setlinewidth
+429 460 lineto
+1.000000 setlinewidth
+429 461 lineto
+1.000000 setlinewidth
+429 463 lineto
+1.000000 setlinewidth
+429 464 lineto
+1.000000 setlinewidth
+430 466 lineto
+1.000000 setlinewidth
+430 467 lineto
+1.000000 setlinewidth
+430 468 lineto
+1.000000 setlinewidth
+430 470 lineto
+1.000000 setlinewidth
+431 471 lineto
+1.000000 setlinewidth
+431 472 lineto
+1.000000 setlinewidth
+431 473 lineto
+1.000000 setlinewidth
+431 474 lineto
+1.000000 setlinewidth
+432 475 lineto
+1.000000 setlinewidth
+432 476 lineto
+1.000000 setlinewidth
+432 477 lineto
+1.000000 setlinewidth
+432 478 lineto
+1.000000 setlinewidth
+433 479 lineto
+1.000000 setlinewidth
+433 480 lineto
+1.000000 setlinewidth
+433 481 lineto
+1.000000 setlinewidth
+433 482 lineto
+1.000000 setlinewidth
+434 482 lineto
+1.000000 setlinewidth
+434 483 lineto
+1.000000 setlinewidth
+434 484 lineto
+1.000000 setlinewidth
+434 485 lineto
+1.000000 setlinewidth
+435 485 lineto
+1.000000 setlinewidth
+435 486 lineto
+1.000000 setlinewidth
+435 487 lineto
+1.000000 setlinewidth
+436 488 lineto
+1.000000 setlinewidth
+436 489 lineto
+1.000000 setlinewidth
+436 490 lineto
+1.000000 setlinewidth
+437 490 lineto
+1.000000 setlinewidth
+437 491 lineto
+1.000000 setlinewidth
+437 492 lineto
+1.000000 setlinewidth
+437 493 lineto
+1.000000 setlinewidth
+438 493 lineto
+1.000000 setlinewidth
+438 494 lineto
+1.000000 setlinewidth
+438 495 lineto
+1.000000 setlinewidth
+439 495 lineto
+1.000000 setlinewidth
+439 496 lineto
+1.000000 setlinewidth
+439 497 lineto
+1.000000 setlinewidth
+440 497 lineto
+1.000000 setlinewidth
+440 498 lineto
+1.000000 setlinewidth
+440 499 lineto
+1.000000 setlinewidth
+441 499 lineto
+1.000000 setlinewidth
+441 500 lineto
+1.000000 setlinewidth
+441 501 lineto
+1.000000 setlinewidth
+442 502 lineto
+1.000000 setlinewidth
+442 503 lineto
+1.000000 setlinewidth
+442 504 lineto
+1.000000 setlinewidth
+443 505 lineto
+1.000000 setlinewidth
+443 506 lineto
+1.000000 setlinewidth
+443 507 lineto
+1.000000 setlinewidth
+444 507 lineto
+1.000000 setlinewidth
+444 508 lineto
+1.000000 setlinewidth
+444 509 lineto
+1.000000 setlinewidth
+444 510 lineto
+1.000000 setlinewidth
+445 511 lineto
+1.000000 setlinewidth
+445 512 lineto
+1.000000 setlinewidth
+445 513 lineto
+1.000000 setlinewidth
+446 513 lineto
+1.000000 setlinewidth
+446 514 lineto
+1.000000 setlinewidth
+446 515 lineto
+1.000000 setlinewidth
+447 516 lineto
+1.000000 setlinewidth
+447 517 lineto
+1.000000 setlinewidth
+448 517 lineto
+1.000000 setlinewidth
+449 517 lineto
+1.000000 setlinewidth
+449 516 lineto
+1.000000 setlinewidth
+450 515 lineto
+1.000000 setlinewidth
+450 514 lineto
+1.000000 setlinewidth
+450 513 lineto
+1.000000 setlinewidth
+451 512 lineto
+1.000000 setlinewidth
+451 511 lineto
+1.000000 setlinewidth
+451 510 lineto
+1.000000 setlinewidth
+451 509 lineto
+1.000000 setlinewidth
+452 508 lineto
+1.000000 setlinewidth
+452 506 lineto
+1.000000 setlinewidth
+452 505 lineto
+1.000000 setlinewidth
+452 503 lineto
+1.000000 setlinewidth
+453 501 lineto
+1.000000 setlinewidth
+453 500 lineto
+1.000000 setlinewidth
+453 497 lineto
+1.000000 setlinewidth
+453 495 lineto
+1.000000 setlinewidth
+454 493 lineto
+1.000000 setlinewidth
+454 491 lineto
+1.000000 setlinewidth
+454 488 lineto
+1.000000 setlinewidth
+454 486 lineto
+1.000000 setlinewidth
+455 483 lineto
+1.000000 setlinewidth
+455 480 lineto
+1.000000 setlinewidth
+455 477 lineto
+1.000000 setlinewidth
+455 474 lineto
+1.000000 setlinewidth
+456 471 lineto
+1.000000 setlinewidth
+456 468 lineto
+1.000000 setlinewidth
+456 464 lineto
+1.000000 setlinewidth
+456 461 lineto
+1.000000 setlinewidth
+457 457 lineto
+1.000000 setlinewidth
+457 454 lineto
+1.000000 setlinewidth
+457 450 lineto
+1.000000 setlinewidth
+457 446 lineto
+1.000000 setlinewidth
+458 443 lineto
+1.000000 setlinewidth
+458 439 lineto
+1.000000 setlinewidth
+458 435 lineto
+1.000000 setlinewidth
+458 431 lineto
+1.000000 setlinewidth
+459 427 lineto
+1.000000 setlinewidth
+459 423 lineto
+1.000000 setlinewidth
+459 419 lineto
+1.000000 setlinewidth
+459 415 lineto
+1.000000 setlinewidth
+460 410 lineto
+1.000000 setlinewidth
+460 406 lineto
+1.000000 setlinewidth
+460 402 lineto
+1.000000 setlinewidth
+460 398 lineto
+1.000000 setlinewidth
+461 394 lineto
+1.000000 setlinewidth
+461 389 lineto
+1.000000 setlinewidth
+461 385 lineto
+1.000000 setlinewidth
+461 381 lineto
+1.000000 setlinewidth
+461 376 lineto
+1.000000 setlinewidth
+462 372 lineto
+1.000000 setlinewidth
+462 368 lineto
+1.000000 setlinewidth
+462 363 lineto
+1.000000 setlinewidth
+462 359 lineto
+1.000000 setlinewidth
+463 355 lineto
+1.000000 setlinewidth
+463 350 lineto
+1.000000 setlinewidth
+463 346 lineto
+1.000000 setlinewidth
+463 341 lineto
+1.000000 setlinewidth
+464 337 lineto
+1.000000 setlinewidth
+464 332 lineto
+1.000000 setlinewidth
+464 328 lineto
+1.000000 setlinewidth
+464 324 lineto
+1.000000 setlinewidth
+465 319 lineto
+1.000000 setlinewidth
+465 315 lineto
+1.000000 setlinewidth
+465 311 lineto
+1.000000 setlinewidth
+465 307 lineto
+1.000000 setlinewidth
+466 302 lineto
+1.000000 setlinewidth
+466 298 lineto
+1.000000 setlinewidth
+466 294 lineto
+1.000000 setlinewidth
+466 291 lineto
+1.000000 setlinewidth
+467 287 lineto
+1.000000 setlinewidth
+467 283 lineto
+1.000000 setlinewidth
+467 279 lineto
+1.000000 setlinewidth
+467 275 lineto
+1.000000 setlinewidth
+468 272 lineto
+1.000000 setlinewidth
+468 268 lineto
+1.000000 setlinewidth
+468 264 lineto
+1.000000 setlinewidth
+468 260 lineto
+1.000000 setlinewidth
+469 257 lineto
+1.000000 setlinewidth
+469 254 lineto
+1.000000 setlinewidth
+469 251 lineto
+1.000000 setlinewidth
+469 248 lineto
+1.000000 setlinewidth
+470 245 lineto
+1.000000 setlinewidth
+470 242 lineto
+1.000000 setlinewidth
+470 240 lineto
+1.000000 setlinewidth
+470 237 lineto
+1.000000 setlinewidth
+471 235 lineto
+1.000000 setlinewidth
+471 233 lineto
+1.000000 setlinewidth
+471 231 lineto
+1.000000 setlinewidth
+471 229 lineto
+1.000000 setlinewidth
+472 228 lineto
+1.000000 setlinewidth
+472 226 lineto
+1.000000 setlinewidth
+472 224 lineto
+1.000000 setlinewidth
+472 223 lineto
+1.000000 setlinewidth
+473 222 lineto
+1.000000 setlinewidth
+473 220 lineto
+1.000000 setlinewidth
+473 219 lineto
+1.000000 setlinewidth
+473 218 lineto
+1.000000 setlinewidth
+473 217 lineto
+1.000000 setlinewidth
+474 216 lineto
+1.000000 setlinewidth
+474 215 lineto
+1.000000 setlinewidth
+474 214 lineto
+1.000000 setlinewidth
+475 213 lineto
+1.000000 setlinewidth
+475 212 lineto
+1.000000 setlinewidth
+475 211 lineto
+1.000000 setlinewidth
+476 210 lineto
+1.000000 setlinewidth
+476 209 lineto
+1.000000 setlinewidth
+476 208 lineto
+1.000000 setlinewidth
+477 208 lineto
+1.000000 setlinewidth
+477 207 lineto
+1.000000 setlinewidth
+477 206 lineto
+1.000000 setlinewidth
+478 206 lineto
+1.000000 setlinewidth
+478 205 lineto
+1.000000 setlinewidth
+478 204 lineto
+1.000000 setlinewidth
+479 204 lineto
+1.000000 setlinewidth
+479 203 lineto
+1.000000 setlinewidth
+479 202 lineto
+1.000000 setlinewidth
+480 202 lineto
+1.000000 setlinewidth
+480 201 lineto
+1.000000 setlinewidth
+481 200 lineto
+1.000000 setlinewidth
+481 199 lineto
+1.000000 setlinewidth
+482 199 lineto
+1.000000 setlinewidth
+482 198 lineto
+1.000000 setlinewidth
+482 197 lineto
+1.000000 setlinewidth
+483 197 lineto
+1.000000 setlinewidth
+483 196 lineto
+1.000000 setlinewidth
+483 195 lineto
+1.000000 setlinewidth
+484 195 lineto
+1.000000 setlinewidth
+484 194 lineto
+1.000000 setlinewidth
+485 193 lineto
+1.000000 setlinewidth
+485 192 lineto
+1.000000 setlinewidth
+486 191 lineto
+1.000000 setlinewidth
+486 190 lineto
+1.000000 setlinewidth
+486 189 lineto
+1.000000 setlinewidth
+487 189 lineto
+1.000000 setlinewidth
+487 188 lineto
+1.000000 setlinewidth
+487 187 lineto
+1.000000 setlinewidth
+488 187 lineto
+1.000000 setlinewidth
+488 186 lineto
+1.000000 setlinewidth
+stroke
+newpath
+488 186 moveto
+488 185 lineto
+1.000000 setlinewidth
+489 185 lineto
+1.000000 setlinewidth
+489 184 lineto
+1.000000 setlinewidth
+489 183 lineto
+1.000000 setlinewidth
+490 183 lineto
+1.000000 setlinewidth
+490 182 lineto
+1.000000 setlinewidth
+491 181 lineto
+1.000000 setlinewidth
+492 181 lineto
+1.000000 setlinewidth
+493 181 lineto
+1.000000 setlinewidth
+494 182 lineto
+1.000000 setlinewidth
+494 183 lineto
+1.000000 setlinewidth
+495 184 lineto
+1.000000 setlinewidth
+495 185 lineto
+1.000000 setlinewidth
+495 186 lineto
+1.000000 setlinewidth
+496 187 lineto
+1.000000 setlinewidth
+496 188 lineto
+1.000000 setlinewidth
+496 189 lineto
+1.000000 setlinewidth
+496 191 lineto
+1.000000 setlinewidth
+497 192 lineto
+1.000000 setlinewidth
+497 194 lineto
+1.000000 setlinewidth
+497 196 lineto
+1.000000 setlinewidth
+497 198 lineto
+1.000000 setlinewidth
+498 200 lineto
+1.000000 setlinewidth
+498 203 lineto
+1.000000 setlinewidth
+498 206 lineto
+1.000000 setlinewidth
+498 208 lineto
+1.000000 setlinewidth
+498 211 lineto
+1.000000 setlinewidth
+499 215 lineto
+1.000000 setlinewidth
+499 218 lineto
+1.000000 setlinewidth
+499 221 lineto
+1.000000 setlinewidth
+499 225 lineto
+1.000000 setlinewidth
+500 228 lineto
+1.000000 setlinewidth
+500 232 lineto
+1.000000 setlinewidth
+500 236 lineto
+1.000000 setlinewidth
+500 239 lineto
+1.000000 setlinewidth
+501 243 lineto
+1.000000 setlinewidth
+501 247 lineto
+1.000000 setlinewidth
+501 251 lineto
+1.000000 setlinewidth
+501 255 lineto
+1.000000 setlinewidth
+502 260 lineto
+1.000000 setlinewidth
+502 264 lineto
+1.000000 setlinewidth
+502 268 lineto
+1.000000 setlinewidth
+502 272 lineto
+1.000000 setlinewidth
+503 276 lineto
+1.000000 setlinewidth
+503 280 lineto
+1.000000 setlinewidth
+503 284 lineto
+1.000000 setlinewidth
+503 288 lineto
+1.000000 setlinewidth
+504 292 lineto
+1.000000 setlinewidth
+504 296 lineto
+1.000000 setlinewidth
+504 300 lineto
+1.000000 setlinewidth
+504 304 lineto
+1.000000 setlinewidth
+505 307 lineto
+1.000000 setlinewidth
+505 311 lineto
+1.000000 setlinewidth
+505 315 lineto
+1.000000 setlinewidth
+505 319 lineto
+1.000000 setlinewidth
+506 323 lineto
+1.000000 setlinewidth
+506 327 lineto
+1.000000 setlinewidth
+506 331 lineto
+1.000000 setlinewidth
+506 334 lineto
+1.000000 setlinewidth
+507 338 lineto
+1.000000 setlinewidth
+507 342 lineto
+1.000000 setlinewidth
+507 346 lineto
+1.000000 setlinewidth
+507 350 lineto
+1.000000 setlinewidth
+508 353 lineto
+1.000000 setlinewidth
+508 357 lineto
+1.000000 setlinewidth
+508 361 lineto
+1.000000 setlinewidth
+508 364 lineto
+1.000000 setlinewidth
+509 368 lineto
+1.000000 setlinewidth
+509 371 lineto
+1.000000 setlinewidth
+509 375 lineto
+1.000000 setlinewidth
+509 378 lineto
+1.000000 setlinewidth
+510 382 lineto
+1.000000 setlinewidth
+510 385 lineto
+1.000000 setlinewidth
+510 389 lineto
+1.000000 setlinewidth
+510 392 lineto
+1.000000 setlinewidth
+510 395 lineto
+1.000000 setlinewidth
+511 399 lineto
+1.000000 setlinewidth
+511 402 lineto
+1.000000 setlinewidth
+511 405 lineto
+1.000000 setlinewidth
+511 408 lineto
+1.000000 setlinewidth
+512 411 lineto
+1.000000 setlinewidth
+512 414 lineto
+1.000000 setlinewidth
+512 417 lineto
+1.000000 setlinewidth
+512 420 lineto
+1.000000 setlinewidth
+513 423 lineto
+1.000000 setlinewidth
+513 425 lineto
+1.000000 setlinewidth
+513 428 lineto
+1.000000 setlinewidth
+513 431 lineto
+1.000000 setlinewidth
+514 433 lineto
+1.000000 setlinewidth
+514 436 lineto
+1.000000 setlinewidth
+514 438 lineto
+1.000000 setlinewidth
+514 440 lineto
+1.000000 setlinewidth
+515 442 lineto
+1.000000 setlinewidth
+515 445 lineto
+1.000000 setlinewidth
+515 447 lineto
+1.000000 setlinewidth
+515 449 lineto
+1.000000 setlinewidth
+516 451 lineto
+1.000000 setlinewidth
+516 453 lineto
+1.000000 setlinewidth
+516 454 lineto
+1.000000 setlinewidth
+516 456 lineto
+1.000000 setlinewidth
+517 458 lineto
+1.000000 setlinewidth
+517 459 lineto
+1.000000 setlinewidth
+517 461 lineto
+1.000000 setlinewidth
+517 462 lineto
+1.000000 setlinewidth
+518 464 lineto
+1.000000 setlinewidth
+518 465 lineto
+1.000000 setlinewidth
+518 467 lineto
+1.000000 setlinewidth
+518 468 lineto
+1.000000 setlinewidth
+519 469 lineto
+1.000000 setlinewidth
+519 470 lineto
+1.000000 setlinewidth
+519 472 lineto
+1.000000 setlinewidth
+519 473 lineto
+1.000000 setlinewidth
+520 474 lineto
+1.000000 setlinewidth
+520 475 lineto
+1.000000 setlinewidth
+520 476 lineto
+1.000000 setlinewidth
+520 477 lineto
+1.000000 setlinewidth
+521 478 lineto
+1.000000 setlinewidth
+521 479 lineto
+1.000000 setlinewidth
+521 480 lineto
+1.000000 setlinewidth
+521 481 lineto
+1.000000 setlinewidth
+522 481 lineto
+1.000000 setlinewidth
+522 482 lineto
+1.000000 setlinewidth
+522 483 lineto
+1.000000 setlinewidth
+522 484 lineto
+1.000000 setlinewidth
+523 485 lineto
+1.000000 setlinewidth
+523 486 lineto
+1.000000 setlinewidth
+523 487 lineto
+1.000000 setlinewidth
+524 488 lineto
+1.000000 setlinewidth
+524 489 lineto
+1.000000 setlinewidth
+524 490 lineto
+1.000000 setlinewidth
+525 490 lineto
+1.000000 setlinewidth
+525 491 lineto
+1.000000 setlinewidth
+525 492 lineto
+1.000000 setlinewidth
+526 492 lineto
+1.000000 setlinewidth
+526 493 lineto
+1.000000 setlinewidth
+526 494 lineto
+1.000000 setlinewidth
+527 494 lineto
+1.000000 setlinewidth
+527 495 lineto
+1.000000 setlinewidth
+527 496 lineto
+1.000000 setlinewidth
+528 496 lineto
+1.000000 setlinewidth
+528 497 lineto
+1.000000 setlinewidth
+528 498 lineto
+1.000000 setlinewidth
+529 499 lineto
+1.000000 setlinewidth
+529 500 lineto
+1.000000 setlinewidth
+530 501 lineto
+1.000000 setlinewidth
+530 502 lineto
+1.000000 setlinewidth
+530 503 lineto
+1.000000 setlinewidth
+531 504 lineto
+1.000000 setlinewidth
+531 505 lineto
+1.000000 setlinewidth
+531 506 lineto
+1.000000 setlinewidth
+532 507 lineto
+1.000000 setlinewidth
+532 508 lineto
+1.000000 setlinewidth
+532 509 lineto
+1.000000 setlinewidth
+533 510 lineto
+1.000000 setlinewidth
+533 511 lineto
+1.000000 setlinewidth
+533 512 lineto
+1.000000 setlinewidth
+534 513 lineto
+1.000000 setlinewidth
+534 514 lineto
+1.000000 setlinewidth
+534 515 lineto
+1.000000 setlinewidth
+535 515 lineto
+1.000000 setlinewidth
+535 516 lineto
+1.000000 setlinewidth
+535 517 lineto
+1.000000 setlinewidth
+536 517 lineto
+1.000000 setlinewidth
+537 517 lineto
+1.000000 setlinewidth
+537 516 lineto
+1.000000 setlinewidth
+538 516 lineto
+1.000000 setlinewidth
+538 515 lineto
+1.000000 setlinewidth
+538 514 lineto
+1.000000 setlinewidth
+539 513 lineto
+1.000000 setlinewidth
+539 512 lineto
+1.000000 setlinewidth
+539 511 lineto
+1.000000 setlinewidth
+540 509 lineto
+1.000000 setlinewidth
+540 508 lineto
+1.000000 setlinewidth
+540 507 lineto
+1.000000 setlinewidth
+540 505 lineto
+1.000000 setlinewidth
+541 504 lineto
+1.000000 setlinewidth
+541 502 lineto
+1.000000 setlinewidth
+541 500 lineto
+1.000000 setlinewidth
+541 498 lineto
+1.000000 setlinewidth
+542 496 lineto
+1.000000 setlinewidth
+542 494 lineto
+1.000000 setlinewidth
+542 491 lineto
+1.000000 setlinewidth
+542 489 lineto
+1.000000 setlinewidth
+543 486 lineto
+1.000000 setlinewidth
+543 484 lineto
+1.000000 setlinewidth
+543 481 lineto
+1.000000 setlinewidth
+543 478 lineto
+1.000000 setlinewidth
+544 475 lineto
+1.000000 setlinewidth
+544 472 lineto
+1.000000 setlinewidth
+544 469 lineto
+1.000000 setlinewidth
+544 465 lineto
+1.000000 setlinewidth
+545 462 lineto
+1.000000 setlinewidth
+545 458 lineto
+1.000000 setlinewidth
+545 455 lineto
+1.000000 setlinewidth
+545 451 lineto
+1.000000 setlinewidth
+546 447 lineto
+1.000000 setlinewidth
+546 444 lineto
+1.000000 setlinewidth
+546 440 lineto
+1.000000 setlinewidth
+546 436 lineto
+1.000000 setlinewidth
+547 432 lineto
+1.000000 setlinewidth
+547 428 lineto
+1.000000 setlinewidth
+547 424 lineto
+1.000000 setlinewidth
+547 420 lineto
+1.000000 setlinewidth
+547 416 lineto
+1.000000 setlinewidth
+548 412 lineto
+1.000000 setlinewidth
+548 407 lineto
+1.000000 setlinewidth
+548 403 lineto
+1.000000 setlinewidth
+548 399 lineto
+1.000000 setlinewidth
+549 395 lineto
+1.000000 setlinewidth
+549 391 lineto
+1.000000 setlinewidth
+549 386 lineto
+1.000000 setlinewidth
+549 382 lineto
+1.000000 setlinewidth
+550 378 lineto
+1.000000 setlinewidth
+550 373 lineto
+1.000000 setlinewidth
+550 369 lineto
+1.000000 setlinewidth
+550 365 lineto
+1.000000 setlinewidth
+551 360 lineto
+1.000000 setlinewidth
+551 356 lineto
+1.000000 setlinewidth
+551 351 lineto
+1.000000 setlinewidth
+551 347 lineto
+1.000000 setlinewidth
+552 343 lineto
+1.000000 setlinewidth
+552 338 lineto
+1.000000 setlinewidth
+552 334 lineto
+1.000000 setlinewidth
+552 329 lineto
+1.000000 setlinewidth
+553 325 lineto
+1.000000 setlinewidth
+553 321 lineto
+1.000000 setlinewidth
+553 316 lineto
+1.000000 setlinewidth
+553 312 lineto
+1.000000 setlinewidth
+554 308 lineto
+1.000000 setlinewidth
+554 304 lineto
+1.000000 setlinewidth
+554 300 lineto
+1.000000 setlinewidth
+554 296 lineto
+1.000000 setlinewidth
+555 292 lineto
+1.000000 setlinewidth
+555 288 lineto
+1.000000 setlinewidth
+555 284 lineto
+1.000000 setlinewidth
+555 280 lineto
+1.000000 setlinewidth
+556 277 lineto
+1.000000 setlinewidth
+556 273 lineto
+1.000000 setlinewidth
+556 269 lineto
+1.000000 setlinewidth
+556 265 lineto
+1.000000 setlinewidth
+557 261 lineto
+1.000000 setlinewidth
+557 258 lineto
+1.000000 setlinewidth
+557 255 lineto
+1.000000 setlinewidth
+557 251 lineto
+1.000000 setlinewidth
+558 248 lineto
+1.000000 setlinewidth
+558 246 lineto
+1.000000 setlinewidth
+558 243 lineto
+1.000000 setlinewidth
+558 240 lineto
+1.000000 setlinewidth
+559 238 lineto
+1.000000 setlinewidth
+559 236 lineto
+1.000000 setlinewidth
+559 234 lineto
+1.000000 setlinewidth
+559 232 lineto
+1.000000 setlinewidth
+559 230 lineto
+1.000000 setlinewidth
+560 228 lineto
+1.000000 setlinewidth
+560 226 lineto
+1.000000 setlinewidth
+560 225 lineto
+1.000000 setlinewidth
+560 223 lineto
+1.000000 setlinewidth
+561 222 lineto
+1.000000 setlinewidth
+561 221 lineto
+1.000000 setlinewidth
+561 220 lineto
+1.000000 setlinewidth
+561 218 lineto
+1.000000 setlinewidth
+562 217 lineto
+1.000000 setlinewidth
+562 216 lineto
+1.000000 setlinewidth
+562 215 lineto
+1.000000 setlinewidth
+563 214 lineto
+1.000000 setlinewidth
+563 213 lineto
+1.000000 setlinewidth
+563 212 lineto
+1.000000 setlinewidth
+563 211 lineto
+1.000000 setlinewidth
+564 211 lineto
+1.000000 setlinewidth
+564 210 lineto
+1.000000 setlinewidth
+564 209 lineto
+1.000000 setlinewidth
+565 208 lineto
+1.000000 setlinewidth
+565 207 lineto
+1.000000 setlinewidth
+566 206 lineto
+1.000000 setlinewidth
+566 205 lineto
+1.000000 setlinewidth
+567 204 lineto
+1.000000 setlinewidth
+567 203 lineto
+1.000000 setlinewidth
+568 203 lineto
+1.000000 setlinewidth
+568 202 lineto
+1.000000 setlinewidth
+stroke
+[3 3] 0 setdash
+newpath
+78 586 moveto
+102 586 lineto
+1.000000 setlinewidth
+stroke
+[] 0 setdash
+108 582 moveto
+0 rotate
+(v(y2)) show
+-0 rotate
+[3 3] 0 setdash
+newpath
+78 345 moveto
+79 345 lineto
+1.000000 setlinewidth
+80 345 lineto
+1.000000 setlinewidth
+81 345 lineto
+1.000000 setlinewidth
+82 345 lineto
+1.000000 setlinewidth
+83 345 lineto
+1.000000 setlinewidth
+84 345 lineto
+1.000000 setlinewidth
+85 345 lineto
+1.000000 setlinewidth
+86 345 lineto
+1.000000 setlinewidth
+87 345 lineto
+1.000000 setlinewidth
+88 345 lineto
+1.000000 setlinewidth
+89 345 lineto
+1.000000 setlinewidth
+90 345 lineto
+1.000000 setlinewidth
+91 345 lineto
+1.000000 setlinewidth
+92 345 lineto
+1.000000 setlinewidth
+93 345 lineto
+1.000000 setlinewidth
+94 345 lineto
+1.000000 setlinewidth
+95 345 lineto
+1.000000 setlinewidth
+96 345 lineto
+1.000000 setlinewidth
+97 345 lineto
+1.000000 setlinewidth
+98 345 lineto
+1.000000 setlinewidth
+99 345 lineto
+1.000000 setlinewidth
+100 345 lineto
+1.000000 setlinewidth
+101 345 lineto
+1.000000 setlinewidth
+102 345 lineto
+1.000000 setlinewidth
+103 345 lineto
+1.000000 setlinewidth
+104 345 lineto
+1.000000 setlinewidth
+105 345 lineto
+1.000000 setlinewidth
+106 345 lineto
+1.000000 setlinewidth
+107 345 lineto
+1.000000 setlinewidth
+108 345 lineto
+1.000000 setlinewidth
+109 345 lineto
+1.000000 setlinewidth
+110 345 lineto
+1.000000 setlinewidth
+111 345 lineto
+1.000000 setlinewidth
+112 345 lineto
+1.000000 setlinewidth
+113 345 lineto
+1.000000 setlinewidth
+114 345 lineto
+1.000000 setlinewidth
+115 345 lineto
+1.000000 setlinewidth
+116 345 lineto
+1.000000 setlinewidth
+117 345 lineto
+1.000000 setlinewidth
+118 345 lineto
+1.000000 setlinewidth
+119 345 lineto
+1.000000 setlinewidth
+120 345 lineto
+1.000000 setlinewidth
+121 345 lineto
+1.000000 setlinewidth
+122 345 lineto
+1.000000 setlinewidth
+123 345 lineto
+1.000000 setlinewidth
+124 345 lineto
+1.000000 setlinewidth
+125 345 lineto
+1.000000 setlinewidth
+126 345 lineto
+1.000000 setlinewidth
+127 345 lineto
+1.000000 setlinewidth
+128 345 lineto
+1.000000 setlinewidth
+129 345 lineto
+1.000000 setlinewidth
+130 345 lineto
+1.000000 setlinewidth
+131 345 lineto
+1.000000 setlinewidth
+132 345 lineto
+1.000000 setlinewidth
+133 345 lineto
+1.000000 setlinewidth
+134 345 lineto
+1.000000 setlinewidth
+135 345 lineto
+1.000000 setlinewidth
+136 345 lineto
+1.000000 setlinewidth
+137 345 lineto
+1.000000 setlinewidth
+138 345 lineto
+1.000000 setlinewidth
+139 345 lineto
+1.000000 setlinewidth
+140 345 lineto
+1.000000 setlinewidth
+141 345 lineto
+1.000000 setlinewidth
+142 345 lineto
+1.000000 setlinewidth
+143 345 lineto
+1.000000 setlinewidth
+144 345 lineto
+1.000000 setlinewidth
+145 345 lineto
+1.000000 setlinewidth
+146 345 lineto
+1.000000 setlinewidth
+147 345 lineto
+1.000000 setlinewidth
+148 345 lineto
+1.000000 setlinewidth
+149 345 lineto
+1.000000 setlinewidth
+150 345 lineto
+1.000000 setlinewidth
+151 345 lineto
+1.000000 setlinewidth
+152 345 lineto
+1.000000 setlinewidth
+153 345 lineto
+1.000000 setlinewidth
+154 345 lineto
+1.000000 setlinewidth
+155 345 lineto
+1.000000 setlinewidth
+156 345 lineto
+1.000000 setlinewidth
+157 345 lineto
+1.000000 setlinewidth
+158 345 lineto
+1.000000 setlinewidth
+159 345 lineto
+1.000000 setlinewidth
+160 345 lineto
+1.000000 setlinewidth
+161 345 lineto
+1.000000 setlinewidth
+162 345 lineto
+1.000000 setlinewidth
+163 345 lineto
+1.000000 setlinewidth
+164 345 lineto
+1.000000 setlinewidth
+165 345 lineto
+1.000000 setlinewidth
+166 345 lineto
+1.000000 setlinewidth
+167 345 lineto
+1.000000 setlinewidth
+168 345 lineto
+1.000000 setlinewidth
+169 345 lineto
+1.000000 setlinewidth
+170 345 lineto
+1.000000 setlinewidth
+171 345 lineto
+1.000000 setlinewidth
+172 345 lineto
+1.000000 setlinewidth
+173 345 lineto
+1.000000 setlinewidth
+174 345 lineto
+1.000000 setlinewidth
+175 345 lineto
+1.000000 setlinewidth
+176 345 lineto
+1.000000 setlinewidth
+177 345 lineto
+1.000000 setlinewidth
+178 345 lineto
+1.000000 setlinewidth
+179 345 lineto
+1.000000 setlinewidth
+180 345 lineto
+1.000000 setlinewidth
+181 345 lineto
+1.000000 setlinewidth
+182 345 lineto
+1.000000 setlinewidth
+183 345 lineto
+1.000000 setlinewidth
+184 345 lineto
+1.000000 setlinewidth
+185 345 lineto
+1.000000 setlinewidth
+186 345 lineto
+1.000000 setlinewidth
+187 345 lineto
+1.000000 setlinewidth
+188 345 lineto
+1.000000 setlinewidth
+189 345 lineto
+1.000000 setlinewidth
+190 345 lineto
+1.000000 setlinewidth
+191 345 lineto
+1.000000 setlinewidth
+192 345 lineto
+1.000000 setlinewidth
+193 345 lineto
+1.000000 setlinewidth
+194 345 lineto
+1.000000 setlinewidth
+195 345 lineto
+1.000000 setlinewidth
+196 345 lineto
+1.000000 setlinewidth
+197 345 lineto
+1.000000 setlinewidth
+198 345 lineto
+1.000000 setlinewidth
+199 345 lineto
+1.000000 setlinewidth
+200 345 lineto
+1.000000 setlinewidth
+201 345 lineto
+1.000000 setlinewidth
+202 345 lineto
+1.000000 setlinewidth
+203 345 lineto
+1.000000 setlinewidth
+204 345 lineto
+1.000000 setlinewidth
+205 345 lineto
+1.000000 setlinewidth
+206 345 lineto
+1.000000 setlinewidth
+207 345 lineto
+1.000000 setlinewidth
+208 345 lineto
+1.000000 setlinewidth
+209 345 lineto
+1.000000 setlinewidth
+210 345 lineto
+1.000000 setlinewidth
+211 345 lineto
+1.000000 setlinewidth
+212 345 lineto
+1.000000 setlinewidth
+213 345 lineto
+1.000000 setlinewidth
+213 344 lineto
+1.000000 setlinewidth
+214 344 lineto
+1.000000 setlinewidth
+215 344 lineto
+1.000000 setlinewidth
+216 344 lineto
+1.000000 setlinewidth
+217 344 lineto
+1.000000 setlinewidth
+218 344 lineto
+1.000000 setlinewidth
+219 344 lineto
+1.000000 setlinewidth
+219 343 lineto
+1.000000 setlinewidth
+220 343 lineto
+1.000000 setlinewidth
+221 343 lineto
+1.000000 setlinewidth
+222 343 lineto
+1.000000 setlinewidth
+223 343 lineto
+1.000000 setlinewidth
+224 343 lineto
+1.000000 setlinewidth
+225 343 lineto
+1.000000 setlinewidth
+226 343 lineto
+1.000000 setlinewidth
+227 343 lineto
+1.000000 setlinewidth
+228 343 lineto
+1.000000 setlinewidth
+229 343 lineto
+1.000000 setlinewidth
+230 343 lineto
+1.000000 setlinewidth
+231 343 lineto
+1.000000 setlinewidth
+232 343 lineto
+1.000000 setlinewidth
+233 343 lineto
+1.000000 setlinewidth
+234 344 lineto
+1.000000 setlinewidth
+235 344 lineto
+1.000000 setlinewidth
+236 344 lineto
+1.000000 setlinewidth
+236 345 lineto
+1.000000 setlinewidth
+237 345 lineto
+1.000000 setlinewidth
+238 345 lineto
+1.000000 setlinewidth
+238 346 lineto
+1.000000 setlinewidth
+239 346 lineto
+1.000000 setlinewidth
+239 347 lineto
+1.000000 setlinewidth
+240 347 lineto
+1.000000 setlinewidth
+240 348 lineto
+1.000000 setlinewidth
+241 348 lineto
+1.000000 setlinewidth
+241 349 lineto
+1.000000 setlinewidth
+242 349 lineto
+1.000000 setlinewidth
+242 350 lineto
+1.000000 setlinewidth
+243 350 lineto
+1.000000 setlinewidth
+243 351 lineto
+1.000000 setlinewidth
+244 351 lineto
+1.000000 setlinewidth
+244 352 lineto
+1.000000 setlinewidth
+245 352 lineto
+1.000000 setlinewidth
+245 353 lineto
+1.000000 setlinewidth
+246 353 lineto
+1.000000 setlinewidth
+246 354 lineto
+1.000000 setlinewidth
+247 355 lineto
+1.000000 setlinewidth
+247 356 lineto
+1.000000 setlinewidth
+248 356 lineto
+1.000000 setlinewidth
+248 357 lineto
+1.000000 setlinewidth
+249 357 lineto
+1.000000 setlinewidth
+249 358 lineto
+1.000000 setlinewidth
+250 358 lineto
+1.000000 setlinewidth
+250 359 lineto
+1.000000 setlinewidth
+251 360 lineto
+1.000000 setlinewidth
+251 361 lineto
+1.000000 setlinewidth
+252 361 lineto
+1.000000 setlinewidth
+252 362 lineto
+1.000000 setlinewidth
+253 362 lineto
+1.000000 setlinewidth
+253 363 lineto
+1.000000 setlinewidth
+254 363 lineto
+1.000000 setlinewidth
+254 364 lineto
+1.000000 setlinewidth
+255 364 lineto
+1.000000 setlinewidth
+256 364 lineto
+1.000000 setlinewidth
+257 365 lineto
+1.000000 setlinewidth
+258 365 lineto
+1.000000 setlinewidth
+258 364 lineto
+1.000000 setlinewidth
+259 364 lineto
+1.000000 setlinewidth
+260 363 lineto
+1.000000 setlinewidth
+261 362 lineto
+1.000000 setlinewidth
+261 361 lineto
+1.000000 setlinewidth
+262 361 lineto
+1.000000 setlinewidth
+262 360 lineto
+1.000000 setlinewidth
+262 359 lineto
+1.000000 setlinewidth
+263 359 lineto
+1.000000 setlinewidth
+263 358 lineto
+1.000000 setlinewidth
+263 357 lineto
+1.000000 setlinewidth
+264 356 lineto
+1.000000 setlinewidth
+264 355 lineto
+1.000000 setlinewidth
+264 354 lineto
+1.000000 setlinewidth
+265 353 lineto
+1.000000 setlinewidth
+265 352 lineto
+1.000000 setlinewidth
+265 351 lineto
+1.000000 setlinewidth
+265 350 lineto
+1.000000 setlinewidth
+265 349 lineto
+1.000000 setlinewidth
+266 348 lineto
+1.000000 setlinewidth
+266 347 lineto
+1.000000 setlinewidth
+266 346 lineto
+1.000000 setlinewidth
+266 345 lineto
+1.000000 setlinewidth
+267 344 lineto
+1.000000 setlinewidth
+267 342 lineto
+1.000000 setlinewidth
+267 341 lineto
+1.000000 setlinewidth
+267 340 lineto
+1.000000 setlinewidth
+268 338 lineto
+1.000000 setlinewidth
+268 337 lineto
+1.000000 setlinewidth
+268 336 lineto
+1.000000 setlinewidth
+268 334 lineto
+1.000000 setlinewidth
+269 333 lineto
+1.000000 setlinewidth
+269 331 lineto
+1.000000 setlinewidth
+269 330 lineto
+1.000000 setlinewidth
+269 328 lineto
+1.000000 setlinewidth
+270 326 lineto
+1.000000 setlinewidth
+270 325 lineto
+1.000000 setlinewidth
+270 323 lineto
+1.000000 setlinewidth
+270 321 lineto
+1.000000 setlinewidth
+271 319 lineto
+1.000000 setlinewidth
+271 318 lineto
+1.000000 setlinewidth
+271 316 lineto
+1.000000 setlinewidth
+271 314 lineto
+1.000000 setlinewidth
+272 312 lineto
+1.000000 setlinewidth
+272 310 lineto
+1.000000 setlinewidth
+272 308 lineto
+1.000000 setlinewidth
+272 306 lineto
+1.000000 setlinewidth
+273 304 lineto
+1.000000 setlinewidth
+273 302 lineto
+1.000000 setlinewidth
+273 300 lineto
+1.000000 setlinewidth
+273 298 lineto
+1.000000 setlinewidth
+274 296 lineto
+1.000000 setlinewidth
+274 293 lineto
+1.000000 setlinewidth
+274 291 lineto
+1.000000 setlinewidth
+274 289 lineto
+1.000000 setlinewidth
+275 287 lineto
+1.000000 setlinewidth
+275 284 lineto
+1.000000 setlinewidth
+275 282 lineto
+1.000000 setlinewidth
+275 280 lineto
+1.000000 setlinewidth
+276 277 lineto
+1.000000 setlinewidth
+276 275 lineto
+1.000000 setlinewidth
+276 272 lineto
+1.000000 setlinewidth
+276 270 lineto
+1.000000 setlinewidth
+277 268 lineto
+1.000000 setlinewidth
+277 265 lineto
+1.000000 setlinewidth
+277 263 lineto
+1.000000 setlinewidth
+277 260 lineto
+1.000000 setlinewidth
+277 258 lineto
+1.000000 setlinewidth
+278 256 lineto
+1.000000 setlinewidth
+278 253 lineto
+1.000000 setlinewidth
+278 251 lineto
+1.000000 setlinewidth
+278 249 lineto
+1.000000 setlinewidth
+279 247 lineto
+1.000000 setlinewidth
+279 245 lineto
+1.000000 setlinewidth
+279 243 lineto
+1.000000 setlinewidth
+279 241 lineto
+1.000000 setlinewidth
+280 239 lineto
+1.000000 setlinewidth
+280 237 lineto
+1.000000 setlinewidth
+280 235 lineto
+1.000000 setlinewidth
+280 233 lineto
+1.000000 setlinewidth
+281 232 lineto
+1.000000 setlinewidth
+281 230 lineto
+1.000000 setlinewidth
+281 228 lineto
+1.000000 setlinewidth
+281 227 lineto
+1.000000 setlinewidth
+282 225 lineto
+1.000000 setlinewidth
+282 224 lineto
+1.000000 setlinewidth
+282 223 lineto
+1.000000 setlinewidth
+282 221 lineto
+1.000000 setlinewidth
+283 220 lineto
+1.000000 setlinewidth
+283 219 lineto
+1.000000 setlinewidth
+283 218 lineto
+1.000000 setlinewidth
+283 216 lineto
+1.000000 setlinewidth
+284 215 lineto
+1.000000 setlinewidth
+284 214 lineto
+1.000000 setlinewidth
+284 213 lineto
+1.000000 setlinewidth
+284 212 lineto
+1.000000 setlinewidth
+285 212 lineto
+1.000000 setlinewidth
+285 211 lineto
+1.000000 setlinewidth
+285 210 lineto
+1.000000 setlinewidth
+285 209 lineto
+1.000000 setlinewidth
+286 209 lineto
+1.000000 setlinewidth
+286 208 lineto
+1.000000 setlinewidth
+286 207 lineto
+1.000000 setlinewidth
+287 207 lineto
+1.000000 setlinewidth
+287 206 lineto
+1.000000 setlinewidth
+288 205 lineto
+1.000000 setlinewidth
+289 205 lineto
+1.000000 setlinewidth
+289 206 lineto
+1.000000 setlinewidth
+290 206 lineto
+1.000000 setlinewidth
+290 207 lineto
+1.000000 setlinewidth
+290 208 lineto
+1.000000 setlinewidth
+290 209 lineto
+1.000000 setlinewidth
+291 209 lineto
+1.000000 setlinewidth
+291 211 lineto
+1.000000 setlinewidth
+291 212 lineto
+1.000000 setlinewidth
+291 213 lineto
+1.000000 setlinewidth
+292 215 lineto
+1.000000 setlinewidth
+292 216 lineto
+1.000000 setlinewidth
+292 218 lineto
+1.000000 setlinewidth
+292 220 lineto
+1.000000 setlinewidth
+293 222 lineto
+1.000000 setlinewidth
+293 224 lineto
+1.000000 setlinewidth
+293 227 lineto
+1.000000 setlinewidth
+293 229 lineto
+1.000000 setlinewidth
+294 232 lineto
+1.000000 setlinewidth
+294 235 lineto
+1.000000 setlinewidth
+294 238 lineto
+1.000000 setlinewidth
+294 241 lineto
+1.000000 setlinewidth
+295 244 lineto
+1.000000 setlinewidth
+295 247 lineto
+1.000000 setlinewidth
+295 250 lineto
+1.000000 setlinewidth
+295 254 lineto
+1.000000 setlinewidth
+296 257 lineto
+1.000000 setlinewidth
+296 261 lineto
+1.000000 setlinewidth
+296 265 lineto
+1.000000 setlinewidth
+296 268 lineto
+1.000000 setlinewidth
+297 272 lineto
+1.000000 setlinewidth
+297 276 lineto
+1.000000 setlinewidth
+297 279 lineto
+1.000000 setlinewidth
+297 283 lineto
+1.000000 setlinewidth
+298 286 lineto
+1.000000 setlinewidth
+298 290 lineto
+1.000000 setlinewidth
+298 294 lineto
+1.000000 setlinewidth
+298 297 lineto
+1.000000 setlinewidth
+299 301 lineto
+1.000000 setlinewidth
+299 305 lineto
+1.000000 setlinewidth
+299 308 lineto
+1.000000 setlinewidth
+299 312 lineto
+1.000000 setlinewidth
+300 316 lineto
+1.000000 setlinewidth
+300 319 lineto
+1.000000 setlinewidth
+300 323 lineto
+1.000000 setlinewidth
+300 327 lineto
+1.000000 setlinewidth
+301 330 lineto
+1.000000 setlinewidth
+301 334 lineto
+1.000000 setlinewidth
+301 338 lineto
+1.000000 setlinewidth
+301 341 lineto
+1.000000 setlinewidth
+302 345 lineto
+1.000000 setlinewidth
+302 349 lineto
+1.000000 setlinewidth
+302 352 lineto
+1.000000 setlinewidth
+302 356 lineto
+1.000000 setlinewidth
+302 360 lineto
+1.000000 setlinewidth
+303 363 lineto
+1.000000 setlinewidth
+303 367 lineto
+1.000000 setlinewidth
+303 370 lineto
+1.000000 setlinewidth
+303 374 lineto
+1.000000 setlinewidth
+304 377 lineto
+1.000000 setlinewidth
+304 381 lineto
+1.000000 setlinewidth
+304 384 lineto
+1.000000 setlinewidth
+304 388 lineto
+1.000000 setlinewidth
+305 391 lineto
+1.000000 setlinewidth
+305 394 lineto
+1.000000 setlinewidth
+305 397 lineto
+1.000000 setlinewidth
+305 401 lineto
+1.000000 setlinewidth
+306 404 lineto
+1.000000 setlinewidth
+306 407 lineto
+1.000000 setlinewidth
+306 410 lineto
+1.000000 setlinewidth
+306 413 lineto
+1.000000 setlinewidth
+307 416 lineto
+1.000000 setlinewidth
+307 419 lineto
+1.000000 setlinewidth
+307 422 lineto
+1.000000 setlinewidth
+307 424 lineto
+1.000000 setlinewidth
+308 427 lineto
+1.000000 setlinewidth
+308 430 lineto
+1.000000 setlinewidth
+308 432 lineto
+1.000000 setlinewidth
+308 435 lineto
+1.000000 setlinewidth
+309 437 lineto
+1.000000 setlinewidth
+309 439 lineto
+1.000000 setlinewidth
+309 442 lineto
+1.000000 setlinewidth
+309 444 lineto
+1.000000 setlinewidth
+310 446 lineto
+1.000000 setlinewidth
+310 448 lineto
+1.000000 setlinewidth
+310 450 lineto
+1.000000 setlinewidth
+310 452 lineto
+1.000000 setlinewidth
+311 454 lineto
+1.000000 setlinewidth
+311 455 lineto
+1.000000 setlinewidth
+311 457 lineto
+1.000000 setlinewidth
+311 459 lineto
+1.000000 setlinewidth
+312 460 lineto
+1.000000 setlinewidth
+312 462 lineto
+1.000000 setlinewidth
+312 463 lineto
+1.000000 setlinewidth
+312 465 lineto
+1.000000 setlinewidth
+313 466 lineto
+1.000000 setlinewidth
+313 467 lineto
+1.000000 setlinewidth
+313 469 lineto
+1.000000 setlinewidth
+313 470 lineto
+1.000000 setlinewidth
+314 471 lineto
+1.000000 setlinewidth
+314 472 lineto
+1.000000 setlinewidth
+314 473 lineto
+1.000000 setlinewidth
+314 475 lineto
+1.000000 setlinewidth
+314 476 lineto
+1.000000 setlinewidth
+315 477 lineto
+1.000000 setlinewidth
+315 478 lineto
+1.000000 setlinewidth
+315 479 lineto
+1.000000 setlinewidth
+316 480 lineto
+1.000000 setlinewidth
+316 481 lineto
+1.000000 setlinewidth
+316 482 lineto
+1.000000 setlinewidth
+316 483 lineto
+1.000000 setlinewidth
+317 484 lineto
+1.000000 setlinewidth
+317 485 lineto
+1.000000 setlinewidth
+317 486 lineto
+1.000000 setlinewidth
+318 487 lineto
+1.000000 setlinewidth
+318 488 lineto
+1.000000 setlinewidth
+319 489 lineto
+1.000000 setlinewidth
+319 490 lineto
+1.000000 setlinewidth
+319 491 lineto
+1.000000 setlinewidth
+320 491 lineto
+1.000000 setlinewidth
+320 492 lineto
+1.000000 setlinewidth
+320 493 lineto
+1.000000 setlinewidth
+321 494 lineto
+1.000000 setlinewidth
+321 495 lineto
+1.000000 setlinewidth
+322 496 lineto
+1.000000 setlinewidth
+322 497 lineto
+1.000000 setlinewidth
+323 498 lineto
+1.000000 setlinewidth
+323 499 lineto
+1.000000 setlinewidth
+323 500 lineto
+1.000000 setlinewidth
+324 500 lineto
+1.000000 setlinewidth
+324 501 lineto
+1.000000 setlinewidth
+324 502 lineto
+1.000000 setlinewidth
+325 503 lineto
+1.000000 setlinewidth
+325 504 lineto
+1.000000 setlinewidth
+325 505 lineto
+1.000000 setlinewidth
+326 506 lineto
+1.000000 setlinewidth
+326 507 lineto
+1.000000 setlinewidth
+326 508 lineto
+1.000000 setlinewidth
+326 509 lineto
+1.000000 setlinewidth
+327 510 lineto
+1.000000 setlinewidth
+327 511 lineto
+1.000000 setlinewidth
+327 512 lineto
+1.000000 setlinewidth
+328 513 lineto
+1.000000 setlinewidth
+328 514 lineto
+1.000000 setlinewidth
+328 515 lineto
+1.000000 setlinewidth
+329 515 lineto
+1.000000 setlinewidth
+329 516 lineto
+1.000000 setlinewidth
+330 517 lineto
+1.000000 setlinewidth
+331 517 lineto
+1.000000 setlinewidth
+331 516 lineto
+1.000000 setlinewidth
+332 516 lineto
+1.000000 setlinewidth
+332 515 lineto
+1.000000 setlinewidth
+332 514 lineto
+1.000000 setlinewidth
+333 513 lineto
+1.000000 setlinewidth
+333 512 lineto
+1.000000 setlinewidth
+333 511 lineto
+1.000000 setlinewidth
+334 510 lineto
+1.000000 setlinewidth
+334 508 lineto
+1.000000 setlinewidth
+334 507 lineto
+1.000000 setlinewidth
+334 506 lineto
+1.000000 setlinewidth
+335 504 lineto
+1.000000 setlinewidth
+335 502 lineto
+1.000000 setlinewidth
+335 501 lineto
+1.000000 setlinewidth
+335 499 lineto
+1.000000 setlinewidth
+336 497 lineto
+1.000000 setlinewidth
+336 494 lineto
+1.000000 setlinewidth
+336 492 lineto
+1.000000 setlinewidth
+336 490 lineto
+1.000000 setlinewidth
+337 487 lineto
+1.000000 setlinewidth
+337 484 lineto
+1.000000 setlinewidth
+337 482 lineto
+1.000000 setlinewidth
+337 479 lineto
+1.000000 setlinewidth
+338 476 lineto
+1.000000 setlinewidth
+338 473 lineto
+1.000000 setlinewidth
+338 470 lineto
+1.000000 setlinewidth
+338 466 lineto
+1.000000 setlinewidth
+339 463 lineto
+1.000000 setlinewidth
+339 459 lineto
+1.000000 setlinewidth
+339 456 lineto
+1.000000 setlinewidth
+339 452 lineto
+1.000000 setlinewidth
+339 449 lineto
+1.000000 setlinewidth
+340 445 lineto
+1.000000 setlinewidth
+340 441 lineto
+1.000000 setlinewidth
+340 437 lineto
+1.000000 setlinewidth
+340 433 lineto
+1.000000 setlinewidth
+341 429 lineto
+1.000000 setlinewidth
+341 425 lineto
+1.000000 setlinewidth
+341 421 lineto
+1.000000 setlinewidth
+341 417 lineto
+1.000000 setlinewidth
+342 413 lineto
+1.000000 setlinewidth
+342 409 lineto
+1.000000 setlinewidth
+342 405 lineto
+1.000000 setlinewidth
+342 400 lineto
+1.000000 setlinewidth
+343 396 lineto
+1.000000 setlinewidth
+343 392 lineto
+1.000000 setlinewidth
+343 388 lineto
+1.000000 setlinewidth
+343 383 lineto
+1.000000 setlinewidth
+344 379 lineto
+1.000000 setlinewidth
+344 375 lineto
+1.000000 setlinewidth
+344 370 lineto
+1.000000 setlinewidth
+344 366 lineto
+1.000000 setlinewidth
+345 362 lineto
+1.000000 setlinewidth
+345 357 lineto
+1.000000 setlinewidth
+345 353 lineto
+1.000000 setlinewidth
+345 348 lineto
+1.000000 setlinewidth
+346 344 lineto
+1.000000 setlinewidth
+346 340 lineto
+1.000000 setlinewidth
+346 335 lineto
+1.000000 setlinewidth
+346 331 lineto
+1.000000 setlinewidth
+347 326 lineto
+1.000000 setlinewidth
+347 322 lineto
+1.000000 setlinewidth
+347 318 lineto
+1.000000 setlinewidth
+347 313 lineto
+1.000000 setlinewidth
+348 309 lineto
+1.000000 setlinewidth
+348 305 lineto
+1.000000 setlinewidth
+348 301 lineto
+1.000000 setlinewidth
+348 297 lineto
+1.000000 setlinewidth
+349 293 lineto
+1.000000 setlinewidth
+349 289 lineto
+1.000000 setlinewidth
+349 285 lineto
+1.000000 setlinewidth
+349 282 lineto
+1.000000 setlinewidth
+350 278 lineto
+1.000000 setlinewidth
+350 274 lineto
+1.000000 setlinewidth
+350 270 lineto
+1.000000 setlinewidth
+350 266 lineto
+1.000000 setlinewidth
+351 263 lineto
+1.000000 setlinewidth
+351 259 lineto
+1.000000 setlinewidth
+351 256 lineto
+1.000000 setlinewidth
+351 252 lineto
+1.000000 setlinewidth
+351 249 lineto
+1.000000 setlinewidth
+352 247 lineto
+1.000000 setlinewidth
+352 244 lineto
+1.000000 setlinewidth
+352 241 lineto
+1.000000 setlinewidth
+352 239 lineto
+1.000000 setlinewidth
+353 236 lineto
+1.000000 setlinewidth
+353 234 lineto
+1.000000 setlinewidth
+353 232 lineto
+1.000000 setlinewidth
+353 230 lineto
+1.000000 setlinewidth
+354 229 lineto
+1.000000 setlinewidth
+354 227 lineto
+1.000000 setlinewidth
+354 225 lineto
+1.000000 setlinewidth
+354 224 lineto
+1.000000 setlinewidth
+355 223 lineto
+1.000000 setlinewidth
+355 221 lineto
+1.000000 setlinewidth
+355 220 lineto
+1.000000 setlinewidth
+355 219 lineto
+1.000000 setlinewidth
+356 218 lineto
+1.000000 setlinewidth
+356 217 lineto
+1.000000 setlinewidth
+356 216 lineto
+1.000000 setlinewidth
+356 215 lineto
+1.000000 setlinewidth
+357 214 lineto
+1.000000 setlinewidth
+357 213 lineto
+1.000000 setlinewidth
+357 212 lineto
+1.000000 setlinewidth
+358 211 lineto
+1.000000 setlinewidth
+358 210 lineto
+1.000000 setlinewidth
+358 209 lineto
+1.000000 setlinewidth
+359 209 lineto
+1.000000 setlinewidth
+359 208 lineto
+1.000000 setlinewidth
+359 207 lineto
+1.000000 setlinewidth
+360 206 lineto
+1.000000 setlinewidth
+360 205 lineto
+1.000000 setlinewidth
+361 204 lineto
+1.000000 setlinewidth
+361 203 lineto
+1.000000 setlinewidth
+362 203 lineto
+1.000000 setlinewidth
+362 202 lineto
+1.000000 setlinewidth
+362 201 lineto
+1.000000 setlinewidth
+363 201 lineto
+1.000000 setlinewidth
+363 200 lineto
+1.000000 setlinewidth
+363 199 lineto
+1.000000 setlinewidth
+364 199 lineto
+1.000000 setlinewidth
+364 198 lineto
+1.000000 setlinewidth
+365 197 lineto
+1.000000 setlinewidth
+365 196 lineto
+1.000000 setlinewidth
+366 195 lineto
+1.000000 setlinewidth
+366 194 lineto
+1.000000 setlinewidth
+367 193 lineto
+1.000000 setlinewidth
+367 192 lineto
+1.000000 setlinewidth
+368 192 lineto
+1.000000 setlinewidth
+368 191 lineto
+1.000000 setlinewidth
+368 190 lineto
+1.000000 setlinewidth
+369 190 lineto
+1.000000 setlinewidth
+369 189 lineto
+1.000000 setlinewidth
+369 188 lineto
+1.000000 setlinewidth
+370 188 lineto
+1.000000 setlinewidth
+370 187 lineto
+1.000000 setlinewidth
+370 186 lineto
+1.000000 setlinewidth
+371 185 lineto
+1.000000 setlinewidth
+371 184 lineto
+1.000000 setlinewidth
+372 183 lineto
+1.000000 setlinewidth
+372 182 lineto
+1.000000 setlinewidth
+373 182 lineto
+1.000000 setlinewidth
+373 181 lineto
+1.000000 setlinewidth
+374 181 lineto
+1.000000 setlinewidth
+375 181 lineto
+1.000000 setlinewidth
+376 181 lineto
+1.000000 setlinewidth
+376 182 lineto
+1.000000 setlinewidth
+376 183 lineto
+1.000000 setlinewidth
+377 183 lineto
+1.000000 setlinewidth
+377 184 lineto
+1.000000 setlinewidth
+377 185 lineto
+1.000000 setlinewidth
+378 186 lineto
+1.000000 setlinewidth
+378 187 lineto
+1.000000 setlinewidth
+378 189 lineto
+1.000000 setlinewidth
+378 190 lineto
+1.000000 setlinewidth
+379 191 lineto
+1.000000 setlinewidth
+379 193 lineto
+1.000000 setlinewidth
+379 195 lineto
+1.000000 setlinewidth
+379 197 lineto
+1.000000 setlinewidth
+380 199 lineto
+1.000000 setlinewidth
+380 201 lineto
+1.000000 setlinewidth
+380 204 lineto
+1.000000 setlinewidth
+380 207 lineto
+1.000000 setlinewidth
+381 210 lineto
+1.000000 setlinewidth
+381 213 lineto
+1.000000 setlinewidth
+381 216 lineto
+1.000000 setlinewidth
+381 219 lineto
+1.000000 setlinewidth
+382 222 lineto
+1.000000 setlinewidth
+382 226 lineto
+1.000000 setlinewidth
+382 230 lineto
+1.000000 setlinewidth
+382 233 lineto
+1.000000 setlinewidth
+383 237 lineto
+1.000000 setlinewidth
+383 241 lineto
+1.000000 setlinewidth
+383 245 lineto
+1.000000 setlinewidth
+383 249 lineto
+1.000000 setlinewidth
+384 253 lineto
+1.000000 setlinewidth
+384 257 lineto
+1.000000 setlinewidth
+384 261 lineto
+1.000000 setlinewidth
+384 265 lineto
+1.000000 setlinewidth
+385 270 lineto
+1.000000 setlinewidth
+385 274 lineto
+1.000000 setlinewidth
+385 278 lineto
+1.000000 setlinewidth
+385 282 lineto
+1.000000 setlinewidth
+386 286 lineto
+1.000000 setlinewidth
+386 290 lineto
+1.000000 setlinewidth
+386 293 lineto
+1.000000 setlinewidth
+386 297 lineto
+1.000000 setlinewidth
+387 301 lineto
+1.000000 setlinewidth
+387 305 lineto
+1.000000 setlinewidth
+387 309 lineto
+1.000000 setlinewidth
+387 313 lineto
+1.000000 setlinewidth
+388 317 lineto
+1.000000 setlinewidth
+388 320 lineto
+1.000000 setlinewidth
+388 324 lineto
+1.000000 setlinewidth
+388 328 lineto
+1.000000 setlinewidth
+388 332 lineto
+1.000000 setlinewidth
+389 336 lineto
+1.000000 setlinewidth
+389 340 lineto
+1.000000 setlinewidth
+389 343 lineto
+1.000000 setlinewidth
+389 347 lineto
+1.000000 setlinewidth
+390 351 lineto
+1.000000 setlinewidth
+390 355 lineto
+1.000000 setlinewidth
+390 358 lineto
+1.000000 setlinewidth
+390 362 lineto
+1.000000 setlinewidth
+391 366 lineto
+1.000000 setlinewidth
+391 369 lineto
+1.000000 setlinewidth
+391 373 lineto
+1.000000 setlinewidth
+391 376 lineto
+1.000000 setlinewidth
+392 380 lineto
+1.000000 setlinewidth
+392 383 lineto
+1.000000 setlinewidth
+392 387 lineto
+1.000000 setlinewidth
+392 390 lineto
+1.000000 setlinewidth
+393 393 lineto
+1.000000 setlinewidth
+393 397 lineto
+1.000000 setlinewidth
+393 400 lineto
+1.000000 setlinewidth
+393 403 lineto
+1.000000 setlinewidth
+394 406 lineto
+1.000000 setlinewidth
+394 409 lineto
+1.000000 setlinewidth
+394 412 lineto
+1.000000 setlinewidth
+394 415 lineto
+1.000000 setlinewidth
+395 418 lineto
+1.000000 setlinewidth
+395 421 lineto
+1.000000 setlinewidth
+395 424 lineto
+1.000000 setlinewidth
+395 426 lineto
+1.000000 setlinewidth
+396 429 lineto
+1.000000 setlinewidth
+396 432 lineto
+1.000000 setlinewidth
+396 434 lineto
+1.000000 setlinewidth
+396 437 lineto
+1.000000 setlinewidth
+397 439 lineto
+1.000000 setlinewidth
+397 441 lineto
+1.000000 setlinewidth
+397 443 lineto
+1.000000 setlinewidth
+397 445 lineto
+1.000000 setlinewidth
+398 448 lineto
+1.000000 setlinewidth
+398 450 lineto
+1.000000 setlinewidth
+398 451 lineto
+1.000000 setlinewidth
+398 453 lineto
+1.000000 setlinewidth
+399 455 lineto
+1.000000 setlinewidth
+399 457 lineto
+1.000000 setlinewidth
+399 458 lineto
+1.000000 setlinewidth
+399 460 lineto
+1.000000 setlinewidth
+400 462 lineto
+1.000000 setlinewidth
+400 463 lineto
+1.000000 setlinewidth
+400 464 lineto
+1.000000 setlinewidth
+400 466 lineto
+1.000000 setlinewidth
+400 467 lineto
+1.000000 setlinewidth
+401 468 lineto
+1.000000 setlinewidth
+401 470 lineto
+1.000000 setlinewidth
+401 471 lineto
+1.000000 setlinewidth
+401 472 lineto
+1.000000 setlinewidth
+402 473 lineto
+1.000000 setlinewidth
+402 474 lineto
+1.000000 setlinewidth
+402 475 lineto
+1.000000 setlinewidth
+402 476 lineto
+1.000000 setlinewidth
+403 477 lineto
+1.000000 setlinewidth
+403 478 lineto
+1.000000 setlinewidth
+403 479 lineto
+1.000000 setlinewidth
+403 480 lineto
+1.000000 setlinewidth
+404 481 lineto
+1.000000 setlinewidth
+404 482 lineto
+1.000000 setlinewidth
+404 483 lineto
+1.000000 setlinewidth
+405 484 lineto
+1.000000 setlinewidth
+405 485 lineto
+1.000000 setlinewidth
+405 486 lineto
+1.000000 setlinewidth
+406 487 lineto
+1.000000 setlinewidth
+406 488 lineto
+1.000000 setlinewidth
+406 489 lineto
+1.000000 setlinewidth
+407 489 lineto
+1.000000 setlinewidth
+407 490 lineto
+1.000000 setlinewidth
+407 491 lineto
+1.000000 setlinewidth
+408 492 lineto
+1.000000 setlinewidth
+408 493 lineto
+1.000000 setlinewidth
+409 494 lineto
+1.000000 setlinewidth
+409 495 lineto
+1.000000 setlinewidth
+410 496 lineto
+1.000000 setlinewidth
+410 497 lineto
+1.000000 setlinewidth
+411 498 lineto
+1.000000 setlinewidth
+411 499 lineto
+1.000000 setlinewidth
+412 500 lineto
+1.000000 setlinewidth
+412 501 lineto
+1.000000 setlinewidth
+412 502 lineto
+1.000000 setlinewidth
+412 503 lineto
+1.000000 setlinewidth
+413 503 lineto
+1.000000 setlinewidth
+413 504 lineto
+1.000000 setlinewidth
+413 505 lineto
+1.000000 setlinewidth
+414 506 lineto
+1.000000 setlinewidth
+414 507 lineto
+1.000000 setlinewidth
+414 508 lineto
+1.000000 setlinewidth
+415 509 lineto
+1.000000 setlinewidth
+415 510 lineto
+1.000000 setlinewidth
+415 511 lineto
+1.000000 setlinewidth
+416 512 lineto
+1.000000 setlinewidth
+416 513 lineto
+1.000000 setlinewidth
+416 514 lineto
+1.000000 setlinewidth
+417 515 lineto
+1.000000 setlinewidth
+417 516 lineto
+1.000000 setlinewidth
+418 517 lineto
+1.000000 setlinewidth
+419 517 lineto
+1.000000 setlinewidth
+420 517 lineto
+1.000000 setlinewidth
+420 516 lineto
+1.000000 setlinewidth
+420 515 lineto
+1.000000 setlinewidth
+421 515 lineto
+1.000000 setlinewidth
+421 514 lineto
+1.000000 setlinewidth
+421 513 lineto
+1.000000 setlinewidth
+421 512 lineto
+1.000000 setlinewidth
+422 511 lineto
+1.000000 setlinewidth
+422 510 lineto
+1.000000 setlinewidth
+422 509 lineto
+1.000000 setlinewidth
+422 508 lineto
+1.000000 setlinewidth
+423 506 lineto
+1.000000 setlinewidth
+423 505 lineto
+1.000000 setlinewidth
+423 503 lineto
+1.000000 setlinewidth
+423 501 lineto
+1.000000 setlinewidth
+424 499 lineto
+1.000000 setlinewidth
+424 497 lineto
+1.000000 setlinewidth
+424 495 lineto
+1.000000 setlinewidth
+424 493 lineto
+1.000000 setlinewidth
+424 490 lineto
+1.000000 setlinewidth
+425 488 lineto
+1.000000 setlinewidth
+425 485 lineto
+1.000000 setlinewidth
+425 483 lineto
+1.000000 setlinewidth
+425 480 lineto
+1.000000 setlinewidth
+426 477 lineto
+1.000000 setlinewidth
+426 474 lineto
+1.000000 setlinewidth
+426 471 lineto
+1.000000 setlinewidth
+426 467 lineto
+1.000000 setlinewidth
+427 464 lineto
+1.000000 setlinewidth
+427 461 lineto
+1.000000 setlinewidth
+427 457 lineto
+1.000000 setlinewidth
+427 453 lineto
+1.000000 setlinewidth
+428 450 lineto
+1.000000 setlinewidth
+428 446 lineto
+1.000000 setlinewidth
+428 442 lineto
+1.000000 setlinewidth
+428 438 lineto
+1.000000 setlinewidth
+429 434 lineto
+1.000000 setlinewidth
+429 430 lineto
+1.000000 setlinewidth
+429 426 lineto
+1.000000 setlinewidth
+429 422 lineto
+1.000000 setlinewidth
+430 418 lineto
+1.000000 setlinewidth
+430 414 lineto
+1.000000 setlinewidth
+430 410 lineto
+1.000000 setlinewidth
+430 406 lineto
+1.000000 setlinewidth
+431 402 lineto
+1.000000 setlinewidth
+431 397 lineto
+1.000000 setlinewidth
+431 393 lineto
+1.000000 setlinewidth
+431 389 lineto
+1.000000 setlinewidth
+432 385 lineto
+1.000000 setlinewidth
+432 380 lineto
+1.000000 setlinewidth
+432 376 lineto
+1.000000 setlinewidth
+432 372 lineto
+1.000000 setlinewidth
+433 367 lineto
+1.000000 setlinewidth
+433 363 lineto
+1.000000 setlinewidth
+433 359 lineto
+1.000000 setlinewidth
+433 354 lineto
+1.000000 setlinewidth
+434 350 lineto
+1.000000 setlinewidth
+434 345 lineto
+1.000000 setlinewidth
+434 341 lineto
+1.000000 setlinewidth
+434 336 lineto
+1.000000 setlinewidth
+435 332 lineto
+1.000000 setlinewidth
+435 328 lineto
+1.000000 setlinewidth
+435 323 lineto
+1.000000 setlinewidth
+435 319 lineto
+1.000000 setlinewidth
+436 315 lineto
+1.000000 setlinewidth
+436 310 lineto
+1.000000 setlinewidth
+436 306 lineto
+1.000000 setlinewidth
+436 302 lineto
+1.000000 setlinewidth
+437 298 lineto
+1.000000 setlinewidth
+437 294 lineto
+1.000000 setlinewidth
+437 290 lineto
+1.000000 setlinewidth
+437 286 lineto
+1.000000 setlinewidth
+437 283 lineto
+1.000000 setlinewidth
+438 279 lineto
+1.000000 setlinewidth
+438 275 lineto
+1.000000 setlinewidth
+438 271 lineto
+1.000000 setlinewidth
+438 267 lineto
+1.000000 setlinewidth
+439 264 lineto
+1.000000 setlinewidth
+439 260 lineto
+1.000000 setlinewidth
+439 257 lineto
+1.000000 setlinewidth
+439 253 lineto
+1.000000 setlinewidth
+440 250 lineto
+1.000000 setlinewidth
+440 247 lineto
+1.000000 setlinewidth
+440 245 lineto
+1.000000 setlinewidth
+440 242 lineto
+1.000000 setlinewidth
+441 239 lineto
+1.000000 setlinewidth
+441 237 lineto
+1.000000 setlinewidth
+441 235 lineto
+1.000000 setlinewidth
+441 233 lineto
+1.000000 setlinewidth
+442 231 lineto
+1.000000 setlinewidth
+442 229 lineto
+1.000000 setlinewidth
+442 227 lineto
+1.000000 setlinewidth
+442 226 lineto
+1.000000 setlinewidth
+443 224 lineto
+1.000000 setlinewidth
+443 223 lineto
+1.000000 setlinewidth
+443 222 lineto
+1.000000 setlinewidth
+443 220 lineto
+1.000000 setlinewidth
+444 219 lineto
+1.000000 setlinewidth
+444 218 lineto
+1.000000 setlinewidth
+444 217 lineto
+1.000000 setlinewidth
+444 216 lineto
+1.000000 setlinewidth
+445 215 lineto
+1.000000 setlinewidth
+445 214 lineto
+1.000000 setlinewidth
+445 213 lineto
+1.000000 setlinewidth
+446 212 lineto
+1.000000 setlinewidth
+446 211 lineto
+1.000000 setlinewidth
+446 210 lineto
+1.000000 setlinewidth
+447 209 lineto
+1.000000 setlinewidth
+447 208 lineto
+1.000000 setlinewidth
+448 207 lineto
+1.000000 setlinewidth
+448 206 lineto
+1.000000 setlinewidth
+449 205 lineto
+1.000000 setlinewidth
+449 204 lineto
+1.000000 setlinewidth
+449 203 lineto
+1.000000 setlinewidth
+450 203 lineto
+1.000000 setlinewidth
+450 202 lineto
+1.000000 setlinewidth
+450 201 lineto
+1.000000 setlinewidth
+451 201 lineto
+1.000000 setlinewidth
+451 200 lineto
+1.000000 setlinewidth
+452 199 lineto
+1.000000 setlinewidth
+452 198 lineto
+1.000000 setlinewidth
+453 198 lineto
+1.000000 setlinewidth
+453 197 lineto
+1.000000 setlinewidth
+453 196 lineto
+1.000000 setlinewidth
+454 196 lineto
+1.000000 setlinewidth
+454 195 lineto
+1.000000 setlinewidth
+455 194 lineto
+1.000000 setlinewidth
+455 193 lineto
+1.000000 setlinewidth
+456 192 lineto
+1.000000 setlinewidth
+456 191 lineto
+1.000000 setlinewidth
+457 190 lineto
+1.000000 setlinewidth
+457 189 lineto
+1.000000 setlinewidth
+458 188 lineto
+1.000000 setlinewidth
+458 187 lineto
+1.000000 setlinewidth
+459 186 lineto
+1.000000 setlinewidth
+459 185 lineto
+1.000000 setlinewidth
+460 184 lineto
+1.000000 setlinewidth
+460 183 lineto
+1.000000 setlinewidth
+461 182 lineto
+1.000000 setlinewidth
+461 181 lineto
+1.000000 setlinewidth
+462 181 lineto
+1.000000 setlinewidth
+463 181 lineto
+1.000000 setlinewidth
+464 181 lineto
+1.000000 setlinewidth
+464 182 lineto
+1.000000 setlinewidth
+465 183 lineto
+1.000000 setlinewidth
+465 184 lineto
+1.000000 setlinewidth
+466 185 lineto
+1.000000 setlinewidth
+466 186 lineto
+1.000000 setlinewidth
+466 187 lineto
+1.000000 setlinewidth
+466 188 lineto
+1.000000 setlinewidth
+467 189 lineto
+1.000000 setlinewidth
+467 191 lineto
+1.000000 setlinewidth
+467 192 lineto
+1.000000 setlinewidth
+467 194 lineto
+1.000000 setlinewidth
+468 196 lineto
+1.000000 setlinewidth
+468 198 lineto
+1.000000 setlinewidth
+468 201 lineto
+1.000000 setlinewidth
+468 203 lineto
+1.000000 setlinewidth
+469 206 lineto
+1.000000 setlinewidth
+469 209 lineto
+1.000000 setlinewidth
+469 212 lineto
+1.000000 setlinewidth
+469 215 lineto
+1.000000 setlinewidth
+470 218 lineto
+1.000000 setlinewidth
+470 221 lineto
+1.000000 setlinewidth
+470 225 lineto
+1.000000 setlinewidth
+470 228 lineto
+1.000000 setlinewidth
+471 232 lineto
+1.000000 setlinewidth
+471 236 lineto
+1.000000 setlinewidth
+471 240 lineto
+1.000000 setlinewidth
+471 244 lineto
+1.000000 setlinewidth
+472 248 lineto
+1.000000 setlinewidth
+472 252 lineto
+1.000000 setlinewidth
+472 256 lineto
+1.000000 setlinewidth
+472 260 lineto
+1.000000 setlinewidth
+473 264 lineto
+1.000000 setlinewidth
+473 268 lineto
+1.000000 setlinewidth
+473 272 lineto
+1.000000 setlinewidth
+473 277 lineto
+1.000000 setlinewidth
+473 281 lineto
+1.000000 setlinewidth
+474 285 lineto
+1.000000 setlinewidth
+474 288 lineto
+1.000000 setlinewidth
+474 292 lineto
+1.000000 setlinewidth
+474 296 lineto
+1.000000 setlinewidth
+475 300 lineto
+1.000000 setlinewidth
+475 304 lineto
+1.000000 setlinewidth
+475 308 lineto
+1.000000 setlinewidth
+475 312 lineto
+1.000000 setlinewidth
+476 316 lineto
+1.000000 setlinewidth
+476 319 lineto
+1.000000 setlinewidth
+476 323 lineto
+1.000000 setlinewidth
+476 327 lineto
+1.000000 setlinewidth
+477 331 lineto
+1.000000 setlinewidth
+477 335 lineto
+1.000000 setlinewidth
+477 339 lineto
+1.000000 setlinewidth
+477 342 lineto
+1.000000 setlinewidth
+478 346 lineto
+1.000000 setlinewidth
+478 350 lineto
+1.000000 setlinewidth
+478 354 lineto
+1.000000 setlinewidth
+478 357 lineto
+1.000000 setlinewidth
+479 361 lineto
+1.000000 setlinewidth
+479 365 lineto
+1.000000 setlinewidth
+479 368 lineto
+1.000000 setlinewidth
+479 372 lineto
+1.000000 setlinewidth
+480 375 lineto
+1.000000 setlinewidth
+480 379 lineto
+1.000000 setlinewidth
+480 382 lineto
+1.000000 setlinewidth
+480 386 lineto
+1.000000 setlinewidth
+481 389 lineto
+1.000000 setlinewidth
+481 392 lineto
+1.000000 setlinewidth
+481 396 lineto
+1.000000 setlinewidth
+481 399 lineto
+1.000000 setlinewidth
+482 402 lineto
+1.000000 setlinewidth
+482 405 lineto
+1.000000 setlinewidth
+482 408 lineto
+1.000000 setlinewidth
+482 411 lineto
+1.000000 setlinewidth
+483 414 lineto
+1.000000 setlinewidth
+483 417 lineto
+1.000000 setlinewidth
+483 420 lineto
+1.000000 setlinewidth
+483 423 lineto
+1.000000 setlinewidth
+484 426 lineto
+1.000000 setlinewidth
+484 428 lineto
+1.000000 setlinewidth
+484 431 lineto
+1.000000 setlinewidth
+484 433 lineto
+1.000000 setlinewidth
+485 436 lineto
+1.000000 setlinewidth
+485 438 lineto
+1.000000 setlinewidth
+485 440 lineto
+1.000000 setlinewidth
+485 443 lineto
+1.000000 setlinewidth
+486 445 lineto
+1.000000 setlinewidth
+486 447 lineto
+1.000000 setlinewidth
+486 449 lineto
+1.000000 setlinewidth
+486 451 lineto
+1.000000 setlinewidth
+486 453 lineto
+1.000000 setlinewidth
+487 455 lineto
+1.000000 setlinewidth
+487 456 lineto
+1.000000 setlinewidth
+487 458 lineto
+1.000000 setlinewidth
+487 460 lineto
+1.000000 setlinewidth
+488 461 lineto
+1.000000 setlinewidth
+488 463 lineto
+1.000000 setlinewidth
+488 464 lineto
+1.000000 setlinewidth
+488 465 lineto
+1.000000 setlinewidth
+489 467 lineto
+1.000000 setlinewidth
+489 468 lineto
+1.000000 setlinewidth
+489 469 lineto
+1.000000 setlinewidth
+489 471 lineto
+1.000000 setlinewidth
+490 472 lineto
+1.000000 setlinewidth
+490 473 lineto
+1.000000 setlinewidth
+490 474 lineto
+1.000000 setlinewidth
+490 475 lineto
+1.000000 setlinewidth
+stroke
+newpath
+490 475 moveto
+491 476 lineto
+1.000000 setlinewidth
+491 477 lineto
+1.000000 setlinewidth
+491 478 lineto
+1.000000 setlinewidth
+491 479 lineto
+1.000000 setlinewidth
+492 480 lineto
+1.000000 setlinewidth
+492 481 lineto
+1.000000 setlinewidth
+492 482 lineto
+1.000000 setlinewidth
+493 483 lineto
+1.000000 setlinewidth
+493 484 lineto
+1.000000 setlinewidth
+493 485 lineto
+1.000000 setlinewidth
+494 486 lineto
+1.000000 setlinewidth
+494 487 lineto
+1.000000 setlinewidth
+494 488 lineto
+1.000000 setlinewidth
+495 489 lineto
+1.000000 setlinewidth
+495 490 lineto
+1.000000 setlinewidth
+496 491 lineto
+1.000000 setlinewidth
+496 492 lineto
+1.000000 setlinewidth
+496 493 lineto
+1.000000 setlinewidth
+497 493 lineto
+1.000000 setlinewidth
+497 494 lineto
+1.000000 setlinewidth
+498 495 lineto
+1.000000 setlinewidth
+498 496 lineto
+1.000000 setlinewidth
+498 497 lineto
+1.000000 setlinewidth
+499 498 lineto
+1.000000 setlinewidth
+499 499 lineto
+1.000000 setlinewidth
+500 500 lineto
+1.000000 setlinewidth
+500 501 lineto
+1.000000 setlinewidth
+500 502 lineto
+1.000000 setlinewidth
+501 502 lineto
+1.000000 setlinewidth
+501 503 lineto
+1.000000 setlinewidth
+501 504 lineto
+1.000000 setlinewidth
+501 505 lineto
+1.000000 setlinewidth
+502 505 lineto
+1.000000 setlinewidth
+502 506 lineto
+1.000000 setlinewidth
+502 507 lineto
+1.000000 setlinewidth
+503 508 lineto
+1.000000 setlinewidth
+503 509 lineto
+1.000000 setlinewidth
+503 510 lineto
+1.000000 setlinewidth
+504 511 lineto
+1.000000 setlinewidth
+504 512 lineto
+1.000000 setlinewidth
+504 513 lineto
+1.000000 setlinewidth
+505 514 lineto
+1.000000 setlinewidth
+505 515 lineto
+1.000000 setlinewidth
+505 516 lineto
+1.000000 setlinewidth
+506 516 lineto
+1.000000 setlinewidth
+506 517 lineto
+1.000000 setlinewidth
+507 517 lineto
+1.000000 setlinewidth
+508 517 lineto
+1.000000 setlinewidth
+508 516 lineto
+1.000000 setlinewidth
+509 515 lineto
+1.000000 setlinewidth
+509 514 lineto
+1.000000 setlinewidth
+509 513 lineto
+1.000000 setlinewidth
+510 512 lineto
+1.000000 setlinewidth
+510 510 lineto
+1.000000 setlinewidth
+510 509 lineto
+1.000000 setlinewidth
+510 508 lineto
+1.000000 setlinewidth
+511 507 lineto
+1.000000 setlinewidth
+511 505 lineto
+1.000000 setlinewidth
+511 504 lineto
+1.000000 setlinewidth
+511 502 lineto
+1.000000 setlinewidth
+512 500 lineto
+1.000000 setlinewidth
+512 498 lineto
+1.000000 setlinewidth
+512 496 lineto
+1.000000 setlinewidth
+512 493 lineto
+1.000000 setlinewidth
+513 491 lineto
+1.000000 setlinewidth
+513 489 lineto
+1.000000 setlinewidth
+513 486 lineto
+1.000000 setlinewidth
+513 483 lineto
+1.000000 setlinewidth
+514 481 lineto
+1.000000 setlinewidth
+514 478 lineto
+1.000000 setlinewidth
+514 475 lineto
+1.000000 setlinewidth
+514 471 lineto
+1.000000 setlinewidth
+515 468 lineto
+1.000000 setlinewidth
+515 465 lineto
+1.000000 setlinewidth
+515 462 lineto
+1.000000 setlinewidth
+515 458 lineto
+1.000000 setlinewidth
+516 454 lineto
+1.000000 setlinewidth
+516 451 lineto
+1.000000 setlinewidth
+516 447 lineto
+1.000000 setlinewidth
+516 443 lineto
+1.000000 setlinewidth
+517 439 lineto
+1.000000 setlinewidth
+517 435 lineto
+1.000000 setlinewidth
+517 432 lineto
+1.000000 setlinewidth
+517 428 lineto
+1.000000 setlinewidth
+518 423 lineto
+1.000000 setlinewidth
+518 419 lineto
+1.000000 setlinewidth
+518 415 lineto
+1.000000 setlinewidth
+518 411 lineto
+1.000000 setlinewidth
+519 407 lineto
+1.000000 setlinewidth
+519 403 lineto
+1.000000 setlinewidth
+519 399 lineto
+1.000000 setlinewidth
+519 394 lineto
+1.000000 setlinewidth
+520 390 lineto
+1.000000 setlinewidth
+520 386 lineto
+1.000000 setlinewidth
+520 382 lineto
+1.000000 setlinewidth
+520 377 lineto
+1.000000 setlinewidth
+521 373 lineto
+1.000000 setlinewidth
+521 369 lineto
+1.000000 setlinewidth
+521 364 lineto
+1.000000 setlinewidth
+521 360 lineto
+1.000000 setlinewidth
+522 355 lineto
+1.000000 setlinewidth
+522 351 lineto
+1.000000 setlinewidth
+522 347 lineto
+1.000000 setlinewidth
+522 342 lineto
+1.000000 setlinewidth
+522 338 lineto
+1.000000 setlinewidth
+523 333 lineto
+1.000000 setlinewidth
+523 329 lineto
+1.000000 setlinewidth
+523 324 lineto
+1.000000 setlinewidth
+523 320 lineto
+1.000000 setlinewidth
+524 316 lineto
+1.000000 setlinewidth
+524 312 lineto
+1.000000 setlinewidth
+524 307 lineto
+1.000000 setlinewidth
+524 303 lineto
+1.000000 setlinewidth
+525 299 lineto
+1.000000 setlinewidth
+525 295 lineto
+1.000000 setlinewidth
+525 291 lineto
+1.000000 setlinewidth
+525 288 lineto
+1.000000 setlinewidth
+526 284 lineto
+1.000000 setlinewidth
+526 280 lineto
+1.000000 setlinewidth
+526 276 lineto
+1.000000 setlinewidth
+526 272 lineto
+1.000000 setlinewidth
+527 268 lineto
+1.000000 setlinewidth
+527 265 lineto
+1.000000 setlinewidth
+527 261 lineto
+1.000000 setlinewidth
+527 258 lineto
+1.000000 setlinewidth
+528 254 lineto
+1.000000 setlinewidth
+528 251 lineto
+1.000000 setlinewidth
+528 248 lineto
+1.000000 setlinewidth
+528 245 lineto
+1.000000 setlinewidth
+529 243 lineto
+1.000000 setlinewidth
+529 240 lineto
+1.000000 setlinewidth
+529 238 lineto
+1.000000 setlinewidth
+529 236 lineto
+1.000000 setlinewidth
+530 233 lineto
+1.000000 setlinewidth
+530 231 lineto
+1.000000 setlinewidth
+530 230 lineto
+1.000000 setlinewidth
+530 228 lineto
+1.000000 setlinewidth
+531 226 lineto
+1.000000 setlinewidth
+531 225 lineto
+1.000000 setlinewidth
+531 223 lineto
+1.000000 setlinewidth
+531 222 lineto
+1.000000 setlinewidth
+532 221 lineto
+1.000000 setlinewidth
+532 220 lineto
+1.000000 setlinewidth
+532 218 lineto
+1.000000 setlinewidth
+532 217 lineto
+1.000000 setlinewidth
+533 216 lineto
+1.000000 setlinewidth
+533 215 lineto
+1.000000 setlinewidth
+533 214 lineto
+1.000000 setlinewidth
+534 213 lineto
+1.000000 setlinewidth
+534 212 lineto
+1.000000 setlinewidth
+534 211 lineto
+1.000000 setlinewidth
+535 210 lineto
+1.000000 setlinewidth
+535 209 lineto
+1.000000 setlinewidth
+535 208 lineto
+1.000000 setlinewidth
+536 207 lineto
+1.000000 setlinewidth
+536 206 lineto
+1.000000 setlinewidth
+537 205 lineto
+1.000000 setlinewidth
+537 204 lineto
+1.000000 setlinewidth
+538 203 lineto
+1.000000 setlinewidth
+538 202 lineto
+1.000000 setlinewidth
+539 202 lineto
+1.000000 setlinewidth
+539 201 lineto
+1.000000 setlinewidth
+539 200 lineto
+1.000000 setlinewidth
+540 200 lineto
+1.000000 setlinewidth
+540 199 lineto
+1.000000 setlinewidth
+541 198 lineto
+1.000000 setlinewidth
+541 197 lineto
+1.000000 setlinewidth
+542 196 lineto
+1.000000 setlinewidth
+542 195 lineto
+1.000000 setlinewidth
+543 195 lineto
+1.000000 setlinewidth
+543 194 lineto
+1.000000 setlinewidth
+543 193 lineto
+1.000000 setlinewidth
+544 193 lineto
+1.000000 setlinewidth
+544 192 lineto
+1.000000 setlinewidth
+544 191 lineto
+1.000000 setlinewidth
+545 191 lineto
+1.000000 setlinewidth
+545 190 lineto
+1.000000 setlinewidth
+545 189 lineto
+1.000000 setlinewidth
+546 189 lineto
+1.000000 setlinewidth
+546 188 lineto
+1.000000 setlinewidth
+546 187 lineto
+1.000000 setlinewidth
+547 187 lineto
+1.000000 setlinewidth
+547 186 lineto
+1.000000 setlinewidth
+547 185 lineto
+1.000000 setlinewidth
+548 184 lineto
+1.000000 setlinewidth
+548 183 lineto
+1.000000 setlinewidth
+549 182 lineto
+1.000000 setlinewidth
+549 181 lineto
+1.000000 setlinewidth
+550 181 lineto
+1.000000 setlinewidth
+551 181 lineto
+1.000000 setlinewidth
+552 181 lineto
+1.000000 setlinewidth
+552 182 lineto
+1.000000 setlinewidth
+553 182 lineto
+1.000000 setlinewidth
+553 183 lineto
+1.000000 setlinewidth
+553 184 lineto
+1.000000 setlinewidth
+554 184 lineto
+1.000000 setlinewidth
+554 185 lineto
+1.000000 setlinewidth
+554 186 lineto
+1.000000 setlinewidth
+554 187 lineto
+1.000000 setlinewidth
+555 188 lineto
+1.000000 setlinewidth
+555 189 lineto
+1.000000 setlinewidth
+555 190 lineto
+1.000000 setlinewidth
+555 192 lineto
+1.000000 setlinewidth
+556 194 lineto
+1.000000 setlinewidth
+556 195 lineto
+1.000000 setlinewidth
+556 198 lineto
+1.000000 setlinewidth
+556 200 lineto
+1.000000 setlinewidth
+557 202 lineto
+1.000000 setlinewidth
+557 205 lineto
+1.000000 setlinewidth
+557 208 lineto
+1.000000 setlinewidth
+557 211 lineto
+1.000000 setlinewidth
+558 214 lineto
+1.000000 setlinewidth
+558 217 lineto
+1.000000 setlinewidth
+558 220 lineto
+1.000000 setlinewidth
+558 224 lineto
+1.000000 setlinewidth
+559 227 lineto
+1.000000 setlinewidth
+559 231 lineto
+1.000000 setlinewidth
+559 235 lineto
+1.000000 setlinewidth
+559 239 lineto
+1.000000 setlinewidth
+559 242 lineto
+1.000000 setlinewidth
+560 246 lineto
+1.000000 setlinewidth
+560 251 lineto
+1.000000 setlinewidth
+560 255 lineto
+1.000000 setlinewidth
+560 259 lineto
+1.000000 setlinewidth
+561 263 lineto
+1.000000 setlinewidth
+561 267 lineto
+1.000000 setlinewidth
+561 271 lineto
+1.000000 setlinewidth
+561 275 lineto
+1.000000 setlinewidth
+562 279 lineto
+1.000000 setlinewidth
+562 283 lineto
+1.000000 setlinewidth
+562 287 lineto
+1.000000 setlinewidth
+562 291 lineto
+1.000000 setlinewidth
+563 295 lineto
+1.000000 setlinewidth
+563 299 lineto
+1.000000 setlinewidth
+563 303 lineto
+1.000000 setlinewidth
+563 307 lineto
+1.000000 setlinewidth
+564 311 lineto
+1.000000 setlinewidth
+564 314 lineto
+1.000000 setlinewidth
+564 318 lineto
+1.000000 setlinewidth
+564 322 lineto
+1.000000 setlinewidth
+565 326 lineto
+1.000000 setlinewidth
+565 330 lineto
+1.000000 setlinewidth
+565 334 lineto
+1.000000 setlinewidth
+565 337 lineto
+1.000000 setlinewidth
+566 341 lineto
+1.000000 setlinewidth
+566 345 lineto
+1.000000 setlinewidth
+566 349 lineto
+1.000000 setlinewidth
+566 353 lineto
+1.000000 setlinewidth
+567 356 lineto
+1.000000 setlinewidth
+567 360 lineto
+1.000000 setlinewidth
+567 364 lineto
+1.000000 setlinewidth
+567 367 lineto
+1.000000 setlinewidth
+568 371 lineto
+1.000000 setlinewidth
+568 374 lineto
+1.000000 setlinewidth
+568 377 lineto
+1.000000 setlinewidth
+stroke
+[7 2 2 2] 0 setdash
+newpath
+293 572 moveto
+317 572 lineto
+1.000000 setlinewidth
+stroke
+[] 0 setdash
+323 568 moveto
+0 rotate
+(v(a)) show
+-0 rotate
+[7 2 2 2] 0 setdash
+newpath
+78 345 moveto
+79 345 lineto
+1.000000 setlinewidth
+80 345 lineto
+1.000000 setlinewidth
+81 345 lineto
+1.000000 setlinewidth
+82 345 lineto
+1.000000 setlinewidth
+83 345 lineto
+1.000000 setlinewidth
+84 345 lineto
+1.000000 setlinewidth
+85 345 lineto
+1.000000 setlinewidth
+86 345 lineto
+1.000000 setlinewidth
+87 345 lineto
+1.000000 setlinewidth
+88 345 lineto
+1.000000 setlinewidth
+89 345 lineto
+1.000000 setlinewidth
+90 345 lineto
+1.000000 setlinewidth
+91 345 lineto
+1.000000 setlinewidth
+92 345 lineto
+1.000000 setlinewidth
+93 345 lineto
+1.000000 setlinewidth
+94 345 lineto
+1.000000 setlinewidth
+95 345 lineto
+1.000000 setlinewidth
+96 345 lineto
+1.000000 setlinewidth
+97 345 lineto
+1.000000 setlinewidth
+98 345 lineto
+1.000000 setlinewidth
+99 345 lineto
+1.000000 setlinewidth
+100 345 lineto
+1.000000 setlinewidth
+101 345 lineto
+1.000000 setlinewidth
+102 345 lineto
+1.000000 setlinewidth
+103 345 lineto
+1.000000 setlinewidth
+104 345 lineto
+1.000000 setlinewidth
+105 345 lineto
+1.000000 setlinewidth
+106 345 lineto
+1.000000 setlinewidth
+107 345 lineto
+1.000000 setlinewidth
+108 345 lineto
+1.000000 setlinewidth
+109 345 lineto
+1.000000 setlinewidth
+110 345 lineto
+1.000000 setlinewidth
+111 345 lineto
+1.000000 setlinewidth
+112 345 lineto
+1.000000 setlinewidth
+113 345 lineto
+1.000000 setlinewidth
+114 345 lineto
+1.000000 setlinewidth
+115 345 lineto
+1.000000 setlinewidth
+116 345 lineto
+1.000000 setlinewidth
+117 345 lineto
+1.000000 setlinewidth
+118 345 lineto
+1.000000 setlinewidth
+119 345 lineto
+1.000000 setlinewidth
+120 345 lineto
+1.000000 setlinewidth
+121 345 lineto
+1.000000 setlinewidth
+122 345 lineto
+1.000000 setlinewidth
+123 345 lineto
+1.000000 setlinewidth
+124 345 lineto
+1.000000 setlinewidth
+125 345 lineto
+1.000000 setlinewidth
+126 345 lineto
+1.000000 setlinewidth
+127 345 lineto
+1.000000 setlinewidth
+128 345 lineto
+1.000000 setlinewidth
+129 345 lineto
+1.000000 setlinewidth
+130 345 lineto
+1.000000 setlinewidth
+131 345 lineto
+1.000000 setlinewidth
+132 345 lineto
+1.000000 setlinewidth
+133 345 lineto
+1.000000 setlinewidth
+134 345 lineto
+1.000000 setlinewidth
+135 345 lineto
+1.000000 setlinewidth
+136 345 lineto
+1.000000 setlinewidth
+137 345 lineto
+1.000000 setlinewidth
+138 345 lineto
+1.000000 setlinewidth
+139 345 lineto
+1.000000 setlinewidth
+140 345 lineto
+1.000000 setlinewidth
+141 345 lineto
+1.000000 setlinewidth
+142 345 lineto
+1.000000 setlinewidth
+143 345 lineto
+1.000000 setlinewidth
+144 345 lineto
+1.000000 setlinewidth
+145 345 lineto
+1.000000 setlinewidth
+146 345 lineto
+1.000000 setlinewidth
+147 345 lineto
+1.000000 setlinewidth
+148 345 lineto
+1.000000 setlinewidth
+149 345 lineto
+1.000000 setlinewidth
+150 345 lineto
+1.000000 setlinewidth
+151 345 lineto
+1.000000 setlinewidth
+152 345 lineto
+1.000000 setlinewidth
+153 345 lineto
+1.000000 setlinewidth
+154 345 lineto
+1.000000 setlinewidth
+155 345 lineto
+1.000000 setlinewidth
+156 345 lineto
+1.000000 setlinewidth
+157 345 lineto
+1.000000 setlinewidth
+158 345 lineto
+1.000000 setlinewidth
+159 345 lineto
+1.000000 setlinewidth
+160 345 lineto
+1.000000 setlinewidth
+161 345 lineto
+1.000000 setlinewidth
+162 345 lineto
+1.000000 setlinewidth
+163 345 lineto
+1.000000 setlinewidth
+164 345 lineto
+1.000000 setlinewidth
+165 345 lineto
+1.000000 setlinewidth
+166 345 lineto
+1.000000 setlinewidth
+167 345 lineto
+1.000000 setlinewidth
+168 345 lineto
+1.000000 setlinewidth
+169 345 lineto
+1.000000 setlinewidth
+170 345 lineto
+1.000000 setlinewidth
+171 345 lineto
+1.000000 setlinewidth
+172 345 lineto
+1.000000 setlinewidth
+173 345 lineto
+1.000000 setlinewidth
+174 345 lineto
+1.000000 setlinewidth
+175 345 lineto
+1.000000 setlinewidth
+176 345 lineto
+1.000000 setlinewidth
+177 345 lineto
+1.000000 setlinewidth
+178 345 lineto
+1.000000 setlinewidth
+179 345 lineto
+1.000000 setlinewidth
+180 345 lineto
+1.000000 setlinewidth
+181 345 lineto
+1.000000 setlinewidth
+182 345 lineto
+1.000000 setlinewidth
+183 345 lineto
+1.000000 setlinewidth
+184 345 lineto
+1.000000 setlinewidth
+185 345 lineto
+1.000000 setlinewidth
+186 345 lineto
+1.000000 setlinewidth
+187 345 lineto
+1.000000 setlinewidth
+188 345 lineto
+1.000000 setlinewidth
+189 345 lineto
+1.000000 setlinewidth
+190 345 lineto
+1.000000 setlinewidth
+191 345 lineto
+1.000000 setlinewidth
+192 345 lineto
+1.000000 setlinewidth
+193 345 lineto
+1.000000 setlinewidth
+194 345 lineto
+1.000000 setlinewidth
+195 345 lineto
+1.000000 setlinewidth
+196 345 lineto
+1.000000 setlinewidth
+197 345 lineto
+1.000000 setlinewidth
+198 345 lineto
+1.000000 setlinewidth
+199 345 lineto
+1.000000 setlinewidth
+200 345 lineto
+1.000000 setlinewidth
+201 345 lineto
+1.000000 setlinewidth
+202 345 lineto
+1.000000 setlinewidth
+203 345 lineto
+1.000000 setlinewidth
+204 345 lineto
+1.000000 setlinewidth
+205 344 lineto
+1.000000 setlinewidth
+206 344 lineto
+1.000000 setlinewidth
+207 344 lineto
+1.000000 setlinewidth
+208 344 lineto
+1.000000 setlinewidth
+209 344 lineto
+1.000000 setlinewidth
+210 344 lineto
+1.000000 setlinewidth
+211 344 lineto
+1.000000 setlinewidth
+211 345 lineto
+1.000000 setlinewidth
+212 345 lineto
+1.000000 setlinewidth
+213 345 lineto
+1.000000 setlinewidth
+214 345 lineto
+1.000000 setlinewidth
+215 345 lineto
+1.000000 setlinewidth
+216 345 lineto
+1.000000 setlinewidth
+217 345 lineto
+1.000000 setlinewidth
+218 345 lineto
+1.000000 setlinewidth
+219 345 lineto
+1.000000 setlinewidth
+220 345 lineto
+1.000000 setlinewidth
+220 346 lineto
+1.000000 setlinewidth
+221 346 lineto
+1.000000 setlinewidth
+222 346 lineto
+1.000000 setlinewidth
+223 346 lineto
+1.000000 setlinewidth
+224 346 lineto
+1.000000 setlinewidth
+224 347 lineto
+1.000000 setlinewidth
+225 347 lineto
+1.000000 setlinewidth
+226 347 lineto
+1.000000 setlinewidth
+227 347 lineto
+1.000000 setlinewidth
+227 348 lineto
+1.000000 setlinewidth
+228 348 lineto
+1.000000 setlinewidth
+229 348 lineto
+1.000000 setlinewidth
+230 348 lineto
+1.000000 setlinewidth
+230 349 lineto
+1.000000 setlinewidth
+231 349 lineto
+1.000000 setlinewidth
+232 349 lineto
+1.000000 setlinewidth
+233 349 lineto
+1.000000 setlinewidth
+234 349 lineto
+1.000000 setlinewidth
+234 350 lineto
+1.000000 setlinewidth
+235 350 lineto
+1.000000 setlinewidth
+236 350 lineto
+1.000000 setlinewidth
+237 350 lineto
+1.000000 setlinewidth
+238 350 lineto
+1.000000 setlinewidth
+239 350 lineto
+1.000000 setlinewidth
+240 350 lineto
+1.000000 setlinewidth
+241 350 lineto
+1.000000 setlinewidth
+241 349 lineto
+1.000000 setlinewidth
+242 349 lineto
+1.000000 setlinewidth
+243 349 lineto
+1.000000 setlinewidth
+243 348 lineto
+1.000000 setlinewidth
+244 348 lineto
+1.000000 setlinewidth
+244 347 lineto
+1.000000 setlinewidth
+245 347 lineto
+1.000000 setlinewidth
+245 346 lineto
+1.000000 setlinewidth
+246 346 lineto
+1.000000 setlinewidth
+246 345 lineto
+1.000000 setlinewidth
+247 345 lineto
+1.000000 setlinewidth
+247 344 lineto
+1.000000 setlinewidth
+248 344 lineto
+1.000000 setlinewidth
+248 343 lineto
+1.000000 setlinewidth
+249 342 lineto
+1.000000 setlinewidth
+249 341 lineto
+1.000000 setlinewidth
+250 341 lineto
+1.000000 setlinewidth
+250 340 lineto
+1.000000 setlinewidth
+251 339 lineto
+1.000000 setlinewidth
+251 338 lineto
+1.000000 setlinewidth
+252 337 lineto
+1.000000 setlinewidth
+252 336 lineto
+1.000000 setlinewidth
+253 335 lineto
+1.000000 setlinewidth
+253 334 lineto
+1.000000 setlinewidth
+253 333 lineto
+1.000000 setlinewidth
+254 332 lineto
+1.000000 setlinewidth
+254 331 lineto
+1.000000 setlinewidth
+254 330 lineto
+1.000000 setlinewidth
+255 330 lineto
+1.000000 setlinewidth
+255 329 lineto
+1.000000 setlinewidth
+255 328 lineto
+1.000000 setlinewidth
+256 327 lineto
+1.000000 setlinewidth
+256 326 lineto
+1.000000 setlinewidth
+256 325 lineto
+1.000000 setlinewidth
+257 325 lineto
+1.000000 setlinewidth
+257 324 lineto
+1.000000 setlinewidth
+257 323 lineto
+1.000000 setlinewidth
+258 322 lineto
+1.000000 setlinewidth
+258 321 lineto
+1.000000 setlinewidth
+258 320 lineto
+1.000000 setlinewidth
+259 320 lineto
+1.000000 setlinewidth
+259 319 lineto
+1.000000 setlinewidth
+259 318 lineto
+1.000000 setlinewidth
+260 317 lineto
+1.000000 setlinewidth
+260 316 lineto
+1.000000 setlinewidth
+260 315 lineto
+1.000000 setlinewidth
+261 315 lineto
+1.000000 setlinewidth
+261 314 lineto
+1.000000 setlinewidth
+261 313 lineto
+1.000000 setlinewidth
+262 312 lineto
+1.000000 setlinewidth
+262 311 lineto
+1.000000 setlinewidth
+263 310 lineto
+1.000000 setlinewidth
+263 309 lineto
+1.000000 setlinewidth
+264 308 lineto
+1.000000 setlinewidth
+264 307 lineto
+1.000000 setlinewidth
+265 307 lineto
+1.000000 setlinewidth
+265 306 lineto
+1.000000 setlinewidth
+266 305 lineto
+1.000000 setlinewidth
+267 305 lineto
+1.000000 setlinewidth
+268 305 lineto
+1.000000 setlinewidth
+269 306 lineto
+1.000000 setlinewidth
+269 307 lineto
+1.000000 setlinewidth
+270 307 lineto
+1.000000 setlinewidth
+270 308 lineto
+1.000000 setlinewidth
+270 309 lineto
+1.000000 setlinewidth
+271 310 lineto
+1.000000 setlinewidth
+271 311 lineto
+1.000000 setlinewidth
+271 312 lineto
+1.000000 setlinewidth
+272 313 lineto
+1.000000 setlinewidth
+272 314 lineto
+1.000000 setlinewidth
+272 315 lineto
+1.000000 setlinewidth
+272 316 lineto
+1.000000 setlinewidth
+273 317 lineto
+1.000000 setlinewidth
+273 318 lineto
+1.000000 setlinewidth
+273 319 lineto
+1.000000 setlinewidth
+273 320 lineto
+1.000000 setlinewidth
+274 321 lineto
+1.000000 setlinewidth
+274 323 lineto
+1.000000 setlinewidth
+274 324 lineto
+1.000000 setlinewidth
+274 326 lineto
+1.000000 setlinewidth
+275 327 lineto
+1.000000 setlinewidth
+275 329 lineto
+1.000000 setlinewidth
+275 330 lineto
+1.000000 setlinewidth
+275 332 lineto
+1.000000 setlinewidth
+276 334 lineto
+1.000000 setlinewidth
+276 335 lineto
+1.000000 setlinewidth
+276 337 lineto
+1.000000 setlinewidth
+276 339 lineto
+1.000000 setlinewidth
+277 341 lineto
+1.000000 setlinewidth
+277 343 lineto
+1.000000 setlinewidth
+277 345 lineto
+1.000000 setlinewidth
+277 347 lineto
+1.000000 setlinewidth
+277 349 lineto
+1.000000 setlinewidth
+278 352 lineto
+1.000000 setlinewidth
+278 354 lineto
+1.000000 setlinewidth
+278 356 lineto
+1.000000 setlinewidth
+278 358 lineto
+1.000000 setlinewidth
+279 361 lineto
+1.000000 setlinewidth
+279 363 lineto
+1.000000 setlinewidth
+279 366 lineto
+1.000000 setlinewidth
+279 368 lineto
+1.000000 setlinewidth
+280 371 lineto
+1.000000 setlinewidth
+280 373 lineto
+1.000000 setlinewidth
+280 376 lineto
+1.000000 setlinewidth
+280 379 lineto
+1.000000 setlinewidth
+281 381 lineto
+1.000000 setlinewidth
+281 384 lineto
+1.000000 setlinewidth
+281 387 lineto
+1.000000 setlinewidth
+281 389 lineto
+1.000000 setlinewidth
+282 392 lineto
+1.000000 setlinewidth
+282 395 lineto
+1.000000 setlinewidth
+282 397 lineto
+1.000000 setlinewidth
+282 400 lineto
+1.000000 setlinewidth
+283 403 lineto
+1.000000 setlinewidth
+283 405 lineto
+1.000000 setlinewidth
+283 408 lineto
+1.000000 setlinewidth
+283 411 lineto
+1.000000 setlinewidth
+284 413 lineto
+1.000000 setlinewidth
+284 416 lineto
+1.000000 setlinewidth
+284 418 lineto
+1.000000 setlinewidth
+284 421 lineto
+1.000000 setlinewidth
+285 423 lineto
+1.000000 setlinewidth
+285 426 lineto
+1.000000 setlinewidth
+285 428 lineto
+1.000000 setlinewidth
+285 431 lineto
+1.000000 setlinewidth
+286 433 lineto
+1.000000 setlinewidth
+286 435 lineto
+1.000000 setlinewidth
+286 437 lineto
+1.000000 setlinewidth
+286 440 lineto
+1.000000 setlinewidth
+287 442 lineto
+1.000000 setlinewidth
+287 444 lineto
+1.000000 setlinewidth
+287 446 lineto
+1.000000 setlinewidth
+287 448 lineto
+1.000000 setlinewidth
+288 450 lineto
+1.000000 setlinewidth
+288 452 lineto
+1.000000 setlinewidth
+288 454 lineto
+1.000000 setlinewidth
+288 455 lineto
+1.000000 setlinewidth
+289 457 lineto
+1.000000 setlinewidth
+289 459 lineto
+1.000000 setlinewidth
+289 460 lineto
+1.000000 setlinewidth
+289 462 lineto
+1.000000 setlinewidth
+290 463 lineto
+1.000000 setlinewidth
+290 465 lineto
+1.000000 setlinewidth
+290 466 lineto
+1.000000 setlinewidth
+290 468 lineto
+1.000000 setlinewidth
+290 469 lineto
+1.000000 setlinewidth
+291 471 lineto
+1.000000 setlinewidth
+291 472 lineto
+1.000000 setlinewidth
+291 473 lineto
+1.000000 setlinewidth
+291 474 lineto
+1.000000 setlinewidth
+292 476 lineto
+1.000000 setlinewidth
+292 477 lineto
+1.000000 setlinewidth
+292 478 lineto
+1.000000 setlinewidth
+292 479 lineto
+1.000000 setlinewidth
+293 480 lineto
+1.000000 setlinewidth
+293 481 lineto
+1.000000 setlinewidth
+293 482 lineto
+1.000000 setlinewidth
+293 483 lineto
+1.000000 setlinewidth
+294 484 lineto
+1.000000 setlinewidth
+294 485 lineto
+1.000000 setlinewidth
+294 486 lineto
+1.000000 setlinewidth
+295 487 lineto
+1.000000 setlinewidth
+295 488 lineto
+1.000000 setlinewidth
+295 489 lineto
+1.000000 setlinewidth
+295 490 lineto
+1.000000 setlinewidth
+296 491 lineto
+1.000000 setlinewidth
+296 492 lineto
+1.000000 setlinewidth
+296 493 lineto
+1.000000 setlinewidth
+297 494 lineto
+1.000000 setlinewidth
+297 495 lineto
+1.000000 setlinewidth
+297 496 lineto
+1.000000 setlinewidth
+297 497 lineto
+1.000000 setlinewidth
+298 498 lineto
+1.000000 setlinewidth
+298 499 lineto
+1.000000 setlinewidth
+298 500 lineto
+1.000000 setlinewidth
+298 501 lineto
+1.000000 setlinewidth
+299 502 lineto
+1.000000 setlinewidth
+299 503 lineto
+1.000000 setlinewidth
+299 504 lineto
+1.000000 setlinewidth
+300 505 lineto
+1.000000 setlinewidth
+300 506 lineto
+1.000000 setlinewidth
+301 507 lineto
+1.000000 setlinewidth
+301 508 lineto
+1.000000 setlinewidth
+302 508 lineto
+1.000000 setlinewidth
+302 507 lineto
+1.000000 setlinewidth
+303 507 lineto
+1.000000 setlinewidth
+303 506 lineto
+1.000000 setlinewidth
+303 505 lineto
+1.000000 setlinewidth
+304 505 lineto
+1.000000 setlinewidth
+304 504 lineto
+1.000000 setlinewidth
+304 503 lineto
+1.000000 setlinewidth
+304 502 lineto
+1.000000 setlinewidth
+305 501 lineto
+1.000000 setlinewidth
+305 500 lineto
+1.000000 setlinewidth
+305 498 lineto
+1.000000 setlinewidth
+305 497 lineto
+1.000000 setlinewidth
+306 495 lineto
+1.000000 setlinewidth
+306 493 lineto
+1.000000 setlinewidth
+306 492 lineto
+1.000000 setlinewidth
+306 490 lineto
+1.000000 setlinewidth
+307 487 lineto
+1.000000 setlinewidth
+307 485 lineto
+1.000000 setlinewidth
+307 483 lineto
+1.000000 setlinewidth
+307 480 lineto
+1.000000 setlinewidth
+308 478 lineto
+1.000000 setlinewidth
+308 475 lineto
+1.000000 setlinewidth
+308 472 lineto
+1.000000 setlinewidth
+308 469 lineto
+1.000000 setlinewidth
+309 466 lineto
+1.000000 setlinewidth
+309 463 lineto
+1.000000 setlinewidth
+309 460 lineto
+1.000000 setlinewidth
+309 457 lineto
+1.000000 setlinewidth
+310 453 lineto
+1.000000 setlinewidth
+310 450 lineto
+1.000000 setlinewidth
+310 446 lineto
+1.000000 setlinewidth
+310 443 lineto
+1.000000 setlinewidth
+311 439 lineto
+1.000000 setlinewidth
+311 435 lineto
+1.000000 setlinewidth
+311 432 lineto
+1.000000 setlinewidth
+311 428 lineto
+1.000000 setlinewidth
+312 424 lineto
+1.000000 setlinewidth
+312 420 lineto
+1.000000 setlinewidth
+312 416 lineto
+1.000000 setlinewidth
+312 412 lineto
+1.000000 setlinewidth
+313 408 lineto
+1.000000 setlinewidth
+313 404 lineto
+1.000000 setlinewidth
+313 400 lineto
+1.000000 setlinewidth
+313 396 lineto
+1.000000 setlinewidth
+314 392 lineto
+1.000000 setlinewidth
+314 387 lineto
+1.000000 setlinewidth
+314 383 lineto
+1.000000 setlinewidth
+314 379 lineto
+1.000000 setlinewidth
+314 375 lineto
+1.000000 setlinewidth
+315 370 lineto
+1.000000 setlinewidth
+315 366 lineto
+1.000000 setlinewidth
+315 362 lineto
+1.000000 setlinewidth
+315 357 lineto
+1.000000 setlinewidth
+316 353 lineto
+1.000000 setlinewidth
+316 349 lineto
+1.000000 setlinewidth
+316 344 lineto
+1.000000 setlinewidth
+316 340 lineto
+1.000000 setlinewidth
+317 336 lineto
+1.000000 setlinewidth
+317 331 lineto
+1.000000 setlinewidth
+317 327 lineto
+1.000000 setlinewidth
+317 322 lineto
+1.000000 setlinewidth
+318 318 lineto
+1.000000 setlinewidth
+318 314 lineto
+1.000000 setlinewidth
+318 310 lineto
+1.000000 setlinewidth
+318 306 lineto
+1.000000 setlinewidth
+319 302 lineto
+1.000000 setlinewidth
+319 298 lineto
+1.000000 setlinewidth
+319 294 lineto
+1.000000 setlinewidth
+319 290 lineto
+1.000000 setlinewidth
+320 286 lineto
+1.000000 setlinewidth
+320 282 lineto
+1.000000 setlinewidth
+320 278 lineto
+1.000000 setlinewidth
+320 275 lineto
+1.000000 setlinewidth
+321 271 lineto
+1.000000 setlinewidth
+321 267 lineto
+1.000000 setlinewidth
+321 263 lineto
+1.000000 setlinewidth
+321 260 lineto
+1.000000 setlinewidth
+322 256 lineto
+1.000000 setlinewidth
+322 253 lineto
+1.000000 setlinewidth
+322 250 lineto
+1.000000 setlinewidth
+322 247 lineto
+1.000000 setlinewidth
+323 244 lineto
+1.000000 setlinewidth
+323 242 lineto
+1.000000 setlinewidth
+323 239 lineto
+1.000000 setlinewidth
+323 237 lineto
+1.000000 setlinewidth
+324 235 lineto
+1.000000 setlinewidth
+324 233 lineto
+1.000000 setlinewidth
+324 231 lineto
+1.000000 setlinewidth
+324 229 lineto
+1.000000 setlinewidth
+325 227 lineto
+1.000000 setlinewidth
+325 226 lineto
+1.000000 setlinewidth
+325 224 lineto
+1.000000 setlinewidth
+325 223 lineto
+1.000000 setlinewidth
+326 221 lineto
+1.000000 setlinewidth
+326 220 lineto
+1.000000 setlinewidth
+326 219 lineto
+1.000000 setlinewidth
+326 218 lineto
+1.000000 setlinewidth
+326 217 lineto
+1.000000 setlinewidth
+327 216 lineto
+1.000000 setlinewidth
+327 215 lineto
+1.000000 setlinewidth
+327 214 lineto
+1.000000 setlinewidth
+327 213 lineto
+1.000000 setlinewidth
+328 213 lineto
+1.000000 setlinewidth
+328 212 lineto
+1.000000 setlinewidth
+328 211 lineto
+1.000000 setlinewidth
+328 210 lineto
+1.000000 setlinewidth
+329 210 lineto
+1.000000 setlinewidth
+329 209 lineto
+1.000000 setlinewidth
+329 208 lineto
+1.000000 setlinewidth
+330 208 lineto
+1.000000 setlinewidth
+330 207 lineto
+1.000000 setlinewidth
+330 206 lineto
+1.000000 setlinewidth
+331 205 lineto
+1.000000 setlinewidth
+331 204 lineto
+1.000000 setlinewidth
+332 204 lineto
+1.000000 setlinewidth
+332 203 lineto
+1.000000 setlinewidth
+332 202 lineto
+1.000000 setlinewidth
+333 202 lineto
+1.000000 setlinewidth
+333 201 lineto
+1.000000 setlinewidth
+334 200 lineto
+1.000000 setlinewidth
+334 199 lineto
+1.000000 setlinewidth
+335 198 lineto
+1.000000 setlinewidth
+335 197 lineto
+1.000000 setlinewidth
+336 197 lineto
+1.000000 setlinewidth
+336 196 lineto
+1.000000 setlinewidth
+336 195 lineto
+1.000000 setlinewidth
+337 195 lineto
+1.000000 setlinewidth
+337 194 lineto
+1.000000 setlinewidth
+337 193 lineto
+1.000000 setlinewidth
+338 193 lineto
+1.000000 setlinewidth
+338 192 lineto
+1.000000 setlinewidth
+339 191 lineto
+1.000000 setlinewidth
+339 190 lineto
+1.000000 setlinewidth
+339 189 lineto
+1.000000 setlinewidth
+340 189 lineto
+1.000000 setlinewidth
+340 188 lineto
+1.000000 setlinewidth
+340 187 lineto
+1.000000 setlinewidth
+341 186 lineto
+1.000000 setlinewidth
+341 185 lineto
+1.000000 setlinewidth
+342 184 lineto
+1.000000 setlinewidth
+342 183 lineto
+1.000000 setlinewidth
+343 183 lineto
+1.000000 setlinewidth
+343 182 lineto
+1.000000 setlinewidth
+344 181 lineto
+1.000000 setlinewidth
+345 181 lineto
+1.000000 setlinewidth
+346 181 lineto
+1.000000 setlinewidth
+346 182 lineto
+1.000000 setlinewidth
+347 182 lineto
+1.000000 setlinewidth
+347 183 lineto
+1.000000 setlinewidth
+348 184 lineto
+1.000000 setlinewidth
+348 185 lineto
+1.000000 setlinewidth
+348 186 lineto
+1.000000 setlinewidth
+349 188 lineto
+1.000000 setlinewidth
+349 189 lineto
+1.000000 setlinewidth
+349 190 lineto
+1.000000 setlinewidth
+349 191 lineto
+1.000000 setlinewidth
+350 193 lineto
+1.000000 setlinewidth
+350 195 lineto
+1.000000 setlinewidth
+350 197 lineto
+1.000000 setlinewidth
+350 199 lineto
+1.000000 setlinewidth
+351 202 lineto
+1.000000 setlinewidth
+351 204 lineto
+1.000000 setlinewidth
+351 207 lineto
+1.000000 setlinewidth
+351 210 lineto
+1.000000 setlinewidth
+351 213 lineto
+1.000000 setlinewidth
+352 216 lineto
+1.000000 setlinewidth
+352 219 lineto
+1.000000 setlinewidth
+352 223 lineto
+1.000000 setlinewidth
+352 226 lineto
+1.000000 setlinewidth
+353 230 lineto
+1.000000 setlinewidth
+353 234 lineto
+1.000000 setlinewidth
+353 237 lineto
+1.000000 setlinewidth
+353 241 lineto
+1.000000 setlinewidth
+354 245 lineto
+1.000000 setlinewidth
+354 249 lineto
+1.000000 setlinewidth
+354 253 lineto
+1.000000 setlinewidth
+354 257 lineto
+1.000000 setlinewidth
+355 262 lineto
+1.000000 setlinewidth
+355 266 lineto
+1.000000 setlinewidth
+355 270 lineto
+1.000000 setlinewidth
+355 274 lineto
+1.000000 setlinewidth
+356 278 lineto
+1.000000 setlinewidth
+356 282 lineto
+1.000000 setlinewidth
+356 286 lineto
+1.000000 setlinewidth
+356 290 lineto
+1.000000 setlinewidth
+357 294 lineto
+1.000000 setlinewidth
+357 298 lineto
+1.000000 setlinewidth
+357 302 lineto
+1.000000 setlinewidth
+357 305 lineto
+1.000000 setlinewidth
+358 309 lineto
+1.000000 setlinewidth
+358 313 lineto
+1.000000 setlinewidth
+358 317 lineto
+1.000000 setlinewidth
+358 321 lineto
+1.000000 setlinewidth
+359 325 lineto
+1.000000 setlinewidth
+359 329 lineto
+1.000000 setlinewidth
+359 332 lineto
+1.000000 setlinewidth
+359 336 lineto
+1.000000 setlinewidth
+360 340 lineto
+1.000000 setlinewidth
+360 344 lineto
+1.000000 setlinewidth
+360 348 lineto
+1.000000 setlinewidth
+360 351 lineto
+1.000000 setlinewidth
+361 355 lineto
+1.000000 setlinewidth
+361 359 lineto
+1.000000 setlinewidth
+361 362 lineto
+1.000000 setlinewidth
+361 366 lineto
+1.000000 setlinewidth
+362 370 lineto
+1.000000 setlinewidth
+362 373 lineto
+1.000000 setlinewidth
+362 377 lineto
+1.000000 setlinewidth
+362 380 lineto
+1.000000 setlinewidth
+363 384 lineto
+1.000000 setlinewidth
+363 387 lineto
+1.000000 setlinewidth
+363 390 lineto
+1.000000 setlinewidth
+363 394 lineto
+1.000000 setlinewidth
+363 397 lineto
+1.000000 setlinewidth
+364 400 lineto
+1.000000 setlinewidth
+364 403 lineto
+1.000000 setlinewidth
+364 406 lineto
+1.000000 setlinewidth
+364 409 lineto
+1.000000 setlinewidth
+365 412 lineto
+1.000000 setlinewidth
+365 415 lineto
+1.000000 setlinewidth
+365 418 lineto
+1.000000 setlinewidth
+365 421 lineto
+1.000000 setlinewidth
+366 424 lineto
+1.000000 setlinewidth
+366 427 lineto
+1.000000 setlinewidth
+366 429 lineto
+1.000000 setlinewidth
+366 432 lineto
+1.000000 setlinewidth
+367 434 lineto
+1.000000 setlinewidth
+367 437 lineto
+1.000000 setlinewidth
+367 439 lineto
+1.000000 setlinewidth
+367 441 lineto
+1.000000 setlinewidth
+368 444 lineto
+1.000000 setlinewidth
+368 446 lineto
+1.000000 setlinewidth
+368 448 lineto
+1.000000 setlinewidth
+368 450 lineto
+1.000000 setlinewidth
+369 452 lineto
+1.000000 setlinewidth
+369 453 lineto
+1.000000 setlinewidth
+369 455 lineto
+1.000000 setlinewidth
+369 457 lineto
+1.000000 setlinewidth
+370 459 lineto
+1.000000 setlinewidth
+370 460 lineto
+1.000000 setlinewidth
+370 462 lineto
+1.000000 setlinewidth
+370 463 lineto
+1.000000 setlinewidth
+371 465 lineto
+1.000000 setlinewidth
+371 466 lineto
+1.000000 setlinewidth
+371 467 lineto
+1.000000 setlinewidth
+371 469 lineto
+1.000000 setlinewidth
+372 470 lineto
+1.000000 setlinewidth
+372 471 lineto
+1.000000 setlinewidth
+372 472 lineto
+1.000000 setlinewidth
+372 473 lineto
+1.000000 setlinewidth
+373 474 lineto
+1.000000 setlinewidth
+373 475 lineto
+1.000000 setlinewidth
+373 476 lineto
+1.000000 setlinewidth
+373 477 lineto
+1.000000 setlinewidth
+374 478 lineto
+1.000000 setlinewidth
+374 479 lineto
+1.000000 setlinewidth
+374 480 lineto
+1.000000 setlinewidth
+374 481 lineto
+1.000000 setlinewidth
+375 482 lineto
+1.000000 setlinewidth
+375 483 lineto
+1.000000 setlinewidth
+375 484 lineto
+1.000000 setlinewidth
+375 485 lineto
+1.000000 setlinewidth
+376 486 lineto
+1.000000 setlinewidth
+376 487 lineto
+1.000000 setlinewidth
+376 488 lineto
+1.000000 setlinewidth
+377 488 lineto
+1.000000 setlinewidth
+377 489 lineto
+1.000000 setlinewidth
+377 490 lineto
+1.000000 setlinewidth
+378 491 lineto
+1.000000 setlinewidth
+378 492 lineto
+1.000000 setlinewidth
+379 493 lineto
+1.000000 setlinewidth
+379 494 lineto
+1.000000 setlinewidth
+380 495 lineto
+1.000000 setlinewidth
+380 496 lineto
+1.000000 setlinewidth
+381 497 lineto
+1.000000 setlinewidth
+381 498 lineto
+1.000000 setlinewidth
+382 499 lineto
+1.000000 setlinewidth
+382 500 lineto
+1.000000 setlinewidth
+382 501 lineto
+1.000000 setlinewidth
+383 501 lineto
+1.000000 setlinewidth
+383 502 lineto
+1.000000 setlinewidth
+383 503 lineto
+1.000000 setlinewidth
+384 504 lineto
+1.000000 setlinewidth
+384 505 lineto
+1.000000 setlinewidth
+384 506 lineto
+1.000000 setlinewidth
+385 507 lineto
+1.000000 setlinewidth
+385 508 lineto
+1.000000 setlinewidth
+385 509 lineto
+1.000000 setlinewidth
+386 510 lineto
+1.000000 setlinewidth
+386 511 lineto
+1.000000 setlinewidth
+386 512 lineto
+1.000000 setlinewidth
+387 513 lineto
+1.000000 setlinewidth
+387 514 lineto
+1.000000 setlinewidth
+387 515 lineto
+1.000000 setlinewidth
+388 515 lineto
+1.000000 setlinewidth
+388 516 lineto
+1.000000 setlinewidth
+388 517 lineto
+1.000000 setlinewidth
+389 517 lineto
+1.000000 setlinewidth
+390 517 lineto
+1.000000 setlinewidth
+390 516 lineto
+1.000000 setlinewidth
+391 516 lineto
+1.000000 setlinewidth
+391 515 lineto
+1.000000 setlinewidth
+391 514 lineto
+1.000000 setlinewidth
+392 513 lineto
+1.000000 setlinewidth
+392 512 lineto
+1.000000 setlinewidth
+392 511 lineto
+1.000000 setlinewidth
+392 510 lineto
+1.000000 setlinewidth
+393 509 lineto
+1.000000 setlinewidth
+393 508 lineto
+1.000000 setlinewidth
+393 506 lineto
+1.000000 setlinewidth
+393 505 lineto
+1.000000 setlinewidth
+394 503 lineto
+1.000000 setlinewidth
+394 501 lineto
+1.000000 setlinewidth
+394 499 lineto
+1.000000 setlinewidth
+394 497 lineto
+1.000000 setlinewidth
+395 495 lineto
+1.000000 setlinewidth
+395 493 lineto
+1.000000 setlinewidth
+395 490 lineto
+1.000000 setlinewidth
+395 488 lineto
+1.000000 setlinewidth
+396 485 lineto
+1.000000 setlinewidth
+396 482 lineto
+1.000000 setlinewidth
+396 479 lineto
+1.000000 setlinewidth
+396 476 lineto
+1.000000 setlinewidth
+397 473 lineto
+1.000000 setlinewidth
+397 470 lineto
+1.000000 setlinewidth
+397 467 lineto
+1.000000 setlinewidth
+397 464 lineto
+1.000000 setlinewidth
+398 460 lineto
+1.000000 setlinewidth
+398 457 lineto
+1.000000 setlinewidth
+398 453 lineto
+1.000000 setlinewidth
+398 449 lineto
+1.000000 setlinewidth
+399 446 lineto
+1.000000 setlinewidth
+399 442 lineto
+1.000000 setlinewidth
+399 438 lineto
+1.000000 setlinewidth
+399 434 lineto
+1.000000 setlinewidth
+400 430 lineto
+1.000000 setlinewidth
+400 426 lineto
+1.000000 setlinewidth
+400 422 lineto
+1.000000 setlinewidth
+400 418 lineto
+1.000000 setlinewidth
+400 414 lineto
+1.000000 setlinewidth
+401 410 lineto
+1.000000 setlinewidth
+401 405 lineto
+1.000000 setlinewidth
+401 401 lineto
+1.000000 setlinewidth
+401 397 lineto
+1.000000 setlinewidth
+402 393 lineto
+1.000000 setlinewidth
+402 389 lineto
+1.000000 setlinewidth
+402 384 lineto
+1.000000 setlinewidth
+402 380 lineto
+1.000000 setlinewidth
+403 376 lineto
+1.000000 setlinewidth
+403 371 lineto
+1.000000 setlinewidth
+403 367 lineto
+1.000000 setlinewidth
+403 362 lineto
+1.000000 setlinewidth
+404 358 lineto
+1.000000 setlinewidth
+404 354 lineto
+1.000000 setlinewidth
+404 349 lineto
+1.000000 setlinewidth
+404 345 lineto
+1.000000 setlinewidth
+405 340 lineto
+1.000000 setlinewidth
+405 336 lineto
+1.000000 setlinewidth
+405 332 lineto
+1.000000 setlinewidth
+405 327 lineto
+1.000000 setlinewidth
+406 323 lineto
+1.000000 setlinewidth
+406 318 lineto
+1.000000 setlinewidth
+406 314 lineto
+1.000000 setlinewidth
+406 310 lineto
+1.000000 setlinewidth
+407 306 lineto
+1.000000 setlinewidth
+407 302 lineto
+1.000000 setlinewidth
+407 298 lineto
+1.000000 setlinewidth
+407 294 lineto
+1.000000 setlinewidth
+408 290 lineto
+1.000000 setlinewidth
+408 286 lineto
+1.000000 setlinewidth
+408 282 lineto
+1.000000 setlinewidth
+408 279 lineto
+1.000000 setlinewidth
+409 275 lineto
+1.000000 setlinewidth
+409 271 lineto
+1.000000 setlinewidth
+409 267 lineto
+1.000000 setlinewidth
+409 263 lineto
+1.000000 setlinewidth
+410 260 lineto
+1.000000 setlinewidth
+410 256 lineto
+1.000000 setlinewidth
+410 253 lineto
+1.000000 setlinewidth
+410 250 lineto
+1.000000 setlinewidth
+411 247 lineto
+1.000000 setlinewidth
+411 244 lineto
+1.000000 setlinewidth
+411 242 lineto
+1.000000 setlinewidth
+411 239 lineto
+1.000000 setlinewidth
+412 237 lineto
+1.000000 setlinewidth
+412 235 lineto
+1.000000 setlinewidth
+412 233 lineto
+1.000000 setlinewidth
+412 231 lineto
+1.000000 setlinewidth
+412 229 lineto
+1.000000 setlinewidth
+413 227 lineto
+1.000000 setlinewidth
+413 226 lineto
+1.000000 setlinewidth
+413 224 lineto
+1.000000 setlinewidth
+413 223 lineto
+1.000000 setlinewidth
+414 221 lineto
+1.000000 setlinewidth
+414 220 lineto
+1.000000 setlinewidth
+414 219 lineto
+1.000000 setlinewidth
+414 218 lineto
+1.000000 setlinewidth
+415 217 lineto
+1.000000 setlinewidth
+415 216 lineto
+1.000000 setlinewidth
+415 215 lineto
+1.000000 setlinewidth
+415 214 lineto
+1.000000 setlinewidth
+416 213 lineto
+1.000000 setlinewidth
+416 212 lineto
+1.000000 setlinewidth
+416 211 lineto
+1.000000 setlinewidth
+417 210 lineto
+1.000000 setlinewidth
+417 209 lineto
+1.000000 setlinewidth
+418 208 lineto
+1.000000 setlinewidth
+418 207 lineto
+1.000000 setlinewidth
+418 206 lineto
+1.000000 setlinewidth
+419 206 lineto
+1.000000 setlinewidth
+419 205 lineto
+1.000000 setlinewidth
+420 204 lineto
+1.000000 setlinewidth
+420 203 lineto
+1.000000 setlinewidth
+421 202 lineto
+1.000000 setlinewidth
+421 201 lineto
+1.000000 setlinewidth
+422 201 lineto
+1.000000 setlinewidth
+422 200 lineto
+1.000000 setlinewidth
+422 199 lineto
+1.000000 setlinewidth
+423 199 lineto
+1.000000 setlinewidth
+423 198 lineto
+1.000000 setlinewidth
+424 197 lineto
+1.000000 setlinewidth
+424 196 lineto
+1.000000 setlinewidth
+424 195 lineto
+1.000000 setlinewidth
+425 195 lineto
+1.000000 setlinewidth
+425 194 lineto
+1.000000 setlinewidth
+426 193 lineto
+1.000000 setlinewidth
+426 192 lineto
+1.000000 setlinewidth
+427 191 lineto
+1.000000 setlinewidth
+427 190 lineto
+1.000000 setlinewidth
+428 189 lineto
+1.000000 setlinewidth
+428 188 lineto
+1.000000 setlinewidth
+429 187 lineto
+1.000000 setlinewidth
+429 186 lineto
+1.000000 setlinewidth
+430 185 lineto
+1.000000 setlinewidth
+430 184 lineto
+1.000000 setlinewidth
+431 183 lineto
+1.000000 setlinewidth
+431 182 lineto
+1.000000 setlinewidth
+432 182 lineto
+1.000000 setlinewidth
+432 181 lineto
+1.000000 setlinewidth
+433 181 lineto
+1.000000 setlinewidth
+434 181 lineto
+1.000000 setlinewidth
+435 181 lineto
+1.000000 setlinewidth
+435 182 lineto
+1.000000 setlinewidth
+435 183 lineto
+1.000000 setlinewidth
+436 183 lineto
+1.000000 setlinewidth
+436 184 lineto
+1.000000 setlinewidth
+436 185 lineto
+1.000000 setlinewidth
+437 186 lineto
+1.000000 setlinewidth
+437 187 lineto
+1.000000 setlinewidth
+437 188 lineto
+1.000000 setlinewidth
+437 190 lineto
+1.000000 setlinewidth
+437 191 lineto
+1.000000 setlinewidth
+438 192 lineto
+1.000000 setlinewidth
+438 194 lineto
+1.000000 setlinewidth
+438 196 lineto
+1.000000 setlinewidth
+438 199 lineto
+1.000000 setlinewidth
+439 201 lineto
+1.000000 setlinewidth
+439 203 lineto
+1.000000 setlinewidth
+439 206 lineto
+1.000000 setlinewidth
+439 209 lineto
+1.000000 setlinewidth
+440 212 lineto
+1.000000 setlinewidth
+440 215 lineto
+1.000000 setlinewidth
+440 218 lineto
+1.000000 setlinewidth
+440 222 lineto
+1.000000 setlinewidth
+441 225 lineto
+1.000000 setlinewidth
+441 229 lineto
+1.000000 setlinewidth
+441 232 lineto
+1.000000 setlinewidth
+441 236 lineto
+1.000000 setlinewidth
+442 240 lineto
+1.000000 setlinewidth
+442 244 lineto
+1.000000 setlinewidth
+442 248 lineto
+1.000000 setlinewidth
+442 252 lineto
+1.000000 setlinewidth
+443 256 lineto
+1.000000 setlinewidth
+443 260 lineto
+1.000000 setlinewidth
+443 265 lineto
+1.000000 setlinewidth
+443 269 lineto
+1.000000 setlinewidth
+444 273 lineto
+1.000000 setlinewidth
+444 277 lineto
+1.000000 setlinewidth
+444 281 lineto
+1.000000 setlinewidth
+444 285 lineto
+1.000000 setlinewidth
+445 289 lineto
+1.000000 setlinewidth
+445 293 lineto
+1.000000 setlinewidth
+445 297 lineto
+1.000000 setlinewidth
+445 300 lineto
+1.000000 setlinewidth
+446 304 lineto
+1.000000 setlinewidth
+446 308 lineto
+1.000000 setlinewidth
+446 312 lineto
+1.000000 setlinewidth
+446 316 lineto
+1.000000 setlinewidth
+447 320 lineto
+1.000000 setlinewidth
+447 324 lineto
+1.000000 setlinewidth
+447 327 lineto
+1.000000 setlinewidth
+447 331 lineto
+1.000000 setlinewidth
+448 335 lineto
+1.000000 setlinewidth
+448 339 lineto
+1.000000 setlinewidth
+448 343 lineto
+1.000000 setlinewidth
+448 346 lineto
+1.000000 setlinewidth
+449 350 lineto
+1.000000 setlinewidth
+449 354 lineto
+1.000000 setlinewidth
+449 358 lineto
+1.000000 setlinewidth
+449 361 lineto
+1.000000 setlinewidth
+449 365 lineto
+1.000000 setlinewidth
+450 369 lineto
+1.000000 setlinewidth
+450 372 lineto
+1.000000 setlinewidth
+450 376 lineto
+1.000000 setlinewidth
+450 379 lineto
+1.000000 setlinewidth
+451 383 lineto
+1.000000 setlinewidth
+451 386 lineto
+1.000000 setlinewidth
+451 389 lineto
+1.000000 setlinewidth
+451 393 lineto
+1.000000 setlinewidth
+452 396 lineto
+1.000000 setlinewidth
+452 399 lineto
+1.000000 setlinewidth
+452 402 lineto
+1.000000 setlinewidth
+452 405 lineto
+1.000000 setlinewidth
+453 409 lineto
+1.000000 setlinewidth
+453 412 lineto
+1.000000 setlinewidth
+453 415 lineto
+1.000000 setlinewidth
+453 417 lineto
+1.000000 setlinewidth
+454 420 lineto
+1.000000 setlinewidth
+454 423 lineto
+1.000000 setlinewidth
+454 426 lineto
+1.000000 setlinewidth
+454 428 lineto
+1.000000 setlinewidth
+455 431 lineto
+1.000000 setlinewidth
+455 434 lineto
+1.000000 setlinewidth
+455 436 lineto
+1.000000 setlinewidth
+455 438 lineto
+1.000000 setlinewidth
+456 441 lineto
+1.000000 setlinewidth
+456 443 lineto
+1.000000 setlinewidth
+456 445 lineto
+1.000000 setlinewidth
+456 447 lineto
+1.000000 setlinewidth
+457 449 lineto
+1.000000 setlinewidth
+457 451 lineto
+1.000000 setlinewidth
+457 453 lineto
+1.000000 setlinewidth
+457 455 lineto
+1.000000 setlinewidth
+458 456 lineto
+1.000000 setlinewidth
+458 458 lineto
+1.000000 setlinewidth
+458 460 lineto
+1.000000 setlinewidth
+458 461 lineto
+1.000000 setlinewidth
+459 463 lineto
+1.000000 setlinewidth
+459 464 lineto
+1.000000 setlinewidth
+459 466 lineto
+1.000000 setlinewidth
+459 467 lineto
+1.000000 setlinewidth
+460 468 lineto
+1.000000 setlinewidth
+460 469 lineto
+1.000000 setlinewidth
+460 471 lineto
+1.000000 setlinewidth
+460 472 lineto
+1.000000 setlinewidth
+461 473 lineto
+1.000000 setlinewidth
+461 474 lineto
+1.000000 setlinewidth
+461 475 lineto
+1.000000 setlinewidth
+461 476 lineto
+1.000000 setlinewidth
+461 477 lineto
+1.000000 setlinewidth
+462 478 lineto
+1.000000 setlinewidth
+462 479 lineto
+1.000000 setlinewidth
+462 480 lineto
+1.000000 setlinewidth
+462 481 lineto
+1.000000 setlinewidth
+463 482 lineto
+1.000000 setlinewidth
+463 483 lineto
+1.000000 setlinewidth
+463 484 lineto
+1.000000 setlinewidth
+464 485 lineto
+1.000000 setlinewidth
+464 486 lineto
+1.000000 setlinewidth
+464 487 lineto
+1.000000 setlinewidth
+465 487 lineto
+1.000000 setlinewidth
+465 488 lineto
+1.000000 setlinewidth
+465 489 lineto
+1.000000 setlinewidth
+466 490 lineto
+1.000000 setlinewidth
+466 491 lineto
+1.000000 setlinewidth
+466 492 lineto
+1.000000 setlinewidth
+467 492 lineto
+1.000000 setlinewidth
+467 493 lineto
+1.000000 setlinewidth
+467 494 lineto
+1.000000 setlinewidth
+468 494 lineto
+1.000000 setlinewidth
+468 495 lineto
+1.000000 setlinewidth
+469 496 lineto
+1.000000 setlinewidth
+469 497 lineto
+1.000000 setlinewidth
+469 498 lineto
+1.000000 setlinewidth
+470 498 lineto
+1.000000 setlinewidth
+470 499 lineto
+1.000000 setlinewidth
+470 500 lineto
+1.000000 setlinewidth
+471 501 lineto
+1.000000 setlinewidth
+471 502 lineto
+1.000000 setlinewidth
+471 503 lineto
+1.000000 setlinewidth
+472 503 lineto
+1.000000 setlinewidth
+472 504 lineto
+1.000000 setlinewidth
+472 505 lineto
+1.000000 setlinewidth
+473 506 lineto
+1.000000 setlinewidth
+473 507 lineto
+1.000000 setlinewidth
+473 508 lineto
+1.000000 setlinewidth
+473 509 lineto
+1.000000 setlinewidth
+474 510 lineto
+1.000000 setlinewidth
+474 511 lineto
+1.000000 setlinewidth
+474 512 lineto
+1.000000 setlinewidth
+475 513 lineto
+1.000000 setlinewidth
+475 514 lineto
+1.000000 setlinewidth
+475 515 lineto
+1.000000 setlinewidth
+476 515 lineto
+1.000000 setlinewidth
+476 516 lineto
+1.000000 setlinewidth
+476 517 lineto
+1.000000 setlinewidth
+477 517 lineto
+1.000000 setlinewidth
+478 517 lineto
+1.000000 setlinewidth
+479 516 lineto
+1.000000 setlinewidth
+479 515 lineto
+1.000000 setlinewidth
+480 514 lineto
+1.000000 setlinewidth
+480 513 lineto
+1.000000 setlinewidth
+480 512 lineto
+1.000000 setlinewidth
+480 511 lineto
+1.000000 setlinewidth
+481 510 lineto
+1.000000 setlinewidth
+481 509 lineto
+1.000000 setlinewidth
+481 508 lineto
+1.000000 setlinewidth
+481 507 lineto
+1.000000 setlinewidth
+482 505 lineto
+1.000000 setlinewidth
+482 503 lineto
+1.000000 setlinewidth
+482 502 lineto
+1.000000 setlinewidth
+482 500 lineto
+1.000000 setlinewidth
+483 498 lineto
+1.000000 setlinewidth
+483 496 lineto
+1.000000 setlinewidth
+483 493 lineto
+1.000000 setlinewidth
+483 491 lineto
+1.000000 setlinewidth
+484 488 lineto
+1.000000 setlinewidth
+484 486 lineto
+1.000000 setlinewidth
+484 483 lineto
+1.000000 setlinewidth
+484 480 lineto
+1.000000 setlinewidth
+485 477 lineto
+1.000000 setlinewidth
+485 474 lineto
+1.000000 setlinewidth
+485 471 lineto
+1.000000 setlinewidth
+485 468 lineto
+1.000000 setlinewidth
+486 465 lineto
+1.000000 setlinewidth
+486 461 lineto
+1.000000 setlinewidth
+486 458 lineto
+1.000000 setlinewidth
+486 454 lineto
+1.000000 setlinewidth
+486 450 lineto
+1.000000 setlinewidth
+487 447 lineto
+1.000000 setlinewidth
+487 443 lineto
+1.000000 setlinewidth
+487 439 lineto
+1.000000 setlinewidth
+487 435 lineto
+1.000000 setlinewidth
+488 431 lineto
+1.000000 setlinewidth
+488 427 lineto
+1.000000 setlinewidth
+488 423 lineto
+1.000000 setlinewidth
+488 419 lineto
+1.000000 setlinewidth
+489 415 lineto
+1.000000 setlinewidth
+489 411 lineto
+1.000000 setlinewidth
+489 407 lineto
+1.000000 setlinewidth
+489 403 lineto
+1.000000 setlinewidth
+490 398 lineto
+1.000000 setlinewidth
+490 394 lineto
+1.000000 setlinewidth
+490 390 lineto
+1.000000 setlinewidth
+490 386 lineto
+1.000000 setlinewidth
+491 381 lineto
+1.000000 setlinewidth
+491 377 lineto
+1.000000 setlinewidth
+stroke
+newpath
+491 377 moveto
+491 373 lineto
+1.000000 setlinewidth
+491 368 lineto
+1.000000 setlinewidth
+492 364 lineto
+1.000000 setlinewidth
+492 359 lineto
+1.000000 setlinewidth
+492 355 lineto
+1.000000 setlinewidth
+492 351 lineto
+1.000000 setlinewidth
+493 346 lineto
+1.000000 setlinewidth
+493 342 lineto
+1.000000 setlinewidth
+493 337 lineto
+1.000000 setlinewidth
+493 333 lineto
+1.000000 setlinewidth
+494 328 lineto
+1.000000 setlinewidth
+494 324 lineto
+1.000000 setlinewidth
+494 320 lineto
+1.000000 setlinewidth
+494 315 lineto
+1.000000 setlinewidth
+495 311 lineto
+1.000000 setlinewidth
+495 307 lineto
+1.000000 setlinewidth
+495 303 lineto
+1.000000 setlinewidth
+495 299 lineto
+1.000000 setlinewidth
+496 295 lineto
+1.000000 setlinewidth
+496 291 lineto
+1.000000 setlinewidth
+496 287 lineto
+1.000000 setlinewidth
+496 283 lineto
+1.000000 setlinewidth
+497 280 lineto
+1.000000 setlinewidth
+497 276 lineto
+1.000000 setlinewidth
+497 272 lineto
+1.000000 setlinewidth
+497 268 lineto
+1.000000 setlinewidth
+498 264 lineto
+1.000000 setlinewidth
+498 261 lineto
+1.000000 setlinewidth
+498 257 lineto
+1.000000 setlinewidth
+498 254 lineto
+1.000000 setlinewidth
+498 251 lineto
+1.000000 setlinewidth
+499 248 lineto
+1.000000 setlinewidth
+499 245 lineto
+1.000000 setlinewidth
+499 242 lineto
+1.000000 setlinewidth
+499 240 lineto
+1.000000 setlinewidth
+500 238 lineto
+1.000000 setlinewidth
+500 235 lineto
+1.000000 setlinewidth
+500 233 lineto
+1.000000 setlinewidth
+500 231 lineto
+1.000000 setlinewidth
+501 229 lineto
+1.000000 setlinewidth
+501 228 lineto
+1.000000 setlinewidth
+501 226 lineto
+1.000000 setlinewidth
+501 225 lineto
+1.000000 setlinewidth
+502 223 lineto
+1.000000 setlinewidth
+502 222 lineto
+1.000000 setlinewidth
+502 221 lineto
+1.000000 setlinewidth
+502 219 lineto
+1.000000 setlinewidth
+503 218 lineto
+1.000000 setlinewidth
+503 217 lineto
+1.000000 setlinewidth
+503 216 lineto
+1.000000 setlinewidth
+503 215 lineto
+1.000000 setlinewidth
+504 214 lineto
+1.000000 setlinewidth
+504 213 lineto
+1.000000 setlinewidth
+504 212 lineto
+1.000000 setlinewidth
+505 211 lineto
+1.000000 setlinewidth
+505 210 lineto
+1.000000 setlinewidth
+505 209 lineto
+1.000000 setlinewidth
+506 209 lineto
+1.000000 setlinewidth
+506 208 lineto
+1.000000 setlinewidth
+506 207 lineto
+1.000000 setlinewidth
+507 207 lineto
+1.000000 setlinewidth
+507 206 lineto
+1.000000 setlinewidth
+507 205 lineto
+1.000000 setlinewidth
+508 205 lineto
+1.000000 setlinewidth
+508 204 lineto
+1.000000 setlinewidth
+508 203 lineto
+1.000000 setlinewidth
+509 203 lineto
+1.000000 setlinewidth
+509 202 lineto
+1.000000 setlinewidth
+510 201 lineto
+1.000000 setlinewidth
+510 200 lineto
+1.000000 setlinewidth
+510 199 lineto
+1.000000 setlinewidth
+511 199 lineto
+1.000000 setlinewidth
+511 198 lineto
+1.000000 setlinewidth
+512 197 lineto
+1.000000 setlinewidth
+512 196 lineto
+1.000000 setlinewidth
+513 196 lineto
+1.000000 setlinewidth
+513 195 lineto
+1.000000 setlinewidth
+513 194 lineto
+1.000000 setlinewidth
+514 194 lineto
+1.000000 setlinewidth
+514 193 lineto
+1.000000 setlinewidth
+514 192 lineto
+1.000000 setlinewidth
+515 192 lineto
+1.000000 setlinewidth
+515 191 lineto
+1.000000 setlinewidth
+515 190 lineto
+1.000000 setlinewidth
+516 190 lineto
+1.000000 setlinewidth
+516 189 lineto
+1.000000 setlinewidth
+516 188 lineto
+1.000000 setlinewidth
+517 188 lineto
+1.000000 setlinewidth
+517 187 lineto
+1.000000 setlinewidth
+517 186 lineto
+1.000000 setlinewidth
+518 186 lineto
+1.000000 setlinewidth
+518 185 lineto
+1.000000 setlinewidth
+518 184 lineto
+1.000000 setlinewidth
+519 184 lineto
+1.000000 setlinewidth
+519 183 lineto
+1.000000 setlinewidth
+519 182 lineto
+1.000000 setlinewidth
+520 182 lineto
+1.000000 setlinewidth
+520 181 lineto
+1.000000 setlinewidth
+521 181 lineto
+1.000000 setlinewidth
+522 181 lineto
+1.000000 setlinewidth
+523 181 lineto
+1.000000 setlinewidth
+523 182 lineto
+1.000000 setlinewidth
+524 183 lineto
+1.000000 setlinewidth
+524 184 lineto
+1.000000 setlinewidth
+524 185 lineto
+1.000000 setlinewidth
+525 186 lineto
+1.000000 setlinewidth
+525 187 lineto
+1.000000 setlinewidth
+525 188 lineto
+1.000000 setlinewidth
+525 189 lineto
+1.000000 setlinewidth
+526 190 lineto
+1.000000 setlinewidth
+526 192 lineto
+1.000000 setlinewidth
+526 194 lineto
+1.000000 setlinewidth
+526 196 lineto
+1.000000 setlinewidth
+527 198 lineto
+1.000000 setlinewidth
+527 200 lineto
+1.000000 setlinewidth
+527 203 lineto
+1.000000 setlinewidth
+527 205 lineto
+1.000000 setlinewidth
+528 208 lineto
+1.000000 setlinewidth
+528 211 lineto
+1.000000 setlinewidth
+528 214 lineto
+1.000000 setlinewidth
+528 217 lineto
+1.000000 setlinewidth
+529 221 lineto
+1.000000 setlinewidth
+529 224 lineto
+1.000000 setlinewidth
+529 228 lineto
+1.000000 setlinewidth
+529 231 lineto
+1.000000 setlinewidth
+530 235 lineto
+1.000000 setlinewidth
+530 239 lineto
+1.000000 setlinewidth
+530 243 lineto
+1.000000 setlinewidth
+530 247 lineto
+1.000000 setlinewidth
+531 251 lineto
+1.000000 setlinewidth
+531 255 lineto
+1.000000 setlinewidth
+531 259 lineto
+1.000000 setlinewidth
+531 263 lineto
+1.000000 setlinewidth
+532 268 lineto
+1.000000 setlinewidth
+532 272 lineto
+1.000000 setlinewidth
+532 276 lineto
+1.000000 setlinewidth
+532 280 lineto
+1.000000 setlinewidth
+533 284 lineto
+1.000000 setlinewidth
+533 288 lineto
+1.000000 setlinewidth
+533 292 lineto
+1.000000 setlinewidth
+533 295 lineto
+1.000000 setlinewidth
+534 299 lineto
+1.000000 setlinewidth
+534 303 lineto
+1.000000 setlinewidth
+534 307 lineto
+1.000000 setlinewidth
+534 311 lineto
+1.000000 setlinewidth
+535 315 lineto
+1.000000 setlinewidth
+535 319 lineto
+1.000000 setlinewidth
+535 322 lineto
+1.000000 setlinewidth
+535 326 lineto
+1.000000 setlinewidth
+535 330 lineto
+1.000000 setlinewidth
+536 334 lineto
+1.000000 setlinewidth
+536 338 lineto
+1.000000 setlinewidth
+536 342 lineto
+1.000000 setlinewidth
+536 345 lineto
+1.000000 setlinewidth
+537 349 lineto
+1.000000 setlinewidth
+537 353 lineto
+1.000000 setlinewidth
+537 357 lineto
+1.000000 setlinewidth
+537 360 lineto
+1.000000 setlinewidth
+538 364 lineto
+1.000000 setlinewidth
+538 368 lineto
+1.000000 setlinewidth
+538 371 lineto
+1.000000 setlinewidth
+538 375 lineto
+1.000000 setlinewidth
+539 378 lineto
+1.000000 setlinewidth
+539 382 lineto
+1.000000 setlinewidth
+539 385 lineto
+1.000000 setlinewidth
+539 388 lineto
+1.000000 setlinewidth
+540 392 lineto
+1.000000 setlinewidth
+540 395 lineto
+1.000000 setlinewidth
+540 398 lineto
+1.000000 setlinewidth
+540 401 lineto
+1.000000 setlinewidth
+541 405 lineto
+1.000000 setlinewidth
+541 408 lineto
+1.000000 setlinewidth
+541 411 lineto
+1.000000 setlinewidth
+541 414 lineto
+1.000000 setlinewidth
+542 417 lineto
+1.000000 setlinewidth
+542 419 lineto
+1.000000 setlinewidth
+542 422 lineto
+1.000000 setlinewidth
+542 425 lineto
+1.000000 setlinewidth
+543 428 lineto
+1.000000 setlinewidth
+543 430 lineto
+1.000000 setlinewidth
+543 433 lineto
+1.000000 setlinewidth
+543 435 lineto
+1.000000 setlinewidth
+544 438 lineto
+1.000000 setlinewidth
+544 440 lineto
+1.000000 setlinewidth
+544 442 lineto
+1.000000 setlinewidth
+544 444 lineto
+1.000000 setlinewidth
+545 447 lineto
+1.000000 setlinewidth
+545 449 lineto
+1.000000 setlinewidth
+545 451 lineto
+1.000000 setlinewidth
+545 452 lineto
+1.000000 setlinewidth
+546 454 lineto
+1.000000 setlinewidth
+546 456 lineto
+1.000000 setlinewidth
+546 458 lineto
+1.000000 setlinewidth
+546 459 lineto
+1.000000 setlinewidth
+547 461 lineto
+1.000000 setlinewidth
+547 462 lineto
+1.000000 setlinewidth
+547 464 lineto
+1.000000 setlinewidth
+547 465 lineto
+1.000000 setlinewidth
+547 467 lineto
+1.000000 setlinewidth
+548 468 lineto
+1.000000 setlinewidth
+548 469 lineto
+1.000000 setlinewidth
+548 470 lineto
+1.000000 setlinewidth
+548 471 lineto
+1.000000 setlinewidth
+549 473 lineto
+1.000000 setlinewidth
+549 474 lineto
+1.000000 setlinewidth
+549 475 lineto
+1.000000 setlinewidth
+549 476 lineto
+1.000000 setlinewidth
+550 477 lineto
+1.000000 setlinewidth
+550 478 lineto
+1.000000 setlinewidth
+550 479 lineto
+1.000000 setlinewidth
+550 480 lineto
+1.000000 setlinewidth
+551 480 lineto
+1.000000 setlinewidth
+551 481 lineto
+1.000000 setlinewidth
+551 482 lineto
+1.000000 setlinewidth
+551 483 lineto
+1.000000 setlinewidth
+552 484 lineto
+1.000000 setlinewidth
+552 485 lineto
+1.000000 setlinewidth
+552 486 lineto
+1.000000 setlinewidth
+553 486 lineto
+1.000000 setlinewidth
+553 487 lineto
+1.000000 setlinewidth
+553 488 lineto
+1.000000 setlinewidth
+554 489 lineto
+1.000000 setlinewidth
+554 490 lineto
+1.000000 setlinewidth
+554 491 lineto
+1.000000 setlinewidth
+555 491 lineto
+1.000000 setlinewidth
+555 492 lineto
+1.000000 setlinewidth
+555 493 lineto
+1.000000 setlinewidth
+556 493 lineto
+1.000000 setlinewidth
+556 494 lineto
+1.000000 setlinewidth
+556 495 lineto
+1.000000 setlinewidth
+557 495 lineto
+1.000000 setlinewidth
+557 496 lineto
+1.000000 setlinewidth
+557 497 lineto
+1.000000 setlinewidth
+558 497 lineto
+1.000000 setlinewidth
+558 498 lineto
+1.000000 setlinewidth
+558 499 lineto
+1.000000 setlinewidth
+559 500 lineto
+1.000000 setlinewidth
+559 501 lineto
+1.000000 setlinewidth
+559 502 lineto
+1.000000 setlinewidth
+560 503 lineto
+1.000000 setlinewidth
+560 504 lineto
+1.000000 setlinewidth
+560 505 lineto
+1.000000 setlinewidth
+561 506 lineto
+1.000000 setlinewidth
+561 507 lineto
+1.000000 setlinewidth
+561 508 lineto
+1.000000 setlinewidth
+562 509 lineto
+1.000000 setlinewidth
+562 510 lineto
+1.000000 setlinewidth
+562 511 lineto
+1.000000 setlinewidth
+563 512 lineto
+1.000000 setlinewidth
+563 513 lineto
+1.000000 setlinewidth
+563 514 lineto
+1.000000 setlinewidth
+564 515 lineto
+1.000000 setlinewidth
+564 516 lineto
+1.000000 setlinewidth
+565 516 lineto
+1.000000 setlinewidth
+565 517 lineto
+1.000000 setlinewidth
+566 517 lineto
+1.000000 setlinewidth
+567 517 lineto
+1.000000 setlinewidth
+567 516 lineto
+1.000000 setlinewidth
+567 515 lineto
+1.000000 setlinewidth
+568 515 lineto
+1.000000 setlinewidth
+568 514 lineto
+1.000000 setlinewidth
+stroke
+showpage
+%%EOF

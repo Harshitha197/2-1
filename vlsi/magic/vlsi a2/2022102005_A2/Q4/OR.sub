@@ -1,0 +1,6 @@
+.subckt OR VA VB Vout vdd gnd
+
+    X1 VA VB Vp vdd gnd NOR  
+    X2 Vp Vout vdd gnd NOT 
+
+.ends OR

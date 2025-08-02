@@ -1,0 +1,10 @@
+* .include nand.sub
+.subckt and 2 4 3 in gnd
+    *Giving connections to the MOSFETS, Voltage Source and capacitors
+    *connections from MOSFET1
+    x1 2 4 tempout in gnd nand
+    m1 3 tempout in in PMOS W={W_P} L={X} 
+    + AS={5*W_P*X} PS={10*X+2*W_P} AD={5*W_P*X} PD={10*X+2*W_P}
+    m2 3 tempout gnd gnd NMOS W={W_P} L={X} 
+    + AS={5*W_P*X} PS={10*X+2*W_P} AD={5*W_P*X} PD={10*X+2*W_P}
+.ends and

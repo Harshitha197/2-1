@@ -1,0 +1,3321 @@
+* SPICE3 file created from ALU.ext - technology: scmos
+
+.option scale=0.09u
+
+M1000 OR2_0/NORout D0 OR2_0/a_n13_n20# Gnd nfet w=4 l=2
++  ad=48 pd=32 as=110 ps=78
+M1001 OR2_0/a_1_10# D0 OR2_0/a_n13_10# OR2_0/w_n19_2# pfet w=4 l=2
++  ad=48 pd=32 as=78 ps=54
+M1002 OR2_0/NORout OR2_0/D1 OR2_0/a_1_10# OR2_0/w_n19_2# pfet w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1003 OR2_0/ORout OR2_0/NORout OR2_0/a_n13_10# OR2_0/w_35_2# pfet w=6 l=3
++  ad=30 pd=22 as=0 ps=0
+M1004 OR2_0/a_n13_n20# OR2_0/D1 OR2_0/NORout Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1005 OR2_0/ORout OR2_0/NORout OR2_0/a_n13_n20# Gnd nfet w=6 l=3
++  ad=30 pd=22 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1006 addersub_0/XOR_3/B IA1 addersub_0/XOR_3/B addersub_0/enable_1/w_151_0# pfet w=5 l=4
++  ad=1560 pd=944 as=0 ps=0
+M1007 addersub_0/enable_1/A1out addersub_0/XOR_3/B addersub_0/XOR_3/B addersub_0/enable_1/w_245_0# pfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1008 addersub_0/enable_1/a_393_n19# IA2 GND Gnd nfet w=5 l=4
++  ad=60 pd=34 as=4622 ps=3120
+M1009 addersub_0/enable_1/a_488_n19# IB2 GND Gnd nfet w=5 l=4
++  ad=60 pd=34 as=0 ps=0
+M1010 addersub_0/enable_1/A0out addersub_0/XOR_3/B GND Gnd nfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1011 addersub_0/XOR_3/B OR2_0/ORout addersub_0/enable_1/a_209_n19# Gnd nfet w=5 l=4
++  ad=320 pd=208 as=60 ps=34
+M1012 addersub_0/enable_1/a_582_n19# IA3 GND Gnd nfet w=5 l=4
++  ad=60 pd=34 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1013 addersub_0/XOR_3/B OR2_0/ORout addersub_0/XOR_3/B addersub_0/enable_1/w_56_0# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1014 addersub_0/XOR_3/B IB2 addersub_0/XOR_3/B addersub_0/enable_1/w_429_0# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1015 addersub_0/XOR_3/B OR2_0/ORout addersub_0/enable_1/a_393_n19# Gnd nfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1016 addersub_0/XOR_3/B OR2_0/ORout addersub_0/XOR_3/B addersub_0/enable_1/w_429_0# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1017 addersub_0/XOR_3/B OR2_0/ORout addersub_0/enable_1/a_488_n19# Gnd nfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1018 addersub_0/enable_1/a_298_n19# IB1 GND Gnd nfet w=5 l=4
++  ad=60 pd=34 as=0 ps=0
+M1019 addersub_0/enable_1/a_20_n19# IA0 GND Gnd nfet w=5 l=4
++  ad=60 pd=34 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1020 addersub_0/XOR_3/B IB0 addersub_0/XOR_3/B addersub_0/enable_1/w_56_0# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1021 addersub_0/XOR_3/B IA2 addersub_0/XOR_3/B addersub_0/enable_1/w_366_3# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1022 addersub_0/XOR_3/B OR2_0/ORout addersub_0/XOR_3/B addersub_0/enable_1/w_618_0# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1023 addersub_0/XOR_3/B OR2_0/ORout addersub_0/enable_1/a_298_n19# Gnd nfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1024 addersub_0/enable_1/a_671_n19# IB3 GND Gnd nfet w=5 l=4
++  ad=60 pd=34 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1025 addersub_0/XOR_3/B OR2_0/ORout addersub_0/XOR_3/B addersub_0/enable_1/w_366_3# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1026 addersub_0/enable_1/B0out addersub_0/XOR_3/B GND Gnd nfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1027 addersub_0/enable_1/A1out addersub_0/XOR_3/B GND Gnd nfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1028 addersub_0/XOR_3/B OR2_0/ORout addersub_0/enable_1/a_582_n19# Gnd nfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1029 addersub_0/XOR_3/B IB1 addersub_0/XOR_3/B addersub_0/enable_1/w_245_0# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1030 addersub_0/XOR_3/B OR2_0/ORout addersub_0/XOR_3/B addersub_0/enable_1/w_245_0# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1031 addersub_0/enable_1/A2out addersub_0/XOR_3/B addersub_0/XOR_3/B addersub_0/enable_1/w_429_0# pfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1032 addersub_0/enable_1/B0out addersub_0/XOR_3/B addersub_0/XOR_3/B addersub_0/enable_1/w_151_0# pfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1033 addersub_0/enable_1/B1out addersub_0/XOR_3/B addersub_0/XOR_3/B addersub_0/enable_1/w_334_0# pfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1034 addersub_0/enable_1/B2out addersub_0/XOR_3/B GND Gnd nfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1035 addersub_0/XOR_3/B OR2_0/ORout addersub_0/XOR_3/B addersub_0/enable_1/w_524_0# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1036 addersub_0/XOR_3/B IB3 addersub_0/XOR_3/B addersub_0/enable_1/w_618_0# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1037 addersub_0/enable_1/a_115_n19# IB0 GND Gnd nfet w=5 l=4
++  ad=60 pd=34 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1038 addersub_0/XOR_3/B OR2_0/ORout addersub_0/XOR_3/B addersub_0/enable_1/w_n12_3# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1039 addersub_0/XOR_3/B OR2_0/ORout addersub_0/enable_1/a_20_n19# Gnd nfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1040 addersub_0/enable_1/a_209_n19# IA1 GND Gnd nfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1041 addersub_0/XOR_3/B OR2_0/ORout addersub_0/XOR_3/B addersub_0/enable_1/w_151_0# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1042 addersub_0/XOR_3/B OR2_0/ORout addersub_0/enable_1/a_115_n19# Gnd nfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1043 addersub_0/enable_1/B1out addersub_0/XOR_3/B GND Gnd nfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1044 addersub_0/XOR_3/B OR2_0/ORout addersub_0/enable_1/a_671_n19# Gnd nfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1045 addersub_0/enable_1/A2out addersub_0/XOR_3/B GND Gnd nfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1046 addersub_0/XOR_3/B IA3 addersub_0/XOR_3/B addersub_0/enable_1/w_524_0# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1047 addersub_0/XOR_3/B IA0 addersub_0/XOR_3/B addersub_0/enable_1/w_n12_3# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1048 addersub_0/enable_1/A3out addersub_0/XOR_3/B addersub_0/XOR_3/B addersub_0/enable_1/w_618_0# pfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1049 addersub_0/enable_1/B2out addersub_0/XOR_3/B addersub_0/XOR_3/B addersub_0/enable_1/w_524_0# pfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1050 addersub_0/enable_1/A3out addersub_0/XOR_3/B GND Gnd nfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1051 addersub_0/enable_1/A0out addersub_0/XOR_3/B addersub_0/XOR_3/B addersub_0/enable_1/w_56_0# pfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1052 addersub_0/enable_1/B3out addersub_0/XOR_3/B addersub_0/XOR_3/B addersub_0/enable_1/w_707_0# pfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1053 addersub_0/enable_1/B3out addersub_0/XOR_3/B GND Gnd nfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1054 addersub_0/fulladder_0/OR2_1/NORout addersub_0/fulladder_0/OR2_1/D0 addersub_0/fulladder_0/OR2_1/a_n13_n20# Gnd nfet w=4 l=2
++  ad=48 pd=32 as=110 ps=78
+M1055 addersub_0/fulladder_0/OR2_1/a_1_10# addersub_0/fulladder_0/OR2_1/D0 addersub_0/fulladder_0/OR2_1/a_n13_10# addersub_0/fulladder_0/OR2_1/w_n19_2# pfet w=4 l=2
++  ad=48 pd=32 as=78 ps=54
+M1056 addersub_0/fulladder_0/OR2_1/NORout addersub_0/fulladder_0/OR2_1/D1 addersub_0/fulladder_0/OR2_1/a_1_10# addersub_0/fulladder_0/OR2_1/w_n19_2# pfet w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1057 addersub_0/fulladder_1/D1 addersub_0/fulladder_0/OR2_1/NORout addersub_0/fulladder_0/OR2_1/a_n13_10# addersub_0/fulladder_0/OR2_1/w_35_2# pfet w=6 l=3
++  ad=30 pd=22 as=0 ps=0
+M1058 addersub_0/fulladder_0/OR2_1/a_n13_n20# addersub_0/fulladder_0/OR2_1/D1 addersub_0/fulladder_0/OR2_1/NORout Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1059 addersub_0/fulladder_1/D1 addersub_0/fulladder_0/OR2_1/NORout addersub_0/fulladder_0/OR2_1/a_n13_n20# Gnd nfet w=6 l=3
++  ad=30 pd=22 as=0 ps=0
+M1060 addersub_0/fulladder_0/AND2_2/a_32_11# addersub_0/fulladder_0/XOR_1/A GND Gnd nfet w=5 l=4
++  ad=60 pd=34 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1061 VDD addersub_0/fulladder_0/XOR_1/A VDD addersub_0/fulladder_0/AND2_2/w_0_33# pfet w=5 l=4
++  ad=7569 pd=5290 as=0 ps=0
+M1062 addersub_0/fulladder_0/OR2_1/D0 VDD GND Gnd nfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1063 addersub_0/fulladder_0/OR2_1/D0 VDD VDD addersub_0/fulladder_0/AND2_2/w_68_30# pfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1064 VDD OR2_0/D1 addersub_0/fulladder_0/AND2_2/a_32_11# Gnd nfet w=5 l=4
++  ad=680 pd=442 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1065 VDD OR2_0/D1 VDD addersub_0/fulladder_0/AND2_2/w_0_33# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1066 addersub_0/fulladder_0/AND2_3/a_32_11# addersub_0/XOR_0/Y GND Gnd nfet w=5 l=4
++  ad=60 pd=34 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1067 VDD addersub_0/XOR_0/Y VDD addersub_0/fulladder_0/AND2_3/w_0_33# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1068 addersub_0/fulladder_0/OR2_1/D1 VDD GND Gnd nfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1069 addersub_0/fulladder_0/OR2_1/D1 VDD VDD addersub_0/fulladder_0/AND2_3/w_68_30# pfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1070 VDD addersub_0/XOR_3/B addersub_0/fulladder_0/AND2_3/a_32_11# Gnd nfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1071 VDD addersub_0/XOR_3/B VDD addersub_0/fulladder_0/AND2_3/w_0_33# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1072 addersub_0/fulladder_0/XOR_1/A addersub_0/fulladder_0/XOR_0/a_n5_12# VDD addersub_0/fulladder_0/XOR_0/w_32_n14# pfet w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1073 addersub_0/fulladder_0/XOR_0/a_n5_12# addersub_0/XOR_3/B addersub_0/fulladder_0/XOR_0/a_n5_n13# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1074 addersub_0/fulladder_0/XOR_1/A addersub_0/fulladder_0/XOR_0/a_n5_n54# addersub_0/fulladder_0/XOR_0/a_47_n33# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1075 VDD addersub_0/fulladder_0/XOR_0/a_n5_n54# addersub_0/fulladder_0/XOR_1/A addersub_0/fulladder_0/XOR_0/w_32_n14# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1076 addersub_0/fulladder_0/XOR_0/a_n5_n29# addersub_0/fulladder_0/XOR_0/a_n57_n8# GND Gnd nfet w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1077 VDD addersub_0/XOR_0/Y addersub_0/fulladder_0/XOR_0/a_n5_n54# addersub_0/fulladder_0/XOR_0/w_n20_n60# pfet w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1078 addersub_0/fulladder_0/XOR_0/a_n5_12# addersub_0/fulladder_0/XOR_0/a_n57_n8# VDD addersub_0/fulladder_0/XOR_0/w_n20_6# pfet w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1079 addersub_0/fulladder_0/XOR_0/a_n5_n13# addersub_0/fulladder_0/XOR_0/a_n57_n8# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1080 addersub_0/fulladder_0/XOR_0/a_n5_n54# addersub_0/fulladder_0/XOR_0/a_n57_n8# VDD addersub_0/fulladder_0/XOR_0/w_n20_n60# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1081 VDD addersub_0/XOR_3/B addersub_0/fulladder_0/XOR_0/a_n5_12# addersub_0/fulladder_0/XOR_0/w_n20_6# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1082 addersub_0/fulladder_0/XOR_0/a_n57_n8# addersub_0/XOR_0/Y addersub_0/fulladder_0/XOR_0/a_n57_n33# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1083 VDD addersub_0/XOR_0/Y addersub_0/fulladder_0/XOR_0/a_n57_n8# addersub_0/fulladder_0/XOR_0/w_n72_n14# pfet w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1084 addersub_0/fulladder_0/XOR_0/a_n57_n8# addersub_0/XOR_3/B VDD addersub_0/fulladder_0/XOR_0/w_n72_n14# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1085 addersub_0/fulladder_0/XOR_0/a_n57_n33# addersub_0/XOR_3/B GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1086 addersub_0/fulladder_0/XOR_0/a_47_n33# addersub_0/fulladder_0/XOR_0/a_n5_12# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1087 addersub_0/fulladder_0/XOR_0/a_n5_n54# addersub_0/XOR_0/Y addersub_0/fulladder_0/XOR_0/a_n5_n29# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=0 ps=0
+M1088 opY0 addersub_0/fulladder_0/XOR_1/a_n5_12# VDD addersub_0/fulladder_0/XOR_1/w_32_n14# pfet w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1089 addersub_0/fulladder_0/XOR_1/a_n5_12# addersub_0/fulladder_0/XOR_1/A addersub_0/fulladder_0/XOR_1/a_n5_n13# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1090 opY0 addersub_0/fulladder_0/XOR_1/a_n5_n54# addersub_0/fulladder_0/XOR_1/a_47_n33# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1091 VDD addersub_0/fulladder_0/XOR_1/a_n5_n54# opY0 addersub_0/fulladder_0/XOR_1/w_32_n14# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1092 addersub_0/fulladder_0/XOR_1/a_n5_n29# addersub_0/fulladder_0/XOR_1/a_n57_n8# GND Gnd nfet w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1093 VDD OR2_0/D1 addersub_0/fulladder_0/XOR_1/a_n5_n54# addersub_0/fulladder_0/XOR_1/w_n20_n60# pfet w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1094 addersub_0/fulladder_0/XOR_1/a_n5_12# addersub_0/fulladder_0/XOR_1/a_n57_n8# VDD addersub_0/fulladder_0/XOR_1/w_n20_6# pfet w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1095 addersub_0/fulladder_0/XOR_1/a_n5_n13# addersub_0/fulladder_0/XOR_1/a_n57_n8# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1096 addersub_0/fulladder_0/XOR_1/a_n5_n54# addersub_0/fulladder_0/XOR_1/a_n57_n8# VDD addersub_0/fulladder_0/XOR_1/w_n20_n60# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1097 VDD addersub_0/fulladder_0/XOR_1/A addersub_0/fulladder_0/XOR_1/a_n5_12# addersub_0/fulladder_0/XOR_1/w_n20_6# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1098 addersub_0/fulladder_0/XOR_1/a_n57_n8# OR2_0/D1 addersub_0/fulladder_0/XOR_1/a_n57_n33# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1099 VDD OR2_0/D1 addersub_0/fulladder_0/XOR_1/a_n57_n8# addersub_0/fulladder_0/XOR_1/w_n72_n14# pfet w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1100 addersub_0/fulladder_0/XOR_1/a_n57_n8# addersub_0/fulladder_0/XOR_1/A VDD addersub_0/fulladder_0/XOR_1/w_n72_n14# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1101 addersub_0/fulladder_0/XOR_1/a_n57_n33# addersub_0/fulladder_0/XOR_1/A GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1102 addersub_0/fulladder_0/XOR_1/a_47_n33# addersub_0/fulladder_0/XOR_1/a_n5_12# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1103 addersub_0/fulladder_0/XOR_1/a_n5_n54# OR2_0/D1 addersub_0/fulladder_0/XOR_1/a_n5_n29# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=0 ps=0
+M1104 addersub_0/fulladder_1/OR2_1/NORout addersub_0/fulladder_1/OR2_1/D0 addersub_0/fulladder_1/OR2_1/a_n13_n20# Gnd nfet w=4 l=2
++  ad=48 pd=32 as=110 ps=78
+M1105 addersub_0/fulladder_1/OR2_1/a_1_10# addersub_0/fulladder_1/OR2_1/D0 addersub_0/fulladder_1/OR2_1/a_n13_10# addersub_0/fulladder_1/OR2_1/w_n19_2# pfet w=4 l=2
++  ad=48 pd=32 as=78 ps=54
+M1106 addersub_0/fulladder_1/OR2_1/NORout addersub_0/fulladder_1/OR2_1/D1 addersub_0/fulladder_1/OR2_1/a_1_10# addersub_0/fulladder_1/OR2_1/w_n19_2# pfet w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1107 addersub_0/fulladder_2/D1 addersub_0/fulladder_1/OR2_1/NORout addersub_0/fulladder_1/OR2_1/a_n13_10# addersub_0/fulladder_1/OR2_1/w_35_2# pfet w=6 l=3
++  ad=30 pd=22 as=0 ps=0
+M1108 addersub_0/fulladder_1/OR2_1/a_n13_n20# addersub_0/fulladder_1/OR2_1/D1 addersub_0/fulladder_1/OR2_1/NORout Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1109 addersub_0/fulladder_2/D1 addersub_0/fulladder_1/OR2_1/NORout addersub_0/fulladder_1/OR2_1/a_n13_n20# Gnd nfet w=6 l=3
++  ad=30 pd=22 as=0 ps=0
+M1110 addersub_0/fulladder_1/AND2_2/a_32_11# addersub_0/fulladder_1/XOR_1/A GND Gnd nfet w=5 l=4
++  ad=60 pd=34 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1111 VDD addersub_0/fulladder_1/XOR_1/A VDD addersub_0/fulladder_1/AND2_2/w_0_33# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1112 addersub_0/fulladder_1/OR2_1/D0 VDD GND Gnd nfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1113 addersub_0/fulladder_1/OR2_1/D0 VDD VDD addersub_0/fulladder_1/AND2_2/w_68_30# pfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1114 VDD addersub_0/fulladder_1/D1 addersub_0/fulladder_1/AND2_2/a_32_11# Gnd nfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1115 VDD addersub_0/fulladder_1/D1 VDD addersub_0/fulladder_1/AND2_2/w_0_33# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1116 addersub_0/fulladder_1/AND2_3/a_32_11# addersub_0/XOR_1/Y GND Gnd nfet w=5 l=4
++  ad=60 pd=34 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1117 VDD addersub_0/XOR_1/Y VDD addersub_0/fulladder_1/AND2_3/w_0_33# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1118 addersub_0/fulladder_1/OR2_1/D1 VDD GND Gnd nfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1119 addersub_0/fulladder_1/OR2_1/D1 VDD VDD addersub_0/fulladder_1/AND2_3/w_68_30# pfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1120 VDD addersub_0/XOR_3/B addersub_0/fulladder_1/AND2_3/a_32_11# Gnd nfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1121 VDD addersub_0/XOR_3/B VDD addersub_0/fulladder_1/AND2_3/w_0_33# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1122 addersub_0/fulladder_1/XOR_1/A addersub_0/fulladder_1/XOR_0/a_n5_12# VDD addersub_0/fulladder_1/XOR_0/w_32_n14# pfet w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1123 addersub_0/fulladder_1/XOR_0/a_n5_12# addersub_0/XOR_3/B addersub_0/fulladder_1/XOR_0/a_n5_n13# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1124 addersub_0/fulladder_1/XOR_1/A addersub_0/fulladder_1/XOR_0/a_n5_n54# addersub_0/fulladder_1/XOR_0/a_47_n33# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1125 VDD addersub_0/fulladder_1/XOR_0/a_n5_n54# addersub_0/fulladder_1/XOR_1/A addersub_0/fulladder_1/XOR_0/w_32_n14# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1126 addersub_0/fulladder_1/XOR_0/a_n5_n29# addersub_0/fulladder_1/XOR_0/a_n57_n8# GND Gnd nfet w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1127 VDD addersub_0/XOR_1/Y addersub_0/fulladder_1/XOR_0/a_n5_n54# addersub_0/fulladder_1/XOR_0/w_n20_n60# pfet w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1128 addersub_0/fulladder_1/XOR_0/a_n5_12# addersub_0/fulladder_1/XOR_0/a_n57_n8# VDD addersub_0/fulladder_1/XOR_0/w_n20_6# pfet w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1129 addersub_0/fulladder_1/XOR_0/a_n5_n13# addersub_0/fulladder_1/XOR_0/a_n57_n8# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1130 addersub_0/fulladder_1/XOR_0/a_n5_n54# addersub_0/fulladder_1/XOR_0/a_n57_n8# VDD addersub_0/fulladder_1/XOR_0/w_n20_n60# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1131 VDD addersub_0/XOR_3/B addersub_0/fulladder_1/XOR_0/a_n5_12# addersub_0/fulladder_1/XOR_0/w_n20_6# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1132 addersub_0/fulladder_1/XOR_0/a_n57_n8# addersub_0/XOR_1/Y addersub_0/fulladder_1/XOR_0/a_n57_n33# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1133 VDD addersub_0/XOR_1/Y addersub_0/fulladder_1/XOR_0/a_n57_n8# addersub_0/fulladder_1/XOR_0/w_n72_n14# pfet w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1134 addersub_0/fulladder_1/XOR_0/a_n57_n8# addersub_0/XOR_3/B VDD addersub_0/fulladder_1/XOR_0/w_n72_n14# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1135 addersub_0/fulladder_1/XOR_0/a_n57_n33# addersub_0/XOR_3/B GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1136 addersub_0/fulladder_1/XOR_0/a_47_n33# addersub_0/fulladder_1/XOR_0/a_n5_12# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1137 addersub_0/fulladder_1/XOR_0/a_n5_n54# addersub_0/XOR_1/Y addersub_0/fulladder_1/XOR_0/a_n5_n29# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=0 ps=0
+M1138 opY1 addersub_0/fulladder_1/XOR_1/a_n5_12# VDD addersub_0/fulladder_1/XOR_1/w_32_n14# pfet w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1139 addersub_0/fulladder_1/XOR_1/a_n5_12# addersub_0/fulladder_1/XOR_1/A addersub_0/fulladder_1/XOR_1/a_n5_n13# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1140 opY1 addersub_0/fulladder_1/XOR_1/a_n5_n54# addersub_0/fulladder_1/XOR_1/a_47_n33# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1141 VDD addersub_0/fulladder_1/XOR_1/a_n5_n54# opY1 addersub_0/fulladder_1/XOR_1/w_32_n14# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1142 addersub_0/fulladder_1/XOR_1/a_n5_n29# addersub_0/fulladder_1/XOR_1/a_n57_n8# GND Gnd nfet w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1143 VDD addersub_0/fulladder_1/D1 addersub_0/fulladder_1/XOR_1/a_n5_n54# addersub_0/fulladder_1/XOR_1/w_n20_n60# pfet w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1144 addersub_0/fulladder_1/XOR_1/a_n5_12# addersub_0/fulladder_1/XOR_1/a_n57_n8# VDD addersub_0/fulladder_1/XOR_1/w_n20_6# pfet w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1145 addersub_0/fulladder_1/XOR_1/a_n5_n13# addersub_0/fulladder_1/XOR_1/a_n57_n8# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1146 addersub_0/fulladder_1/XOR_1/a_n5_n54# addersub_0/fulladder_1/XOR_1/a_n57_n8# VDD addersub_0/fulladder_1/XOR_1/w_n20_n60# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1147 VDD addersub_0/fulladder_1/XOR_1/A addersub_0/fulladder_1/XOR_1/a_n5_12# addersub_0/fulladder_1/XOR_1/w_n20_6# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1148 addersub_0/fulladder_1/XOR_1/a_n57_n8# addersub_0/fulladder_1/D1 addersub_0/fulladder_1/XOR_1/a_n57_n33# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1149 VDD addersub_0/fulladder_1/D1 addersub_0/fulladder_1/XOR_1/a_n57_n8# addersub_0/fulladder_1/XOR_1/w_n72_n14# pfet w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1150 addersub_0/fulladder_1/XOR_1/a_n57_n8# addersub_0/fulladder_1/XOR_1/A VDD addersub_0/fulladder_1/XOR_1/w_n72_n14# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1151 addersub_0/fulladder_1/XOR_1/a_n57_n33# addersub_0/fulladder_1/XOR_1/A GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1152 addersub_0/fulladder_1/XOR_1/a_47_n33# addersub_0/fulladder_1/XOR_1/a_n5_12# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1153 addersub_0/fulladder_1/XOR_1/a_n5_n54# addersub_0/fulladder_1/D1 addersub_0/fulladder_1/XOR_1/a_n5_n29# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=0 ps=0
+M1154 addersub_0/fulladder_2/OR2_1/NORout addersub_0/fulladder_2/OR2_1/D0 addersub_0/fulladder_2/OR2_1/a_n13_n20# Gnd nfet w=4 l=2
++  ad=48 pd=32 as=110 ps=78
+M1155 addersub_0/fulladder_2/OR2_1/a_1_10# addersub_0/fulladder_2/OR2_1/D0 addersub_0/fulladder_2/OR2_1/a_n13_10# addersub_0/fulladder_2/OR2_1/w_n19_2# pfet w=4 l=2
++  ad=48 pd=32 as=78 ps=54
+M1156 addersub_0/fulladder_2/OR2_1/NORout addersub_0/fulladder_2/OR2_1/D1 addersub_0/fulladder_2/OR2_1/a_1_10# addersub_0/fulladder_2/OR2_1/w_n19_2# pfet w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1157 addersub_0/fulladder_3/D1 addersub_0/fulladder_2/OR2_1/NORout addersub_0/fulladder_2/OR2_1/a_n13_10# addersub_0/fulladder_2/OR2_1/w_35_2# pfet w=6 l=3
++  ad=30 pd=22 as=0 ps=0
+M1158 addersub_0/fulladder_2/OR2_1/a_n13_n20# addersub_0/fulladder_2/OR2_1/D1 addersub_0/fulladder_2/OR2_1/NORout Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1159 addersub_0/fulladder_3/D1 addersub_0/fulladder_2/OR2_1/NORout addersub_0/fulladder_2/OR2_1/a_n13_n20# Gnd nfet w=6 l=3
++  ad=30 pd=22 as=0 ps=0
+M1160 addersub_0/fulladder_2/AND2_2/a_32_11# addersub_0/fulladder_2/XOR_1/A GND Gnd nfet w=5 l=4
++  ad=60 pd=34 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1161 VDD addersub_0/fulladder_2/XOR_1/A VDD addersub_0/fulladder_2/AND2_2/w_0_33# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1162 addersub_0/fulladder_2/OR2_1/D0 VDD GND Gnd nfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1163 addersub_0/fulladder_2/OR2_1/D0 VDD VDD addersub_0/fulladder_2/AND2_2/w_68_30# pfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1164 VDD addersub_0/fulladder_2/D1 addersub_0/fulladder_2/AND2_2/a_32_11# Gnd nfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1165 VDD addersub_0/fulladder_2/D1 VDD addersub_0/fulladder_2/AND2_2/w_0_33# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1166 addersub_0/fulladder_2/AND2_3/a_32_11# addersub_0/XOR_2/Y GND Gnd nfet w=5 l=4
++  ad=60 pd=34 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1167 VDD addersub_0/XOR_2/Y VDD addersub_0/fulladder_2/AND2_3/w_0_33# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1168 addersub_0/fulladder_2/OR2_1/D1 VDD GND Gnd nfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1169 addersub_0/fulladder_2/OR2_1/D1 VDD VDD addersub_0/fulladder_2/AND2_3/w_68_30# pfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1170 VDD addersub_0/XOR_3/B addersub_0/fulladder_2/AND2_3/a_32_11# Gnd nfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1171 VDD addersub_0/XOR_3/B VDD addersub_0/fulladder_2/AND2_3/w_0_33# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1172 addersub_0/fulladder_2/XOR_1/A addersub_0/fulladder_2/XOR_0/a_n5_12# VDD addersub_0/fulladder_2/XOR_0/w_32_n14# pfet w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1173 addersub_0/fulladder_2/XOR_0/a_n5_12# addersub_0/XOR_3/B addersub_0/fulladder_2/XOR_0/a_n5_n13# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1174 addersub_0/fulladder_2/XOR_1/A addersub_0/fulladder_2/XOR_0/a_n5_n54# addersub_0/fulladder_2/XOR_0/a_47_n33# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1175 VDD addersub_0/fulladder_2/XOR_0/a_n5_n54# addersub_0/fulladder_2/XOR_1/A addersub_0/fulladder_2/XOR_0/w_32_n14# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1176 addersub_0/fulladder_2/XOR_0/a_n5_n29# addersub_0/fulladder_2/XOR_0/a_n57_n8# GND Gnd nfet w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1177 VDD addersub_0/XOR_2/Y addersub_0/fulladder_2/XOR_0/a_n5_n54# addersub_0/fulladder_2/XOR_0/w_n20_n60# pfet w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1178 addersub_0/fulladder_2/XOR_0/a_n5_12# addersub_0/fulladder_2/XOR_0/a_n57_n8# VDD addersub_0/fulladder_2/XOR_0/w_n20_6# pfet w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1179 addersub_0/fulladder_2/XOR_0/a_n5_n13# addersub_0/fulladder_2/XOR_0/a_n57_n8# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1180 addersub_0/fulladder_2/XOR_0/a_n5_n54# addersub_0/fulladder_2/XOR_0/a_n57_n8# VDD addersub_0/fulladder_2/XOR_0/w_n20_n60# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1181 VDD addersub_0/XOR_3/B addersub_0/fulladder_2/XOR_0/a_n5_12# addersub_0/fulladder_2/XOR_0/w_n20_6# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1182 addersub_0/fulladder_2/XOR_0/a_n57_n8# addersub_0/XOR_2/Y addersub_0/fulladder_2/XOR_0/a_n57_n33# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1183 VDD addersub_0/XOR_2/Y addersub_0/fulladder_2/XOR_0/a_n57_n8# addersub_0/fulladder_2/XOR_0/w_n72_n14# pfet w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1184 addersub_0/fulladder_2/XOR_0/a_n57_n8# addersub_0/XOR_3/B VDD addersub_0/fulladder_2/XOR_0/w_n72_n14# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1185 addersub_0/fulladder_2/XOR_0/a_n57_n33# addersub_0/XOR_3/B GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1186 addersub_0/fulladder_2/XOR_0/a_47_n33# addersub_0/fulladder_2/XOR_0/a_n5_12# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1187 addersub_0/fulladder_2/XOR_0/a_n5_n54# addersub_0/XOR_2/Y addersub_0/fulladder_2/XOR_0/a_n5_n29# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=0 ps=0
+M1188 opY2 addersub_0/fulladder_2/XOR_1/a_n5_12# VDD addersub_0/fulladder_2/XOR_1/w_32_n14# pfet w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1189 addersub_0/fulladder_2/XOR_1/a_n5_12# addersub_0/fulladder_2/XOR_1/A addersub_0/fulladder_2/XOR_1/a_n5_n13# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1190 opY2 addersub_0/fulladder_2/XOR_1/a_n5_n54# addersub_0/fulladder_2/XOR_1/a_47_n33# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1191 VDD addersub_0/fulladder_2/XOR_1/a_n5_n54# opY2 addersub_0/fulladder_2/XOR_1/w_32_n14# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1192 addersub_0/fulladder_2/XOR_1/a_n5_n29# addersub_0/fulladder_2/XOR_1/a_n57_n8# GND Gnd nfet w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1193 VDD addersub_0/fulladder_2/D1 addersub_0/fulladder_2/XOR_1/a_n5_n54# addersub_0/fulladder_2/XOR_1/w_n20_n60# pfet w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1194 addersub_0/fulladder_2/XOR_1/a_n5_12# addersub_0/fulladder_2/XOR_1/a_n57_n8# VDD addersub_0/fulladder_2/XOR_1/w_n20_6# pfet w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1195 addersub_0/fulladder_2/XOR_1/a_n5_n13# addersub_0/fulladder_2/XOR_1/a_n57_n8# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1196 addersub_0/fulladder_2/XOR_1/a_n5_n54# addersub_0/fulladder_2/XOR_1/a_n57_n8# VDD addersub_0/fulladder_2/XOR_1/w_n20_n60# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1197 VDD addersub_0/fulladder_2/XOR_1/A addersub_0/fulladder_2/XOR_1/a_n5_12# addersub_0/fulladder_2/XOR_1/w_n20_6# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1198 addersub_0/fulladder_2/XOR_1/a_n57_n8# addersub_0/fulladder_2/D1 addersub_0/fulladder_2/XOR_1/a_n57_n33# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1199 VDD addersub_0/fulladder_2/D1 addersub_0/fulladder_2/XOR_1/a_n57_n8# addersub_0/fulladder_2/XOR_1/w_n72_n14# pfet w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1200 addersub_0/fulladder_2/XOR_1/a_n57_n8# addersub_0/fulladder_2/XOR_1/A VDD addersub_0/fulladder_2/XOR_1/w_n72_n14# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1201 addersub_0/fulladder_2/XOR_1/a_n57_n33# addersub_0/fulladder_2/XOR_1/A GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1202 addersub_0/fulladder_2/XOR_1/a_47_n33# addersub_0/fulladder_2/XOR_1/a_n5_12# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1203 addersub_0/fulladder_2/XOR_1/a_n5_n54# addersub_0/fulladder_2/D1 addersub_0/fulladder_2/XOR_1/a_n5_n29# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=0 ps=0
+M1204 addersub_0/fulladder_3/OR2_1/NORout addersub_0/fulladder_3/OR2_1/D0 addersub_0/fulladder_3/OR2_1/a_n13_n20# Gnd nfet w=4 l=2
++  ad=48 pd=32 as=110 ps=78
+M1205 addersub_0/fulladder_3/OR2_1/a_1_10# addersub_0/fulladder_3/OR2_1/D0 addersub_0/fulladder_3/OR2_1/a_n13_10# addersub_0/fulladder_3/OR2_1/w_n19_2# pfet w=4 l=2
++  ad=48 pd=32 as=78 ps=54
+M1206 addersub_0/fulladder_3/OR2_1/NORout addersub_0/fulladder_3/OR2_1/D1 addersub_0/fulladder_3/OR2_1/a_1_10# addersub_0/fulladder_3/OR2_1/w_n19_2# pfet w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1207 addersub_0/fulladder_3/OR2_1/ORout addersub_0/fulladder_3/OR2_1/NORout addersub_0/fulladder_3/OR2_1/a_n13_10# addersub_0/fulladder_3/OR2_1/w_35_2# pfet w=6 l=3
++  ad=30 pd=22 as=0 ps=0
+M1208 addersub_0/fulladder_3/OR2_1/a_n13_n20# addersub_0/fulladder_3/OR2_1/D1 addersub_0/fulladder_3/OR2_1/NORout Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1209 addersub_0/fulladder_3/OR2_1/ORout addersub_0/fulladder_3/OR2_1/NORout addersub_0/fulladder_3/OR2_1/a_n13_n20# Gnd nfet w=6 l=3
++  ad=30 pd=22 as=0 ps=0
+M1210 addersub_0/fulladder_3/AND2_2/a_32_11# addersub_0/fulladder_3/XOR_1/A GND Gnd nfet w=5 l=4
++  ad=60 pd=34 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1211 VDD addersub_0/fulladder_3/XOR_1/A VDD addersub_0/fulladder_3/AND2_2/w_0_33# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1212 addersub_0/fulladder_3/OR2_1/D0 VDD GND Gnd nfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1213 addersub_0/fulladder_3/OR2_1/D0 VDD VDD addersub_0/fulladder_3/AND2_2/w_68_30# pfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1214 VDD addersub_0/fulladder_3/D1 addersub_0/fulladder_3/AND2_2/a_32_11# Gnd nfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1215 VDD addersub_0/fulladder_3/D1 VDD addersub_0/fulladder_3/AND2_2/w_0_33# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1216 addersub_0/fulladder_3/AND2_3/a_32_11# addersub_0/XOR_3/Y GND Gnd nfet w=5 l=4
++  ad=60 pd=34 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1217 VDD addersub_0/XOR_3/Y VDD addersub_0/fulladder_3/AND2_3/w_0_33# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1218 addersub_0/fulladder_3/OR2_1/D1 VDD GND Gnd nfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1219 addersub_0/fulladder_3/OR2_1/D1 VDD VDD addersub_0/fulladder_3/AND2_3/w_68_30# pfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1220 VDD addersub_0/XOR_3/B addersub_0/fulladder_3/AND2_3/a_32_11# Gnd nfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1221 VDD addersub_0/XOR_3/B VDD addersub_0/fulladder_3/AND2_3/w_0_33# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1222 addersub_0/fulladder_3/XOR_1/A addersub_0/fulladder_3/XOR_0/a_n5_12# VDD addersub_0/fulladder_3/XOR_0/w_32_n14# pfet w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1223 addersub_0/fulladder_3/XOR_0/a_n5_12# addersub_0/XOR_3/B addersub_0/fulladder_3/XOR_0/a_n5_n13# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1224 addersub_0/fulladder_3/XOR_1/A addersub_0/fulladder_3/XOR_0/a_n5_n54# addersub_0/fulladder_3/XOR_0/a_47_n33# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1225 VDD addersub_0/fulladder_3/XOR_0/a_n5_n54# addersub_0/fulladder_3/XOR_1/A addersub_0/fulladder_3/XOR_0/w_32_n14# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1226 addersub_0/fulladder_3/XOR_0/a_n5_n29# addersub_0/fulladder_3/XOR_0/a_n57_n8# GND Gnd nfet w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1227 VDD addersub_0/XOR_3/Y addersub_0/fulladder_3/XOR_0/a_n5_n54# addersub_0/fulladder_3/XOR_0/w_n20_n60# pfet w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1228 addersub_0/fulladder_3/XOR_0/a_n5_12# addersub_0/fulladder_3/XOR_0/a_n57_n8# VDD addersub_0/fulladder_3/XOR_0/w_n20_6# pfet w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1229 addersub_0/fulladder_3/XOR_0/a_n5_n13# addersub_0/fulladder_3/XOR_0/a_n57_n8# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1230 addersub_0/fulladder_3/XOR_0/a_n5_n54# addersub_0/fulladder_3/XOR_0/a_n57_n8# VDD addersub_0/fulladder_3/XOR_0/w_n20_n60# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1231 VDD addersub_0/XOR_3/B addersub_0/fulladder_3/XOR_0/a_n5_12# addersub_0/fulladder_3/XOR_0/w_n20_6# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1232 addersub_0/fulladder_3/XOR_0/a_n57_n8# addersub_0/XOR_3/Y addersub_0/fulladder_3/XOR_0/a_n57_n33# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1233 VDD addersub_0/XOR_3/Y addersub_0/fulladder_3/XOR_0/a_n57_n8# addersub_0/fulladder_3/XOR_0/w_n72_n14# pfet w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1234 addersub_0/fulladder_3/XOR_0/a_n57_n8# addersub_0/XOR_3/B VDD addersub_0/fulladder_3/XOR_0/w_n72_n14# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1235 addersub_0/fulladder_3/XOR_0/a_n57_n33# addersub_0/XOR_3/B GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1236 addersub_0/fulladder_3/XOR_0/a_47_n33# addersub_0/fulladder_3/XOR_0/a_n5_12# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1237 addersub_0/fulladder_3/XOR_0/a_n5_n54# addersub_0/XOR_3/Y addersub_0/fulladder_3/XOR_0/a_n5_n29# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=0 ps=0
+M1238 opY3 addersub_0/fulladder_3/XOR_1/a_n5_12# VDD addersub_0/fulladder_3/XOR_1/w_32_n14# pfet w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1239 addersub_0/fulladder_3/XOR_1/a_n5_12# addersub_0/fulladder_3/XOR_1/A addersub_0/fulladder_3/XOR_1/a_n5_n13# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1240 opY3 addersub_0/fulladder_3/XOR_1/a_n5_n54# addersub_0/fulladder_3/XOR_1/a_47_n33# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1241 VDD addersub_0/fulladder_3/XOR_1/a_n5_n54# opY3 addersub_0/fulladder_3/XOR_1/w_32_n14# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1242 addersub_0/fulladder_3/XOR_1/a_n5_n29# addersub_0/fulladder_3/XOR_1/a_n57_n8# GND Gnd nfet w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1243 VDD addersub_0/fulladder_3/D1 addersub_0/fulladder_3/XOR_1/a_n5_n54# addersub_0/fulladder_3/XOR_1/w_n20_n60# pfet w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1244 addersub_0/fulladder_3/XOR_1/a_n5_12# addersub_0/fulladder_3/XOR_1/a_n57_n8# VDD addersub_0/fulladder_3/XOR_1/w_n20_6# pfet w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1245 addersub_0/fulladder_3/XOR_1/a_n5_n13# addersub_0/fulladder_3/XOR_1/a_n57_n8# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1246 addersub_0/fulladder_3/XOR_1/a_n5_n54# addersub_0/fulladder_3/XOR_1/a_n57_n8# VDD addersub_0/fulladder_3/XOR_1/w_n20_n60# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1247 VDD addersub_0/fulladder_3/XOR_1/A addersub_0/fulladder_3/XOR_1/a_n5_12# addersub_0/fulladder_3/XOR_1/w_n20_6# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1248 addersub_0/fulladder_3/XOR_1/a_n57_n8# addersub_0/fulladder_3/D1 addersub_0/fulladder_3/XOR_1/a_n57_n33# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1249 VDD addersub_0/fulladder_3/D1 addersub_0/fulladder_3/XOR_1/a_n57_n8# addersub_0/fulladder_3/XOR_1/w_n72_n14# pfet w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1250 addersub_0/fulladder_3/XOR_1/a_n57_n8# addersub_0/fulladder_3/XOR_1/A VDD addersub_0/fulladder_3/XOR_1/w_n72_n14# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1251 addersub_0/fulladder_3/XOR_1/a_n57_n33# addersub_0/fulladder_3/XOR_1/A GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1252 addersub_0/fulladder_3/XOR_1/a_47_n33# addersub_0/fulladder_3/XOR_1/a_n5_12# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1253 addersub_0/fulladder_3/XOR_1/a_n5_n54# addersub_0/fulladder_3/D1 addersub_0/fulladder_3/XOR_1/a_n5_n29# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=0 ps=0
+M1254 addersub_0/XOR_0/Y addersub_0/XOR_0/a_n5_12# VDD addersub_0/XOR_0/w_32_n14# pfet w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1255 addersub_0/XOR_0/a_n5_12# OR2_0/D1 addersub_0/XOR_0/a_n5_n13# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1256 addersub_0/XOR_0/Y addersub_0/XOR_0/a_n5_n54# addersub_0/XOR_0/a_47_n33# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1257 VDD addersub_0/XOR_0/a_n5_n54# addersub_0/XOR_0/Y addersub_0/XOR_0/w_32_n14# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1258 addersub_0/XOR_0/a_n5_n29# addersub_0/XOR_0/a_n57_n8# GND Gnd nfet w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1259 VDD addersub_0/XOR_3/B addersub_0/XOR_0/a_n5_n54# addersub_0/XOR_0/w_n20_n60# pfet w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1260 addersub_0/XOR_0/a_n5_12# addersub_0/XOR_0/a_n57_n8# VDD addersub_0/XOR_0/w_n20_6# pfet w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1261 addersub_0/XOR_0/a_n5_n13# addersub_0/XOR_0/a_n57_n8# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1262 addersub_0/XOR_0/a_n5_n54# addersub_0/XOR_0/a_n57_n8# VDD addersub_0/XOR_0/w_n20_n60# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1263 VDD OR2_0/D1 addersub_0/XOR_0/a_n5_12# addersub_0/XOR_0/w_n20_6# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1264 addersub_0/XOR_0/a_n57_n8# addersub_0/XOR_3/B addersub_0/XOR_0/a_n57_n33# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1265 VDD addersub_0/XOR_3/B addersub_0/XOR_0/a_n57_n8# addersub_0/XOR_0/w_n72_n14# pfet w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1266 addersub_0/XOR_0/a_n57_n8# OR2_0/D1 VDD addersub_0/XOR_0/w_n72_n14# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1267 addersub_0/XOR_0/a_n57_n33# OR2_0/D1 GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1268 addersub_0/XOR_0/a_47_n33# addersub_0/XOR_0/a_n5_12# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1269 addersub_0/XOR_0/a_n5_n54# addersub_0/XOR_3/B addersub_0/XOR_0/a_n5_n29# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=0 ps=0
+M1270 addersub_0/XOR_1/Y addersub_0/XOR_1/a_n5_12# VDD addersub_0/XOR_1/w_32_n14# pfet w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1271 addersub_0/XOR_1/a_n5_12# OR2_0/D1 addersub_0/XOR_1/a_n5_n13# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1272 addersub_0/XOR_1/Y addersub_0/XOR_1/a_n5_n54# addersub_0/XOR_1/a_47_n33# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1273 VDD addersub_0/XOR_1/a_n5_n54# addersub_0/XOR_1/Y addersub_0/XOR_1/w_32_n14# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1274 addersub_0/XOR_1/a_n5_n29# addersub_0/XOR_1/a_n57_n8# GND Gnd nfet w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1275 VDD addersub_0/XOR_3/B addersub_0/XOR_1/a_n5_n54# addersub_0/XOR_1/w_n20_n60# pfet w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1276 addersub_0/XOR_1/a_n5_12# addersub_0/XOR_1/a_n57_n8# VDD addersub_0/XOR_1/w_n20_6# pfet w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1277 addersub_0/XOR_1/a_n5_n13# addersub_0/XOR_1/a_n57_n8# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1278 addersub_0/XOR_1/a_n5_n54# addersub_0/XOR_1/a_n57_n8# VDD addersub_0/XOR_1/w_n20_n60# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1279 VDD OR2_0/D1 addersub_0/XOR_1/a_n5_12# addersub_0/XOR_1/w_n20_6# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1280 addersub_0/XOR_1/a_n57_n8# addersub_0/XOR_3/B addersub_0/XOR_1/a_n57_n33# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1281 VDD addersub_0/XOR_3/B addersub_0/XOR_1/a_n57_n8# addersub_0/XOR_1/w_n72_n14# pfet w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1282 addersub_0/XOR_1/a_n57_n8# OR2_0/D1 VDD addersub_0/XOR_1/w_n72_n14# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1283 addersub_0/XOR_1/a_n57_n33# OR2_0/D1 GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1284 addersub_0/XOR_1/a_47_n33# addersub_0/XOR_1/a_n5_12# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1285 addersub_0/XOR_1/a_n5_n54# addersub_0/XOR_3/B addersub_0/XOR_1/a_n5_n29# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=0 ps=0
+M1286 addersub_0/XOR_2/Y addersub_0/XOR_2/a_n5_12# VDD addersub_0/XOR_2/w_32_n14# pfet w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1287 addersub_0/XOR_2/a_n5_12# OR2_0/D1 addersub_0/XOR_2/a_n5_n13# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1288 addersub_0/XOR_2/Y addersub_0/XOR_2/a_n5_n54# addersub_0/XOR_2/a_47_n33# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1289 VDD addersub_0/XOR_2/a_n5_n54# addersub_0/XOR_2/Y addersub_0/XOR_2/w_32_n14# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1290 addersub_0/XOR_2/a_n5_n29# addersub_0/XOR_2/a_n57_n8# GND Gnd nfet w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1291 VDD addersub_0/XOR_3/B addersub_0/XOR_2/a_n5_n54# addersub_0/XOR_2/w_n20_n60# pfet w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1292 addersub_0/XOR_2/a_n5_12# addersub_0/XOR_2/a_n57_n8# VDD addersub_0/XOR_2/w_n20_6# pfet w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1293 addersub_0/XOR_2/a_n5_n13# addersub_0/XOR_2/a_n57_n8# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1294 addersub_0/XOR_2/a_n5_n54# addersub_0/XOR_2/a_n57_n8# VDD addersub_0/XOR_2/w_n20_n60# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1295 VDD OR2_0/D1 addersub_0/XOR_2/a_n5_12# addersub_0/XOR_2/w_n20_6# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1296 addersub_0/XOR_2/a_n57_n8# addersub_0/XOR_3/B addersub_0/XOR_2/a_n57_n33# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1297 VDD addersub_0/XOR_3/B addersub_0/XOR_2/a_n57_n8# addersub_0/XOR_2/w_n72_n14# pfet w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1298 addersub_0/XOR_2/a_n57_n8# OR2_0/D1 VDD addersub_0/XOR_2/w_n72_n14# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1299 addersub_0/XOR_2/a_n57_n33# OR2_0/D1 GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1300 addersub_0/XOR_2/a_47_n33# addersub_0/XOR_2/a_n5_12# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1301 addersub_0/XOR_2/a_n5_n54# addersub_0/XOR_3/B addersub_0/XOR_2/a_n5_n29# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=0 ps=0
+M1302 addersub_0/XOR_3/Y addersub_0/XOR_3/a_n5_12# VDD addersub_0/XOR_3/w_32_n14# pfet w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1303 addersub_0/XOR_3/a_n5_12# OR2_0/D1 addersub_0/XOR_3/a_n5_n13# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1304 addersub_0/XOR_3/Y addersub_0/XOR_3/a_n5_n54# addersub_0/XOR_3/a_47_n33# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1305 VDD addersub_0/XOR_3/a_n5_n54# addersub_0/XOR_3/Y addersub_0/XOR_3/w_32_n14# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1306 addersub_0/XOR_3/a_n5_n29# addersub_0/XOR_3/a_n57_n8# GND Gnd nfet w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1307 VDD addersub_0/XOR_3/B addersub_0/XOR_3/a_n5_n54# addersub_0/XOR_3/w_n20_n60# pfet w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1308 addersub_0/XOR_3/a_n5_12# addersub_0/XOR_3/a_n57_n8# VDD addersub_0/XOR_3/w_n20_6# pfet w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1309 addersub_0/XOR_3/a_n5_n13# addersub_0/XOR_3/a_n57_n8# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1310 addersub_0/XOR_3/a_n5_n54# addersub_0/XOR_3/a_n57_n8# VDD addersub_0/XOR_3/w_n20_n60# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1311 VDD OR2_0/D1 addersub_0/XOR_3/a_n5_12# addersub_0/XOR_3/w_n20_6# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1312 addersub_0/XOR_3/a_n57_n8# addersub_0/XOR_3/B addersub_0/XOR_3/a_n57_n33# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1313 VDD addersub_0/XOR_3/B addersub_0/XOR_3/a_n57_n8# addersub_0/XOR_3/w_n72_n14# pfet w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1314 addersub_0/XOR_3/a_n57_n8# OR2_0/D1 VDD addersub_0/XOR_3/w_n72_n14# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1315 addersub_0/XOR_3/a_n57_n33# OR2_0/D1 GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1316 addersub_0/XOR_3/a_47_n33# addersub_0/XOR_3/a_n5_12# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1317 addersub_0/XOR_3/a_n5_n54# addersub_0/XOR_3/B addersub_0/XOR_3/a_n5_n29# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1318 anding_0/vdd IB0 anding_0/vdd anding_0/w_536_30# pfet w=5 l=4
++  ad=2340 pd=1416 as=0 ps=0
+M1319 opZ3 anding_0/vdd anding_0/vdd anding_0/w_167_n47# pfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1320 anding_0/a_311_n67# anding_0/B2o anding_0/gnd Gnd nfet w=5 l=4
++  ad=60 pd=34 as=1140 ps=696
+M1321 anding_0/a_32_11# IB3 anding_0/gnd Gnd nfet w=5 l=4
++  ad=60 pd=34 as=0 ps=0
+M1322 anding_0/vdd anding_0/EB3 anding_0/a_594_11# Gnd nfet w=5 l=4
++  ad=480 pd=312 as=60 ps=34
+M1323 anding_0/A3o anding_0/vdd anding_0/vdd anding_0/w_163_30# pfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1324 anding_0/vdd anding_0/EB3 anding_0/vdd anding_0/w_536_30# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1325 opZ2 anding_0/vdd anding_0/gnd Gnd nfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1326 anding_0/vdd IB3 anding_0/vdd anding_0/w_0_33# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1327 anding_0/a_221_11# IB2 anding_0/gnd Gnd nfet w=5 l=4
++  ad=60 pd=34 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1328 anding_0/vdd IB2 anding_0/vdd anding_0/w_163_30# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1329 anding_0/A1o anding_0/vdd anding_0/vdd anding_0/w_536_30# pfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1330 anding_0/a_131_n66# anding_0/B3o anding_0/gnd Gnd nfet w=5 l=4
++  ad=60 pd=34 as=0 ps=0
+M1331 opZ3 anding_0/vdd anding_0/gnd Gnd nfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1332 anding_0/a_499_n68# anding_0/B1o anding_0/gnd Gnd nfet w=5 l=4
++  ad=60 pd=34 as=0 ps=0
+M1333 anding_0/vdd anding_0/EB3 anding_0/a_127_11# Gnd nfet w=5 l=4
++  ad=0 pd=0 as=60 ps=34
+** SOURCE/DRAIN TIED
+M1334 anding_0/vdd anding_0/B2o anding_0/vdd anding_0/w_283_n45# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1335 anding_0/B3o anding_0/vdd anding_0/gnd Gnd nfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1336 anding_0/a_500_11# IA1 anding_0/gnd Gnd nfet w=5 l=4
++  ad=60 pd=34 as=0 ps=0
+M1337 anding_0/A0o anding_0/vdd anding_0/gnd Gnd nfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1338 anding_0/vdd anding_0/EB3 anding_0/vdd anding_0/w_68_30# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1339 anding_0/B1o anding_0/vdd anding_0/vdd anding_0/w_441_30# pfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1340 anding_0/vdd anding_0/EB3 anding_0/a_500_11# Gnd nfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1341 anding_0/vdd IA1 anding_0/vdd anding_0/w_441_30# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1342 anding_0/B1o anding_0/vdd anding_0/gnd Gnd nfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1343 anding_0/vdd anding_0/EB3 anding_0/vdd anding_0/w_441_30# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1344 anding_0/vdd anding_0/A2o anding_0/a_311_n67# Gnd nfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1345 anding_0/a_675_n68# anding_0/B0o anding_0/gnd Gnd nfet w=5 l=4
++  ad=60 pd=34 as=0 ps=0
+M1346 anding_0/A3o anding_0/vdd anding_0/gnd Gnd nfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1347 anding_0/A2o anding_0/vdd anding_0/gnd Gnd nfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1348 anding_0/vdd anding_0/A1o anding_0/a_499_n68# Gnd nfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1349 anding_0/a_127_11# IA3 anding_0/gnd Gnd nfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1350 anding_0/vdd anding_0/B3o anding_0/vdd anding_0/w_105_n44# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1351 anding_0/vdd IA3 anding_0/vdd anding_0/w_68_30# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1352 anding_0/A2o anding_0/vdd anding_0/vdd anding_0/w_346_30# pfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1353 anding_0/vdd anding_0/EB3 anding_0/a_405_11# Gnd nfet w=5 l=4
++  ad=0 pd=0 as=60 ps=34
+M1354 anding_0/vdd anding_0/EB3 anding_0/a_683_11# Gnd nfet w=5 l=4
++  ad=0 pd=0 as=60 ps=34
+** SOURCE/DRAIN TIED
+M1355 anding_0/vdd anding_0/B1o anding_0/vdd anding_0/w_471_n46# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1356 anding_0/vdd anding_0/vdd anding_0/a_675_n68# Gnd nfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1357 anding_0/B3o anding_0/vdd anding_0/vdd anding_0/w_68_30# pfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1358 anding_0/vdd anding_0/EB3 anding_0/vdd anding_0/w_378_33# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1359 anding_0/vdd anding_0/EB3 anding_0/vdd anding_0/w_630_30# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1360 anding_0/A0o anding_0/vdd anding_0/vdd anding_0/w_719_30# pfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1361 anding_0/vdd anding_0/A3o anding_0/a_131_n66# Gnd nfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1362 anding_0/vdd anding_0/EB3 anding_0/a_310_11# Gnd nfet w=5 l=4
++  ad=0 pd=0 as=60 ps=34
+** SOURCE/DRAIN TIED
+M1363 anding_0/vdd anding_0/B0o anding_0/vdd anding_0/w_647_n46# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1364 anding_0/a_405_11# IB1 anding_0/gnd Gnd nfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1365 anding_0/vdd anding_0/A2o anding_0/vdd anding_0/w_283_n45# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1366 anding_0/B0o anding_0/vdd anding_0/gnd Gnd nfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1367 anding_0/B2o anding_0/vdd anding_0/vdd anding_0/w_257_30# pfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1368 anding_0/vdd anding_0/EB3 anding_0/vdd anding_0/w_257_30# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1369 anding_0/A1o anding_0/vdd anding_0/gnd Gnd nfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1370 anding_0/a_683_11# IA0 anding_0/gnd Gnd nfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1371 anding_0/vdd anding_0/A1o anding_0/vdd anding_0/w_471_n46# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1372 anding_0/vdd IB1 anding_0/vdd anding_0/w_378_33# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1373 anding_0/vdd anding_0/EB3 anding_0/a_32_11# Gnd nfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1374 anding_0/B0o anding_0/vdd anding_0/vdd anding_0/w_630_30# pfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1375 anding_0/vdd IA0 anding_0/vdd anding_0/w_630_30# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1376 opZ2 anding_0/vdd anding_0/vdd anding_0/w_347_n48# pfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1377 anding_0/vdd anding_0/EB3 anding_0/vdd anding_0/w_0_33# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1378 anding_0/B2o anding_0/vdd anding_0/gnd Gnd nfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1379 opZ1 anding_0/vdd anding_0/vdd anding_0/w_535_n49# pfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1380 opZ1 anding_0/vdd anding_0/gnd Gnd nfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1381 anding_0/vdd anding_0/vdd anding_0/vdd anding_0/w_647_n46# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1382 anding_0/vdd anding_0/EB3 anding_0/a_221_11# Gnd nfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1383 anding_0/vdd anding_0/A3o anding_0/vdd anding_0/w_105_n44# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1384 anding_0/a_310_11# IA2 anding_0/gnd Gnd nfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1385 anding_0/a_594_11# IB0 anding_0/gnd Gnd nfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1386 anding_0/vdd anding_0/EB3 anding_0/vdd anding_0/w_163_30# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1387 anding_0/vdd IA2 anding_0/vdd anding_0/w_257_30# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1388 opZ0 anding_0/vdd anding_0/vdd anding_0/w_711_n49# pfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1389 opZ0 anding_0/vdd anding_0/gnd Gnd nfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1390 B2 IA1 B2 enable_0/w_151_0# pfet w=5 l=4
++  ad=1560 pd=944 as=0 ps=0
+M1391 enable_0/A1out B2 B2 enable_0/w_245_0# pfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1392 enable_0/a_393_n19# IA2 GND Gnd nfet w=5 l=4
++  ad=60 pd=34 as=0 ps=0
+M1393 enable_0/a_488_n19# IB2 GND Gnd nfet w=5 l=4
++  ad=60 pd=34 as=0 ps=0
+M1394 enable_0/A0out B2 GND Gnd nfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1395 B2 enable_0/EB3 enable_0/a_209_n19# Gnd nfet w=5 l=4
++  ad=320 pd=208 as=60 ps=34
+M1396 enable_0/a_582_n19# IA3 GND Gnd nfet w=5 l=4
++  ad=60 pd=34 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1397 B2 enable_0/EB3 B2 enable_0/w_56_0# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1398 B2 IB2 B2 enable_0/w_429_0# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1399 B2 enable_0/EB3 enable_0/a_393_n19# Gnd nfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1400 B2 enable_0/EB3 B2 enable_0/w_429_0# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1401 B2 enable_0/EB3 enable_0/a_488_n19# Gnd nfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1402 enable_0/a_298_n19# IB1 GND Gnd nfet w=5 l=4
++  ad=60 pd=34 as=0 ps=0
+M1403 enable_0/a_20_n19# IA0 GND Gnd nfet w=5 l=4
++  ad=60 pd=34 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1404 B2 IB0 B2 enable_0/w_56_0# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1405 B2 IA2 B2 enable_0/w_366_3# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1406 B2 enable_0/EB3 B2 enable_0/w_618_0# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1407 B2 enable_0/EB3 enable_0/a_298_n19# Gnd nfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1408 enable_0/a_671_n19# IB3 GND Gnd nfet w=5 l=4
++  ad=60 pd=34 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1409 B2 enable_0/EB3 B2 enable_0/w_366_3# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1410 enable_0/B0out B2 GND Gnd nfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1411 enable_0/A1out B2 GND Gnd nfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1412 B2 enable_0/EB3 enable_0/a_582_n19# Gnd nfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1413 B2 IB1 B2 enable_0/w_245_0# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1414 B2 enable_0/EB3 B2 enable_0/w_245_0# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1415 enable_0/A2out B2 B2 enable_0/w_429_0# pfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1416 enable_0/B0out B2 B2 enable_0/w_151_0# pfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1417 enable_0/B1out B2 B2 enable_0/w_334_0# pfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1418 enable_0/B2out B2 GND Gnd nfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1419 B2 enable_0/EB3 B2 enable_0/w_524_0# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1420 B2 IB3 B2 enable_0/w_618_0# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1421 enable_0/a_115_n19# IB0 GND Gnd nfet w=5 l=4
++  ad=60 pd=34 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1422 B2 enable_0/EB3 B2 enable_0/w_n12_3# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1423 B2 enable_0/EB3 enable_0/a_20_n19# Gnd nfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1424 enable_0/a_209_n19# IA1 GND Gnd nfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1425 B2 enable_0/EB3 B2 enable_0/w_151_0# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1426 B2 enable_0/EB3 enable_0/a_115_n19# Gnd nfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1427 enable_0/B1out B2 GND Gnd nfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1428 B2 enable_0/EB3 enable_0/a_671_n19# Gnd nfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1429 enable_0/A2out B2 GND Gnd nfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1430 B2 IA3 B2 enable_0/w_524_0# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1431 B2 IA0 B2 enable_0/w_n12_3# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1432 enable_0/A3out B2 B2 enable_0/w_618_0# pfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1433 enable_0/B2out B2 B2 enable_0/w_524_0# pfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1434 enable_0/A3out B2 GND Gnd nfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1435 enable_0/A0out B2 B2 enable_0/w_56_0# pfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1436 B3 B2 B2 enable_0/w_707_0# pfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1437 B3 B2 GND Gnd nfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1438 comparator_0/OR4_0/n comparator_0/OR4_0/E comparator_0/OR4_0/a_21_20# comparator_0/OR4_0/w_n26_12# pfet w=6 l=2
++  ad=48 pd=28 as=90 ps=42
+M1439 comparator_0/OR4_0/a_21_20# comparator_0/OR4_0/D comparator_0/OR4_0/a_7_20# comparator_0/OR4_0/w_n26_12# pfet w=6 l=2
++  ad=0 pd=0 as=72 ps=36
+M1440 comparator_0/OR4_0/a_n8_20# comparator_0/OR4_0/B comparator_0/OR4_0/vdd comparator_0/OR4_0/w_n26_12# pfet w=6 l=2
++  ad=78 pd=38 as=117 ps=62
+M1441 comparator_0/OR4_0/gnd comparator_0/OR4_0/C comparator_0/OR4_0/n Gnd nfet w=6 l=2
++  ad=225 pd=124 as=168 ps=80
+M1442 comparator_0/OR4_0/n comparator_0/OR4_0/D comparator_0/OR4_0/gnd Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1443 opX3 comparator_0/OR4_0/n comparator_0/OR4_0/gnd Gnd nfet w=5 l=2
++  ad=50 pd=30 as=0 ps=0
+M1444 comparator_0/OR4_0/n comparator_0/OR4_0/B comparator_0/OR4_0/gnd Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1445 comparator_0/OR4_0/gnd comparator_0/OR4_0/E comparator_0/OR4_0/n Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1446 comparator_0/OR4_0/a_7_20# comparator_0/OR4_0/C comparator_0/OR4_0/a_n8_20# comparator_0/OR4_0/w_n26_12# pfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1447 opX3 comparator_0/OR4_0/n comparator_0/OR4_0/vdd comparator_0/OR4_0/w_60_12# pfet w=7 l=2
++  ad=70 pd=34 as=0 ps=0
+M1448 comparator_0/nA2 comparator_0/NOT_5/in VDD comparator_0/NOT_5/w_n9_1# pfet w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1449 comparator_0/nA2 comparator_0/NOT_5/in comparator_0/NOT_5/gnd Gnd nfet w=4 l=2
++  ad=20 pd=18 as=20 ps=18
+M1450 comparator_0/AND3_0/a_8_20# comparator_0/A3B3out comparator_0/AND3_0/vdd comparator_0/AND3_0/w_n19_12# pfet w=6 l=2
++  ad=114 pd=62 as=225 ps=110
+M1451 comparator_0/AND3_0/a_8_20# comparator_0/A2 comparator_0/AND3_0/vdd comparator_0/AND3_0/w_n19_12# pfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1452 comparator_0/AND3_0/vdd comparator_0/NOT_1/out comparator_0/AND3_0/a_8_20# comparator_0/AND3_0/w_n19_12# pfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1453 comparator_0/AND3_0/a_21_n19# comparator_0/NOT_1/out comparator_0/AND3_0/a_8_n19# Gnd nfet w=6 l=2
++  ad=90 pd=42 as=66 ps=34
+M1454 comparator_0/OR4_0/B comparator_0/AND3_0/a_8_20# comparator_0/AND3_0/gnd Gnd nfet w=5 l=2
++  ad=50 pd=30 as=129 ps=68
+M1455 comparator_0/AND3_0/a_8_20# comparator_0/A3B3out comparator_0/AND3_0/a_21_n19# Gnd nfet w=6 l=2
++  ad=54 pd=30 as=0 ps=0
+M1456 comparator_0/AND3_0/a_8_n19# comparator_0/A2 comparator_0/AND3_0/gnd Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1457 comparator_0/OR4_0/B comparator_0/AND3_0/a_8_20# comparator_0/AND3_0/vdd comparator_0/AND3_0/w_60_12# pfet w=7 l=2
++  ad=70 pd=34 as=0 ps=0
+M1458 comparator_0/OR4_1/n comparator_0/OR4_1/E comparator_0/OR4_1/a_21_20# comparator_0/OR4_1/w_n26_12# pfet w=6 l=2
++  ad=48 pd=28 as=90 ps=42
+M1459 comparator_0/OR4_1/a_21_20# comparator_0/OR4_1/D comparator_0/OR4_1/a_7_20# comparator_0/OR4_1/w_n26_12# pfet w=6 l=2
++  ad=0 pd=0 as=72 ps=36
+M1460 comparator_0/OR4_1/a_n8_20# comparator_0/OR4_1/B comparator_0/OR4_1/vdd comparator_0/OR4_1/w_n26_12# pfet w=6 l=2
++  ad=78 pd=38 as=117 ps=62
+M1461 comparator_0/OR4_1/gnd comparator_0/OR4_1/C comparator_0/OR4_1/n Gnd nfet w=6 l=2
++  ad=225 pd=124 as=168 ps=80
+M1462 comparator_0/OR4_1/n comparator_0/OR4_1/D comparator_0/OR4_1/gnd Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1463 opX1 comparator_0/OR4_1/n comparator_0/OR4_1/gnd Gnd nfet w=5 l=2
++  ad=50 pd=30 as=0 ps=0
+M1464 comparator_0/OR4_1/n comparator_0/OR4_1/B comparator_0/OR4_1/gnd Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1465 comparator_0/OR4_1/gnd comparator_0/OR4_1/E comparator_0/OR4_1/n Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1466 comparator_0/OR4_1/a_7_20# comparator_0/OR4_1/C comparator_0/OR4_1/a_n8_20# comparator_0/OR4_1/w_n26_12# pfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1467 opX1 comparator_0/OR4_1/n comparator_0/OR4_1/vdd comparator_0/OR4_1/w_60_12# pfet w=7 l=2
++  ad=70 pd=34 as=0 ps=0
+M1468 comparator_0/AND4_2/A comparator_0/NOT_6/in VDD comparator_0/NOT_6/w_n9_1# pfet w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1469 comparator_0/AND4_2/A comparator_0/NOT_6/in comparator_0/NOT_6/gnd Gnd nfet w=4 l=2
++  ad=20 pd=18 as=20 ps=18
+M1470 comparator_0/AND3_1/a_8_20# comparator_0/A3B3out comparator_0/AND3_1/vdd comparator_0/AND3_1/w_n19_12# pfet w=6 l=2
++  ad=114 pd=62 as=225 ps=110
+M1471 comparator_0/AND3_1/a_8_20# comparator_0/nA2 comparator_0/AND3_1/vdd comparator_0/AND3_1/w_n19_12# pfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1472 comparator_0/AND3_1/vdd B2 comparator_0/AND3_1/a_8_20# comparator_0/AND3_1/w_n19_12# pfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1473 comparator_0/AND3_1/a_21_n19# B2 comparator_0/AND3_1/a_8_n19# Gnd nfet w=6 l=2
++  ad=90 pd=42 as=66 ps=34
+M1474 comparator_0/OR4_1/C comparator_0/AND3_1/a_8_20# comparator_0/AND3_1/gnd Gnd nfet w=5 l=2
++  ad=50 pd=30 as=129 ps=68
+M1475 comparator_0/AND3_1/a_8_20# comparator_0/A3B3out comparator_0/AND3_1/a_21_n19# Gnd nfet w=6 l=2
++  ad=54 pd=30 as=0 ps=0
+M1476 comparator_0/AND3_1/a_8_n19# comparator_0/nA2 comparator_0/AND3_1/gnd Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1477 comparator_0/OR4_1/C comparator_0/AND3_1/a_8_20# comparator_0/AND3_1/vdd comparator_0/AND3_1/w_60_12# pfet w=7 l=2
++  ad=70 pd=34 as=0 ps=0
+M1478 comparator_0/AND5_1/E comparator_0/NOT_7/in VDD comparator_0/NOT_7/w_n9_1# pfet w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1479 comparator_0/AND5_1/E comparator_0/NOT_7/in comparator_0/NOT_7/gnd Gnd nfet w=4 l=2
++  ad=20 pd=18 as=20 ps=18
+M1480 comparator_0/AND4_1/a_32_11# comparator_0/AND4_1/C comparator_0/AND4_1/a_18_11# Gnd nfet w=5 l=4
++  ad=60 pd=34 as=50 ps=30
+** SOURCE/DRAIN TIED
+M1481 VDD comparator_0/AND4_1/C VDD comparator_0/AND4_1/w_n20_33# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1482 comparator_0/AND4_1/a_7_11# B2 GND Gnd nfet w=5 l=3
++  ad=40 pd=26 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1483 VDD B2 VDD comparator_0/AND4_1/w_n20_33# pfet w=5 l=3
++  ad=0 pd=0 as=0 ps=0
+M1484 comparator_0/OR4_0/C VDD GND Gnd nfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1485 comparator_0/OR4_0/C VDD VDD comparator_0/AND4_1/w_68_30# pfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1486 comparator_0/AND4_1/a_18_11# comparator_0/AND4_1/B comparator_0/AND4_1/a_7_11# Gnd nfet w=5 l=3
++  ad=0 pd=0 as=0 ps=0
+M1487 VDD comparator_0/A3B3out comparator_0/AND4_1/a_32_11# Gnd nfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1488 VDD comparator_0/AND4_1/B VDD comparator_0/AND4_1/w_n20_33# pfet w=5 l=3
++  ad=0 pd=0 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1489 VDD comparator_0/A3B3out VDD comparator_0/AND4_1/w_n20_33# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1490 comparator_0/AND4_0/a_32_11# comparator_0/A1B1out comparator_0/AND4_0/a_18_11# Gnd nfet w=5 l=4
++  ad=60 pd=34 as=50 ps=30
+** SOURCE/DRAIN TIED
+M1491 VDD comparator_0/A1B1out VDD comparator_0/AND4_0/w_n20_33# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1492 comparator_0/AND4_0/a_7_11# comparator_0/A3B3out GND Gnd nfet w=5 l=3
++  ad=40 pd=26 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1493 VDD comparator_0/A3B3out VDD comparator_0/AND4_0/w_n20_33# pfet w=5 l=3
++  ad=0 pd=0 as=0 ps=0
+M1494 opX2 VDD GND Gnd nfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1495 opX2 VDD VDD comparator_0/AND4_0/w_68_30# pfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1496 comparator_0/AND4_0/a_18_11# comparator_0/A2B2out comparator_0/AND4_0/a_7_11# Gnd nfet w=5 l=3
++  ad=0 pd=0 as=0 ps=0
+M1497 VDD comparator_0/AND4_0/D comparator_0/AND4_0/a_32_11# Gnd nfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1498 VDD comparator_0/A2B2out VDD comparator_0/AND4_0/w_n20_33# pfet w=5 l=3
++  ad=0 pd=0 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1499 VDD comparator_0/AND4_0/D VDD comparator_0/AND4_0/w_n20_33# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1500 comparator_0/AND4_2/a_32_11# comparator_0/A3B3out comparator_0/AND4_2/a_18_11# Gnd nfet w=5 l=4
++  ad=60 pd=34 as=50 ps=30
+** SOURCE/DRAIN TIED
+M1501 VDD comparator_0/A3B3out VDD comparator_0/AND4_2/w_n20_33# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1502 comparator_0/AND4_2/a_7_11# comparator_0/AND4_2/A GND Gnd nfet w=5 l=3
++  ad=40 pd=26 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1503 VDD comparator_0/AND4_2/A VDD comparator_0/AND4_2/w_n20_33# pfet w=5 l=3
++  ad=0 pd=0 as=0 ps=0
+M1504 comparator_0/OR4_1/D VDD GND Gnd nfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1505 comparator_0/OR4_1/D VDD VDD comparator_0/AND4_2/w_68_30# pfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1506 comparator_0/AND4_2/a_18_11# B2 comparator_0/AND4_2/a_7_11# Gnd nfet w=5 l=3
++  ad=0 pd=0 as=0 ps=0
+M1507 VDD comparator_0/A2B2out comparator_0/AND4_2/a_32_11# Gnd nfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1508 VDD B2 VDD comparator_0/AND4_2/w_n20_33# pfet w=5 l=3
++  ad=0 pd=0 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1509 VDD comparator_0/A2B2out VDD comparator_0/AND4_2/w_n20_33# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1510 comparator_0/AND2_1/a_32_11# A3 GND Gnd nfet w=5 l=4
++  ad=60 pd=34 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1511 VDD A3 VDD comparator_0/AND2_1/w_0_33# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1512 comparator_0/OR4_0/D VDD GND Gnd nfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1513 comparator_0/OR4_0/D VDD VDD comparator_0/AND2_1/w_68_30# pfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1514 VDD comparator_0/nB3 comparator_0/AND2_1/a_32_11# Gnd nfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1515 VDD comparator_0/nB3 VDD comparator_0/AND2_1/w_0_33# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1516 comparator_0/AND2_2/a_32_11# comparator_0/NOT_4/out GND Gnd nfet w=5 l=4
++  ad=60 pd=34 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1517 VDD comparator_0/NOT_4/out VDD comparator_0/AND2_2/w_0_33# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1518 comparator_0/OR4_1/B VDD GND Gnd nfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1519 comparator_0/OR4_1/B VDD VDD comparator_0/AND2_2/w_68_30# pfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1520 VDD comparator_0/B3 comparator_0/AND2_2/a_32_11# Gnd nfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1521 VDD comparator_0/B3 VDD comparator_0/AND2_2/w_0_33# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1522 comparator_0/XNOR_0/XOR_0/Y comparator_0/XNOR_0/XOR_0/a_n5_12# VDD comparator_0/XNOR_0/XOR_0/w_32_n14# pfet w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1523 comparator_0/XNOR_0/XOR_0/a_n5_12# A3 comparator_0/XNOR_0/XOR_0/a_n5_n13# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1524 comparator_0/XNOR_0/XOR_0/Y comparator_0/XNOR_0/XOR_0/a_n5_n54# comparator_0/XNOR_0/XOR_0/a_47_n33# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1525 VDD comparator_0/XNOR_0/XOR_0/a_n5_n54# comparator_0/XNOR_0/XOR_0/Y comparator_0/XNOR_0/XOR_0/w_32_n14# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1526 comparator_0/XNOR_0/XOR_0/a_n5_n29# comparator_0/XNOR_0/XOR_0/a_n57_n8# GND Gnd nfet w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1527 VDD comparator_0/XNOR_0/XOR_0/B comparator_0/XNOR_0/XOR_0/a_n5_n54# comparator_0/XNOR_0/XOR_0/w_n20_n60# pfet w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1528 comparator_0/XNOR_0/XOR_0/a_n5_12# comparator_0/XNOR_0/XOR_0/a_n57_n8# VDD comparator_0/XNOR_0/XOR_0/w_n20_6# pfet w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1529 comparator_0/XNOR_0/XOR_0/a_n5_n13# comparator_0/XNOR_0/XOR_0/a_n57_n8# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1530 comparator_0/XNOR_0/XOR_0/a_n5_n54# comparator_0/XNOR_0/XOR_0/a_n57_n8# VDD comparator_0/XNOR_0/XOR_0/w_n20_n60# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1531 VDD A3 comparator_0/XNOR_0/XOR_0/a_n5_12# comparator_0/XNOR_0/XOR_0/w_n20_6# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1532 comparator_0/XNOR_0/XOR_0/a_n57_n8# comparator_0/XNOR_0/XOR_0/B comparator_0/XNOR_0/XOR_0/a_n57_n33# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1533 VDD comparator_0/XNOR_0/XOR_0/B comparator_0/XNOR_0/XOR_0/a_n57_n8# comparator_0/XNOR_0/XOR_0/w_n72_n14# pfet w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1534 comparator_0/XNOR_0/XOR_0/a_n57_n8# A3 VDD comparator_0/XNOR_0/XOR_0/w_n72_n14# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1535 comparator_0/XNOR_0/XOR_0/a_n57_n33# A3 GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1536 comparator_0/XNOR_0/XOR_0/a_47_n33# comparator_0/XNOR_0/XOR_0/a_n5_12# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1537 comparator_0/XNOR_0/XOR_0/a_n5_n54# comparator_0/XNOR_0/XOR_0/B comparator_0/XNOR_0/XOR_0/a_n5_n29# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=0 ps=0
+M1538 comparator_0/A3B3out comparator_0/XNOR_0/XOR_0/Y VDD comparator_0/XNOR_0/NOT_0/w_n9_1# pfet w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1539 comparator_0/A3B3out comparator_0/XNOR_0/XOR_0/Y comparator_0/XNOR_0/NOT_0/gnd Gnd nfet w=4 l=2
++  ad=20 pd=18 as=20 ps=18
+M1540 comparator_0/XNOR_1/XOR_0/Y comparator_0/XNOR_1/XOR_0/a_n5_12# VDD comparator_0/XNOR_1/XOR_0/w_32_n14# pfet w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1541 comparator_0/XNOR_1/XOR_0/a_n5_12# B2 comparator_0/XNOR_1/XOR_0/a_n5_n13# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1542 comparator_0/XNOR_1/XOR_0/Y comparator_0/XNOR_1/XOR_0/a_n5_n54# comparator_0/XNOR_1/XOR_0/a_47_n33# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1543 VDD comparator_0/XNOR_1/XOR_0/a_n5_n54# comparator_0/XNOR_1/XOR_0/Y comparator_0/XNOR_1/XOR_0/w_32_n14# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1544 comparator_0/XNOR_1/XOR_0/a_n5_n29# comparator_0/XNOR_1/XOR_0/a_n57_n8# GND Gnd nfet w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1545 VDD B2 comparator_0/XNOR_1/XOR_0/a_n5_n54# comparator_0/XNOR_1/XOR_0/w_n20_n60# pfet w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1546 comparator_0/XNOR_1/XOR_0/a_n5_12# comparator_0/XNOR_1/XOR_0/a_n57_n8# VDD comparator_0/XNOR_1/XOR_0/w_n20_6# pfet w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1547 comparator_0/XNOR_1/XOR_0/a_n5_n13# comparator_0/XNOR_1/XOR_0/a_n57_n8# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1548 comparator_0/XNOR_1/XOR_0/a_n5_n54# comparator_0/XNOR_1/XOR_0/a_n57_n8# VDD comparator_0/XNOR_1/XOR_0/w_n20_n60# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1549 VDD B2 comparator_0/XNOR_1/XOR_0/a_n5_12# comparator_0/XNOR_1/XOR_0/w_n20_6# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1550 comparator_0/XNOR_1/XOR_0/a_n57_n8# B2 comparator_0/XNOR_1/XOR_0/a_n57_n33# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1551 VDD B2 comparator_0/XNOR_1/XOR_0/a_n57_n8# comparator_0/XNOR_1/XOR_0/w_n72_n14# pfet w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1552 comparator_0/XNOR_1/XOR_0/a_n57_n8# B2 VDD comparator_0/XNOR_1/XOR_0/w_n72_n14# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1553 comparator_0/XNOR_1/XOR_0/a_n57_n33# B2 GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1554 comparator_0/XNOR_1/XOR_0/a_47_n33# comparator_0/XNOR_1/XOR_0/a_n5_12# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1555 comparator_0/XNOR_1/XOR_0/a_n5_n54# B2 comparator_0/XNOR_1/XOR_0/a_n5_n29# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=0 ps=0
+M1556 comparator_0/A2B2out comparator_0/XNOR_1/XOR_0/Y VDD comparator_0/XNOR_1/NOT_0/w_n9_1# pfet w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1557 comparator_0/A2B2out comparator_0/XNOR_1/XOR_0/Y comparator_0/XNOR_1/NOT_0/gnd Gnd nfet w=4 l=2
++  ad=20 pd=18 as=20 ps=18
+M1558 comparator_0/XNOR_2/XOR_0/Y comparator_0/XNOR_2/XOR_0/a_n5_12# VDD comparator_0/XNOR_2/XOR_0/w_32_n14# pfet w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1559 comparator_0/XNOR_2/XOR_0/a_n5_12# B2 comparator_0/XNOR_2/XOR_0/a_n5_n13# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1560 comparator_0/XNOR_2/XOR_0/Y comparator_0/XNOR_2/XOR_0/a_n5_n54# comparator_0/XNOR_2/XOR_0/a_47_n33# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1561 VDD comparator_0/XNOR_2/XOR_0/a_n5_n54# comparator_0/XNOR_2/XOR_0/Y comparator_0/XNOR_2/XOR_0/w_32_n14# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1562 comparator_0/XNOR_2/XOR_0/a_n5_n29# comparator_0/XNOR_2/XOR_0/a_n57_n8# GND Gnd nfet w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1563 VDD B2 comparator_0/XNOR_2/XOR_0/a_n5_n54# comparator_0/XNOR_2/XOR_0/w_n20_n60# pfet w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1564 comparator_0/XNOR_2/XOR_0/a_n5_12# comparator_0/XNOR_2/XOR_0/a_n57_n8# VDD comparator_0/XNOR_2/XOR_0/w_n20_6# pfet w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1565 comparator_0/XNOR_2/XOR_0/a_n5_n13# comparator_0/XNOR_2/XOR_0/a_n57_n8# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1566 comparator_0/XNOR_2/XOR_0/a_n5_n54# comparator_0/XNOR_2/XOR_0/a_n57_n8# VDD comparator_0/XNOR_2/XOR_0/w_n20_n60# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1567 VDD B2 comparator_0/XNOR_2/XOR_0/a_n5_12# comparator_0/XNOR_2/XOR_0/w_n20_6# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1568 comparator_0/XNOR_2/XOR_0/a_n57_n8# B2 comparator_0/XNOR_2/XOR_0/a_n57_n33# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1569 VDD B2 comparator_0/XNOR_2/XOR_0/a_n57_n8# comparator_0/XNOR_2/XOR_0/w_n72_n14# pfet w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1570 comparator_0/XNOR_2/XOR_0/a_n57_n8# B2 VDD comparator_0/XNOR_2/XOR_0/w_n72_n14# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1571 comparator_0/XNOR_2/XOR_0/a_n57_n33# B2 GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1572 comparator_0/XNOR_2/XOR_0/a_47_n33# comparator_0/XNOR_2/XOR_0/a_n5_12# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1573 comparator_0/XNOR_2/XOR_0/a_n5_n54# B2 comparator_0/XNOR_2/XOR_0/a_n5_n29# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=0 ps=0
+M1574 comparator_0/A1B1out comparator_0/XNOR_2/XOR_0/Y VDD comparator_0/XNOR_2/NOT_0/w_n9_1# pfet w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1575 comparator_0/A1B1out comparator_0/XNOR_2/XOR_0/Y comparator_0/XNOR_2/NOT_0/gnd Gnd nfet w=4 l=2
++  ad=20 pd=18 as=20 ps=18
+M1576 comparator_0/nB3 comparator_0/NOT_0/in VDD comparator_0/NOT_0/w_n9_1# pfet w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1577 comparator_0/nB3 comparator_0/NOT_0/in comparator_0/NOT_0/gnd Gnd nfet w=4 l=2
++  ad=20 pd=18 as=20 ps=18
+M1578 comparator_0/NOT_1/out comparator_0/NOT_1/in VDD comparator_0/NOT_1/w_n9_1# pfet w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1579 comparator_0/NOT_1/out comparator_0/NOT_1/in comparator_0/NOT_1/gnd Gnd nfet w=4 l=2
++  ad=20 pd=18 as=20 ps=18
+M1580 comparator_0/XNOR_3/XOR_0/Y comparator_0/XNOR_3/XOR_0/a_n5_12# VDD comparator_0/XNOR_3/XOR_0/w_32_n14# pfet w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1581 comparator_0/XNOR_3/XOR_0/a_n5_12# B2 comparator_0/XNOR_3/XOR_0/a_n5_n13# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1582 comparator_0/XNOR_3/XOR_0/Y comparator_0/XNOR_3/XOR_0/a_n5_n54# comparator_0/XNOR_3/XOR_0/a_47_n33# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1583 VDD comparator_0/XNOR_3/XOR_0/a_n5_n54# comparator_0/XNOR_3/XOR_0/Y comparator_0/XNOR_3/XOR_0/w_32_n14# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1584 comparator_0/XNOR_3/XOR_0/a_n5_n29# comparator_0/XNOR_3/XOR_0/a_n57_n8# GND Gnd nfet w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1585 VDD B2 comparator_0/XNOR_3/XOR_0/a_n5_n54# comparator_0/XNOR_3/XOR_0/w_n20_n60# pfet w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1586 comparator_0/XNOR_3/XOR_0/a_n5_12# comparator_0/XNOR_3/XOR_0/a_n57_n8# VDD comparator_0/XNOR_3/XOR_0/w_n20_6# pfet w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1587 comparator_0/XNOR_3/XOR_0/a_n5_n13# comparator_0/XNOR_3/XOR_0/a_n57_n8# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1588 comparator_0/XNOR_3/XOR_0/a_n5_n54# comparator_0/XNOR_3/XOR_0/a_n57_n8# VDD comparator_0/XNOR_3/XOR_0/w_n20_n60# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1589 VDD B2 comparator_0/XNOR_3/XOR_0/a_n5_12# comparator_0/XNOR_3/XOR_0/w_n20_6# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1590 comparator_0/XNOR_3/XOR_0/a_n57_n8# B2 comparator_0/XNOR_3/XOR_0/a_n57_n33# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1591 VDD B2 comparator_0/XNOR_3/XOR_0/a_n57_n8# comparator_0/XNOR_3/XOR_0/w_n72_n14# pfet w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1592 comparator_0/XNOR_3/XOR_0/a_n57_n8# B2 VDD comparator_0/XNOR_3/XOR_0/w_n72_n14# pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1593 comparator_0/XNOR_3/XOR_0/a_n57_n33# B2 GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1594 comparator_0/XNOR_3/XOR_0/a_47_n33# comparator_0/XNOR_3/XOR_0/a_n5_12# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1595 comparator_0/XNOR_3/XOR_0/a_n5_n54# B2 comparator_0/XNOR_3/XOR_0/a_n5_n29# Gnd nfet w=4 l=2
++  ad=28 pd=22 as=0 ps=0
+M1596 comparator_0/AND4_0/D comparator_0/XNOR_3/XOR_0/Y VDD comparator_0/XNOR_3/NOT_0/w_n9_1# pfet w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1597 comparator_0/AND4_0/D comparator_0/XNOR_3/XOR_0/Y comparator_0/XNOR_3/NOT_0/gnd Gnd nfet w=4 l=2
++  ad=20 pd=18 as=20 ps=18
+M1598 comparator_0/AND4_1/B comparator_0/NOT_2/in VDD comparator_0/NOT_2/w_n9_1# pfet w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1599 comparator_0/AND4_1/B comparator_0/NOT_2/in comparator_0/NOT_2/gnd Gnd nfet w=4 l=2
++  ad=20 pd=18 as=20 ps=18
+M1600 comparator_0/AND5_0/D comparator_0/NOT_3/in VDD comparator_0/NOT_3/w_n9_1# pfet w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1601 comparator_0/AND5_0/D comparator_0/NOT_3/in comparator_0/NOT_3/gnd Gnd nfet w=4 l=2
++  ad=20 pd=18 as=20 ps=18
+M1602 comparator_0/AND5_0/a_n25_n19# B2 comparator_0/AND5_0/gnd Gnd nfet w=6 l=2
++  ad=96 pd=44 as=135 ps=70
+M1603 comparator_0/AND5_0/a_n25_20# comparator_0/A1B1out comparator_0/AND5_0/vdd comparator_0/AND5_0/w_n53_12# pfet w=6 l=2
++  ad=216 pd=108 as=327 ps=156
+M1604 comparator_0/AND5_0/vdd comparator_0/A2B2out comparator_0/AND5_0/a_n25_20# comparator_0/AND5_0/w_n53_12# pfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1605 comparator_0/AND5_0/a_7_n19# comparator_0/A3B3out comparator_0/AND5_0/a_n7_n19# Gnd nfet w=6 l=2
++  ad=72 pd=36 as=72 ps=36
+M1606 comparator_0/AND5_0/a_21_n19# comparator_0/A2B2out comparator_0/AND5_0/a_7_n19# Gnd nfet w=6 l=2
++  ad=90 pd=42 as=0 ps=0
+M1607 comparator_0/OR4_0/E comparator_0/AND5_0/a_n25_20# comparator_0/AND5_0/gnd Gnd nfet w=5 l=2
++  ad=50 pd=30 as=0 ps=0
+M1608 comparator_0/AND5_0/a_n25_20# comparator_0/A1B1out comparator_0/AND5_0/a_21_n19# Gnd nfet w=6 l=2
++  ad=54 pd=30 as=0 ps=0
+M1609 comparator_0/AND5_0/a_n25_20# B2 comparator_0/AND5_0/vdd comparator_0/AND5_0/w_n53_12# pfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1610 comparator_0/AND5_0/a_n25_20# comparator_0/A3B3out comparator_0/AND5_0/vdd comparator_0/AND5_0/w_n53_12# pfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1611 comparator_0/AND5_0/vdd comparator_0/AND5_0/D comparator_0/AND5_0/a_n25_20# comparator_0/AND5_0/w_n53_12# pfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1612 comparator_0/OR4_0/E comparator_0/AND5_0/a_n25_20# comparator_0/AND5_0/vdd comparator_0/AND5_0/w_60_12# pfet w=7 l=2
++  ad=70 pd=34 as=0 ps=0
+M1613 comparator_0/AND5_0/a_n7_n19# comparator_0/AND5_0/D comparator_0/AND5_0/a_n25_n19# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1614 comparator_0/NOT_4/out comparator_0/NOT_4/in VDD comparator_0/NOT_4/w_n9_1# pfet w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1615 comparator_0/NOT_4/out comparator_0/NOT_4/in comparator_0/NOT_4/gnd Gnd nfet w=4 l=2
++  ad=20 pd=18 as=20 ps=18
+M1616 comparator_0/AND5_1/a_n25_n19# comparator_0/AND5_1/E comparator_0/AND5_1/gnd Gnd nfet w=6 l=2
++  ad=96 pd=44 as=135 ps=70
+M1617 comparator_0/AND5_1/a_n25_20# comparator_0/A1B1out comparator_0/AND5_1/vdd comparator_0/AND5_1/w_n53_12# pfet w=6 l=2
++  ad=216 pd=108 as=327 ps=156
+M1618 comparator_0/AND5_1/vdd comparator_0/A2B2out comparator_0/AND5_1/a_n25_20# comparator_0/AND5_1/w_n53_12# pfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1619 comparator_0/AND5_1/a_7_n19# comparator_0/A3B3out comparator_0/AND5_1/a_n7_n19# Gnd nfet w=6 l=2
++  ad=72 pd=36 as=72 ps=36
+M1620 comparator_0/AND5_1/a_21_n19# comparator_0/A2B2out comparator_0/AND5_1/a_7_n19# Gnd nfet w=6 l=2
++  ad=90 pd=42 as=0 ps=0
+M1621 comparator_0/OR4_1/E comparator_0/AND5_1/a_n25_20# comparator_0/AND5_1/gnd Gnd nfet w=5 l=2
++  ad=50 pd=30 as=0 ps=0
+M1622 comparator_0/AND5_1/a_n25_20# comparator_0/A1B1out comparator_0/AND5_1/a_21_n19# Gnd nfet w=6 l=2
++  ad=54 pd=30 as=0 ps=0
+M1623 comparator_0/AND5_1/a_n25_20# comparator_0/AND5_1/E comparator_0/AND5_1/vdd comparator_0/AND5_1/w_n53_12# pfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1624 comparator_0/AND5_1/a_n25_20# comparator_0/A3B3out comparator_0/AND5_1/vdd comparator_0/AND5_1/w_n53_12# pfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1625 comparator_0/AND5_1/vdd B0 comparator_0/AND5_1/a_n25_20# comparator_0/AND5_1/w_n53_12# pfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1626 comparator_0/OR4_1/E comparator_0/AND5_1/a_n25_20# comparator_0/AND5_1/vdd comparator_0/AND5_1/w_60_12# pfet w=7 l=2
++  ad=70 pd=34 as=0 ps=0
+M1627 comparator_0/AND5_1/a_n7_n19# B0 comparator_0/AND5_1/a_n25_n19# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1628 VDD decoder_0/A1 VDD decoder_0/w_151_0# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1629 enable_0/EB3 VDD VDD decoder_0/w_245_0# pfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1630 D0 VDD decoder_0/gnd Gnd nfet w=7 l=3
++  ad=35 pd=24 as=450 ps=280
+M1631 VDD decoder_0/S1 decoder_0/a_209_n19# Gnd nfet w=5 l=4
++  ad=0 pd=0 as=60 ps=34
+M1632 decoder_0/A1 decoder_0/S0 VDD decoder_0/w_n32_n2# pfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1633 VDD decoder_0/nS1 VDD decoder_0/w_56_0# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1634 decoder_0/a_298_n19# decoder_0/S0 decoder_0/gnd Gnd nfet w=5 l=4
++  ad=60 pd=34 as=0 ps=0
+M1635 decoder_0/a_20_n19# decoder_0/A1 decoder_0/gnd Gnd nfet w=5 l=4
++  ad=60 pd=34 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1636 VDD decoder_0/S0 VDD decoder_0/w_56_0# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1637 VDD decoder_0/S1 decoder_0/a_298_n19# Gnd nfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1638 OR2_0/D1 VDD decoder_0/gnd Gnd nfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1639 enable_0/EB3 VDD decoder_0/gnd Gnd nfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1640 VDD decoder_0/S0 VDD decoder_0/w_245_0# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1641 VDD decoder_0/S1 VDD decoder_0/w_245_0# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1642 OR2_0/D1 VDD VDD decoder_0/w_151_0# pfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1643 anding_0/EB3 VDD VDD decoder_0/w_334_0# pfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1644 decoder_0/a_115_n19# decoder_0/S0 decoder_0/gnd Gnd nfet w=5 l=4
++  ad=60 pd=34 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1645 VDD decoder_0/nS1 VDD decoder_0/w_n32_n2# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1646 VDD decoder_0/nS1 decoder_0/a_20_n19# Gnd nfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1647 decoder_0/a_209_n19# decoder_0/A1 decoder_0/gnd Gnd nfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1648 VDD decoder_0/S1 VDD decoder_0/w_151_0# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1649 decoder_0/A1 decoder_0/S0 decoder_0/gnd Gnd nfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1650 VDD decoder_0/nS1 decoder_0/a_115_n19# Gnd nfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1651 anding_0/EB3 VDD decoder_0/gnd Gnd nfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+** SOURCE/DRAIN TIED
+M1652 VDD decoder_0/A1 VDD decoder_0/w_n32_n2# pfet w=5 l=4
++  ad=0 pd=0 as=0 ps=0
+M1653 D0 VDD VDD decoder_0/w_56_0# pfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1654 decoder_0/nS1 decoder_0/S1 VDD decoder_0/w_n31_n66# pfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+M1655 decoder_0/nS1 decoder_0/S1 decoder_0/gnd Gnd nfet w=7 l=3
++  ad=35 pd=24 as=0 ps=0
+C0 comparator_0/AND5_0/w_n53_12# comparator_0/AND5_0/a_n25_20# 0.08fF
+C1 GND comparator_0/XNOR_2/XOR_0/a_n5_n29# 0.04fF
+C2 comparator_0/NOT_6/in comparator_0/AND4_2/A 0.02fF
+C3 anding_0/w_471_n46# anding_0/vdd 0.15fF
+C4 addersub_0/XOR_1/w_n20_n60# addersub_0/XOR_1/a_n57_n8# 0.07fF
+C5 addersub_0/XOR_2/Y addersub_0/fulladder_2/XOR_0/w_n20_n60# 0.08fF
+C6 addersub_0/fulladder_1/XOR_1/A addersub_0/fulladder_1/XOR_0/a_n5_n54# 0.08fF
+C7 addersub_0/fulladder_1/OR2_1/a_n13_10# addersub_0/fulladder_2/D1 0.07fF
+C8 comparator_0/XNOR_3/NOT_0/w_n9_1# comparator_0/XNOR_3/XOR_0/Y 0.06fF
+C9 addersub_0/fulladder_1/AND2_2/w_0_33# addersub_0/fulladder_1/D1 0.11fF
+C10 addersub_0/XOR_3/a_n5_n29# GND 0.04fF
+C11 comparator_0/OR4_1/B VDD 0.10fF
+C12 addersub_0/fulladder_3/XOR_0/w_n72_n14# addersub_0/fulladder_3/XOR_0/a_n57_n8# 0.02fF
+C13 anding_0/w_630_30# anding_0/B0o 0.03fF
+C14 addersub_0/fulladder_0/XOR_1/w_32_n14# VDD 0.09fF
+C15 comparator_0/NOT_6/in comparator_0/NOT_6/gnd 0.01fF
+C16 comparator_0/OR4_0/D comparator_0/OR4_0/C 0.05fF
+C17 addersub_0/fulladder_2/AND2_2/w_68_30# VDD 0.14fF
+C18 comparator_0/AND5_0/gnd comparator_0/AND5_0/a_n25_n19# 0.03fF
+C19 anding_0/gnd IB2 0.05fF
+C20 addersub_0/fulladder_1/OR2_1/w_n19_2# addersub_0/fulladder_1/OR2_1/NORout 0.03fF
+C21 OR2_0/ORout IA3 0.16fF
+C22 addersub_0/fulladder_3/D1 addersub_0/fulladder_3/AND2_2/a_32_11# 0.05fF
+C23 comparator_0/AND3_0/a_8_20# comparator_0/NOT_1/out 0.16fF
+C24 addersub_0/fulladder_0/XOR_1/a_n5_n54# VDD 0.05fF
+C25 B2 comparator_0/A1B1out 0.69fF
+C26 comparator_0/AND3_1/a_8_20# comparator_0/A3B3out 0.20fF
+C27 addersub_0/fulladder_1/OR2_1/a_n13_n20# addersub_0/fulladder_1/OR2_1/D1 0.09fF
+C28 addersub_0/fulladder_1/XOR_1/A addersub_0/fulladder_1/D1 0.02fF
+C29 comparator_0/nB3 comparator_0/NOT_0/in 0.02fF
+C30 VDD comparator_0/A2B2out 0.38fF
+C31 addersub_0/fulladder_0/OR2_1/w_35_2# addersub_0/fulladder_0/OR2_1/a_n13_10# 0.05fF
+C32 addersub_0/fulladder_0/OR2_1/w_n19_2# addersub_0/fulladder_0/OR2_1/a_1_10# 0.01fF
+C33 A3 VDD 1.03fF
+C34 addersub_0/enable_1/w_334_0# addersub_0/enable_1/B1out 0.03fF
+C35 comparator_0/XNOR_1/XOR_0/a_n5_12# VDD 0.28fF
+C36 addersub_0/fulladder_2/OR2_1/D0 addersub_0/XOR_3/B 0.01fF
+C37 enable_0/w_56_0# enable_0/A0out 0.03fF
+C38 enable_0/w_366_3# enable_0/EB3 0.12fF
+C39 decoder_0/w_n31_n66# decoder_0/S1 0.09fF
+C40 anding_0/vdd IB2 0.31fF
+C41 comparator_0/NOT_2/in comparator_0/NOT_2/gnd 0.01fF
+C42 comparator_0/NOT_1/out VDD 0.07fF
+C43 addersub_0/enable_1/w_245_0# OR2_0/ORout 0.11fF
+C44 addersub_0/XOR_1/w_n20_n60# VDD 0.09fF
+C45 addersub_0/fulladder_1/XOR_1/a_n5_n29# GND 0.04fF
+C46 comparator_0/OR4_0/D GND 0.10fF
+C47 OR2_0/ORout IA0 0.15fF
+C48 addersub_0/XOR_2/a_n57_n8# GND 0.18fF
+C49 addersub_0/fulladder_3/OR2_1/a_n13_10# GND 0.19fF
+C50 comparator_0/AND4_0/D VDD 0.22fF
+C51 addersub_0/fulladder_0/XOR_0/w_32_n14# addersub_0/fulladder_0/XOR_0/a_n5_n54# 0.07fF
+C52 enable_0/w_56_0# B2 0.33fF
+C53 addersub_0/fulladder_2/OR2_1/D1 VDD 0.10fF
+C54 comparator_0/XNOR_0/NOT_0/w_n9_1# comparator_0/XNOR_0/XOR_0/Y 0.06fF
+C55 decoder_0/S1 decoder_0/nS1 0.03fF
+C56 opX2 GND 0.10fF
+C57 addersub_0/XOR_2/a_n5_n13# GND 0.04fF
+C58 addersub_0/fulladder_2/XOR_0/a_47_n33# GND 0.04fF
+C59 addersub_0/fulladder_2/XOR_1/A addersub_0/fulladder_2/XOR_1/w_n20_6# 0.08fF
+C60 addersub_0/fulladder_1/OR2_1/a_n13_10# addersub_0/fulladder_1/OR2_1/w_n19_2# 0.07fF
+C61 enable_0/w_618_0# B2 0.29fF
+C62 decoder_0/A1 decoder_0/nS1 0.04fF
+C63 addersub_0/fulladder_0/XOR_0/w_n72_n14# VDD 0.09fF
+C64 addersub_0/fulladder_0/XOR_1/w_n20_n60# OR2_0/D1 0.08fF
+C65 enable_0/w_524_0# enable_0/B2out 0.03fF
+C66 decoder_0/w_n32_n2# decoder_0/nS1 0.11fF
+C67 addersub_0/fulladder_2/XOR_1/A addersub_0/fulladder_2/XOR_1/a_n5_12# 0.08fF
+C68 IB0 IB3 0.01fF
+C69 IB1 IB2 0.01fF
+C70 IA1 IA3 0.11fF
+C71 enable_0/A0out B2 0.09fF
+C72 addersub_0/fulladder_2/XOR_1/A GND 0.10fF
+C73 addersub_0/XOR_3/B IB2 0.15fF
+C74 comparator_0/AND5_0/w_n53_12# comparator_0/A2B2out 0.10fF
+C75 opY0 GND 0.04fF
+C76 GND comparator_0/A1B1out 0.10fF
+C77 comparator_0/AND3_1/w_60_12# comparator_0/AND3_1/a_8_20# 0.07fF
+C78 comparator_0/AND3_1/w_n19_12# comparator_0/AND3_1/vdd 0.09fF
+C79 OR2_0/w_n19_2# D0 0.08fF
+C80 comparator_0/nA2 VDD 0.07fF
+C81 addersub_0/fulladder_1/XOR_0/a_n57_n8# GND 0.18fF
+C82 comparator_0/nB3 GND 0.10fF
+C83 enable_0/EB3 enable_0/a_393_n19# 0.05fF
+C84 addersub_0/fulladder_2/OR2_1/a_n13_n20# addersub_0/fulladder_2/OR2_1/NORout 0.14fF
+C85 comparator_0/AND5_0/vdd comparator_0/A3B3out 0.09fF
+C86 comparator_0/NOT_4/w_n9_1# VDD 0.05fF
+C87 comparator_0/AND5_0/a_n25_20# comparator_0/A2B2out 0.16fF
+C88 addersub_0/fulladder_2/D1 addersub_0/XOR_3/B 0.02fF
+C89 D0 decoder_0/S1 0.10fF
+C90 addersub_0/fulladder_2/XOR_0/w_n20_6# addersub_0/fulladder_2/XOR_0/a_n5_12# 0.02fF
+C91 OR2_0/ORout addersub_0/enable_1/a_209_n19# 0.05fF
+C92 comparator_0/AND3_1/a_8_20# comparator_0/AND3_1/gnd 0.02fF
+C93 comparator_0/OR4_0/w_n26_12# comparator_0/OR4_0/n 0.03fF
+C94 comparator_0/AND4_1/w_n20_33# comparator_0/A3B3out 0.12fF
+C95 addersub_0/fulladder_1/XOR_0/a_n5_n13# GND 0.04fF
+C96 addersub_0/fulladder_3/XOR_1/w_32_n14# VDD 0.09fF
+C97 addersub_0/fulladder_0/XOR_1/A VDD 1.05fF
+C98 IA0 IA1 0.10fF
+C99 addersub_0/XOR_2/w_n20_n60# addersub_0/XOR_2/a_n57_n8# 0.07fF
+C100 addersub_0/fulladder_0/OR2_1/D0 OR2_0/D1 0.01fF
+C101 B2 comparator_0/XNOR_3/XOR_0/w_n20_n60# 0.08fF
+C102 comparator_0/XNOR_3/XOR_0/w_32_n14# VDD 0.09fF
+C103 comparator_0/XNOR_1/XOR_0/a_47_n33# GND 0.04fF
+C104 comparator_0/OR4_0/n comparator_0/OR4_0/vdd 0.02fF
+C105 addersub_0/fulladder_0/OR2_1/D0 GND 0.10fF
+C106 addersub_0/fulladder_3/XOR_1/w_n72_n14# addersub_0/fulladder_3/XOR_1/a_n57_n8# 0.02fF
+C107 addersub_0/fulladder_3/XOR_1/a_n5_n54# VDD 0.05fF
+C108 comparator_0/XNOR_3/XOR_0/a_n5_n54# VDD 0.05fF
+C109 anding_0/w_536_30# anding_0/A1o 0.03fF
+C110 addersub_0/XOR_3/Y addersub_0/XOR_3/w_32_n14# 0.02fF
+C111 comparator_0/XNOR_1/XOR_0/Y comparator_0/A2B2out 0.02fF
+C112 anding_0/A1o anding_0/gnd 0.19fF
+C113 decoder_0/a_209_n19# decoder_0/S1 0.05fF
+C114 comparator_0/XNOR_3/XOR_0/w_n72_n14# comparator_0/XNOR_3/XOR_0/a_n57_n8# 0.02fF
+C115 enable_0/EB3 IA1 0.61fF
+C116 addersub_0/XOR_1/a_n57_n8# addersub_0/XOR_3/B 0.08fF
+C117 comparator_0/B3 comparator_0/NOT_4/out 0.02fF
+C118 addersub_0/XOR_3/Y addersub_0/XOR_3/a_n5_n54# 0.08fF
+C119 addersub_0/enable_1/w_618_0# addersub_0/XOR_3/B 0.33fF
+C120 OR2_0/NORout OR2_0/D1 0.21fF
+C121 anding_0/gnd anding_0/a_127_11# 0.02fF
+C122 addersub_0/fulladder_3/OR2_1/w_n19_2# addersub_0/fulladder_3/OR2_1/D1 0.08fF
+C123 comparator_0/AND2_2/a_32_11# GND 0.02fF
+C124 addersub_0/XOR_0/w_32_n14# VDD 0.09fF
+C125 addersub_0/enable_1/A1out GND 0.10fF
+C126 comparator_0/AND4_0/a_7_11# comparator_0/AND4_0/a_18_11# 0.03fF
+C127 comparator_0/NOT_5/w_n9_1# comparator_0/nA2 0.03fF
+C128 addersub_0/fulladder_2/AND2_3/a_32_11# addersub_0/XOR_3/B 0.05fF
+C129 comparator_0/XNOR_0/XOR_0/w_32_n14# VDD 0.09fF
+C130 enable_0/A0out GND 0.10fF
+C131 addersub_0/fulladder_0/OR2_1/a_n13_10# addersub_0/fulladder_1/D1 0.07fF
+C132 comparator_0/NOT_3/in comparator_0/AND5_0/D 0.02fF
+C133 anding_0/w_0_33# IB3 0.13fF
+C134 addersub_0/fulladder_0/XOR_0/a_n5_n54# GND 0.15fF
+C135 comparator_0/OR4_0/D comparator_0/AND2_1/w_68_30# 0.03fF
+C136 addersub_0/enable_1/A0out addersub_0/XOR_3/B 0.09fF
+C137 anding_0/gnd anding_0/a_311_n67# 0.02fF
+C138 anding_0/EB3 anding_0/a_683_11# 0.05fF
+C139 comparator_0/XNOR_2/XOR_0/w_n20_n60# VDD 0.09fF
+C140 B2 comparator_0/XNOR_1/XOR_0/w_n20_6# 0.08fF
+C141 anding_0/vdd anding_0/A1o 0.33fF
+C142 addersub_0/fulladder_1/OR2_1/D0 addersub_0/fulladder_2/D1 0.49fF
+C143 comparator_0/XNOR_0/XOR_0/a_n5_n54# VDD 0.05fF
+C144 B0 IB2 0.02fF
+C145 addersub_0/XOR_3/w_n20_n60# VDD 0.09fF
+C146 addersub_0/fulladder_1/XOR_1/A addersub_0/fulladder_1/XOR_1/w_n72_n14# 0.08fF
+C147 addersub_0/fulladder_1/AND2_3/w_0_33# VDD 0.14fF
+C148 decoder_0/S0 decoder_0/w_245_0# 0.12fF
+C149 comparator_0/AND2_2/w_0_33# comparator_0/B3 0.11fF
+C150 comparator_0/AND4_2/A VDD 0.33fF
+C151 B2 GND 5.17fF
+C152 anding_0/gnd anding_0/a_675_n68# 0.02fF
+C153 comparator_0/NOT_0/w_n9_1# VDD 0.05fF
+C154 comparator_0/AND4_2/w_68_30# comparator_0/OR4_1/D 0.03fF
+C155 comparator_0/OR4_1/n comparator_0/OR4_1/gnd 0.14fF
+C156 addersub_0/fulladder_0/XOR_1/w_32_n14# addersub_0/fulladder_0/XOR_1/a_n5_n54# 0.07fF
+C157 comparator_0/AND5_0/D comparator_0/A3B3out 0.06fF
+C158 anding_0/EB3 IA1 0.16fF
+C159 addersub_0/fulladder_3/XOR_0/w_n72_n14# VDD 0.09fF
+C160 addersub_0/enable_1/a_582_n19# GND 0.02fF
+C161 comparator_0/AND5_1/w_n53_12# B0 0.08fF
+C162 enable_0/a_20_n19# GND 0.02fF
+C163 addersub_0/XOR_0/a_n57_n8# VDD 0.43fF
+C164 anding_0/w_535_n49# anding_0/vdd 0.16fF
+C165 addersub_0/fulladder_3/AND2_2/w_0_33# VDD 0.14fF
+C166 addersub_0/XOR_3/B VDD 5.93fF
+C167 opY3 GND 0.04fF
+C168 addersub_0/XOR_0/Y addersub_0/fulladder_0/XOR_0/a_n57_n8# 0.08fF
+C169 comparator_0/AND4_1/C VDD 0.15fF
+C170 comparator_0/A3B3out comparator_0/A1B1out 0.35fF
+C171 comparator_0/OR4_1/gnd comparator_0/OR4_1/E 0.09fF
+C172 B0 comparator_0/AND5_1/a_n25_20# 0.17fF
+C173 comparator_0/AND5_1/w_60_12# comparator_0/OR4_1/E 0.03fF
+C174 enable_0/a_671_n19# GND 0.02fF
+C175 addersub_0/XOR_0/w_n72_n14# OR2_0/D1 0.08fF
+C176 A3 comparator_0/A2B2out 0.10fF
+C177 comparator_0/XNOR_0/XOR_0/w_n72_n14# comparator_0/XNOR_0/XOR_0/a_n57_n8# 0.02fF
+C178 comparator_0/OR4_0/C GND 0.10fF
+C179 addersub_0/fulladder_1/XOR_0/w_n20_n60# addersub_0/fulladder_1/XOR_0/a_n57_n8# 0.07fF
+C180 comparator_0/AND5_1/a_n25_20# comparator_0/AND5_1/gnd 0.02fF
+C181 addersub_0/fulladder_1/XOR_1/w_n20_n60# VDD 0.09fF
+C182 anding_0/B2o IA2 0.02fF
+C183 comparator_0/XNOR_0/XOR_0/a_n57_n8# comparator_0/XNOR_0/XOR_0/B 0.08fF
+C184 comparator_0/NOT_5/in comparator_0/NOT_5/gnd 0.01fF
+C185 addersub_0/fulladder_3/XOR_1/A VDD 1.05fF
+C186 comparator_0/XNOR_2/XOR_0/w_n20_n60# comparator_0/XNOR_2/XOR_0/a_n57_n8# 0.07fF
+C187 comparator_0/AND5_1/gnd comparator_0/AND5_1/a_21_n19# 0.03fF
+C188 addersub_0/fulladder_3/OR2_1/D0 GND 0.10fF
+C189 addersub_0/fulladder_2/XOR_1/w_n20_6# addersub_0/fulladder_2/XOR_1/a_n5_12# 0.02fF
+C190 opY1 VDD 0.05fF
+C191 comparator_0/AND4_1/B comparator_0/AND4_1/a_7_11# 0.04fF
+C192 addersub_0/fulladder_3/D1 addersub_0/fulladder_3/XOR_1/w_n20_n60# 0.08fF
+C193 addersub_0/XOR_2/w_32_n14# VDD 0.09fF
+C194 addersub_0/fulladder_0/AND2_3/a_32_11# GND 0.02fF
+C195 addersub_0/fulladder_2/XOR_0/a_n57_n8# VDD 0.43fF
+C196 addersub_0/fulladder_1/AND2_3/w_0_33# addersub_0/XOR_1/Y 0.11fF
+C197 addersub_0/XOR_3/w_n20_n60# addersub_0/XOR_3/a_n57_n8# 0.07fF
+C198 anding_0/gnd IA2 0.05fF
+C199 addersub_0/fulladder_1/OR2_1/w_n19_2# addersub_0/fulladder_1/OR2_1/D0 0.08fF
+C200 OR2_0/D1 GND 1.51fF
+C201 addersub_0/fulladder_2/XOR_1/a_n5_12# GND 0.04fF
+C202 addersub_0/XOR_1/w_n72_n14# addersub_0/XOR_1/a_n57_n8# 0.02fF
+C203 OR2_0/ORout IB2 0.15fF
+C204 addersub_0/enable_1/w_n12_3# addersub_0/XOR_3/B 0.14fF
+C205 addersub_0/XOR_2/a_n5_n54# VDD 0.05fF
+C206 addersub_0/XOR_2/Y addersub_0/fulladder_2/XOR_0/w_n72_n14# 0.07fF
+C207 decoder_0/a_20_n19# decoder_0/nS1 0.05fF
+C208 addersub_0/fulladder_0/OR2_1/NORout addersub_0/fulladder_0/OR2_1/D1 0.21fF
+C209 comparator_0/OR4_1/C comparator_0/AND3_1/w_60_12# 0.03fF
+C210 addersub_0/fulladder_2/XOR_1/a_n57_n33# GND 0.04fF
+C211 comparator_0/NOT_3/w_n9_1# VDD 0.05fF
+C212 anding_0/w_346_30# anding_0/vdd 0.12fF
+C213 addersub_0/fulladder_1/OR2_1/D0 VDD 0.10fF
+C214 addersub_0/XOR_3/a_n57_n8# addersub_0/XOR_3/B 0.08fF
+C215 addersub_0/XOR_0/Y addersub_0/XOR_0/a_n5_n54# 0.08fF
+C216 addersub_0/XOR_1/Y addersub_0/XOR_3/B 0.20fF
+C217 addersub_0/fulladder_0/XOR_1/w_n20_6# VDD 0.09fF
+C218 addersub_0/fulladder_3/XOR_0/a_n5_n54# GND 0.15fF
+C219 comparator_0/OR4_0/B comparator_0/OR4_0/C 0.03fF
+C220 comparator_0/XNOR_0/NOT_0/gnd comparator_0/A3B3out 0.08fF
+C221 addersub_0/fulladder_3/XOR_0/w_32_n14# addersub_0/fulladder_3/XOR_0/a_n5_n54# 0.07fF
+C222 anding_0/vdd IA2 0.29fF
+C223 comparator_0/OR4_1/n comparator_0/OR4_1/D 0.15fF
+C224 addersub_0/fulladder_3/D1 addersub_0/fulladder_3/OR2_1/D0 0.01fF
+C225 addersub_0/fulladder_0/XOR_1/a_n5_12# VDD 0.28fF
+C226 addersub_0/fulladder_3/OR2_1/NORout addersub_0/fulladder_3/OR2_1/ORout 0.03fF
+C227 B2 comparator_0/A3B3out 0.95fF
+C228 enable_0/w_618_0# IB3 0.12fF
+C229 comparator_0/XNOR_1/XOR_0/w_n72_n14# comparator_0/XNOR_1/XOR_0/a_n57_n8# 0.02fF
+C230 addersub_0/fulladder_0/OR2_1/w_n19_2# addersub_0/fulladder_0/OR2_1/NORout 0.03fF
+C231 addersub_0/XOR_0/a_n57_n8# addersub_0/XOR_0/w_n20_6# 0.07fF
+C232 addersub_0/fulladder_1/XOR_0/w_32_n14# VDD 0.09fF
+C233 comparator_0/AND2_1/w_0_33# VDD 0.14fF
+C234 comparator_0/AND4_1/w_n20_33# comparator_0/AND4_1/B 0.09fF
+C235 comparator_0/XNOR_1/XOR_0/a_n57_n8# VDD 0.43fF
+C236 addersub_0/fulladder_3/D1 GND 1.51fF
+C237 addersub_0/fulladder_1/XOR_0/a_n5_n54# VDD 0.05fF
+C238 comparator_0/AND4_2/a_32_11# comparator_0/A2B2out 0.05fF
+C239 enable_0/w_245_0# enable_0/EB3 0.12fF
+C240 addersub_0/enable_1/w_429_0# addersub_0/enable_1/A2out 0.03fF
+C241 addersub_0/XOR_1/w_n72_n14# VDD 0.09fF
+C242 B2 IB3 0.65fF
+C243 comparator_0/AND3_0/w_60_12# comparator_0/AND3_0/a_8_20# 0.07fF
+C244 comparator_0/AND3_0/w_n19_12# comparator_0/AND3_0/vdd 0.09fF
+C245 comparator_0/XNOR_3/XOR_0/Y VDD 0.05fF
+C246 anding_0/w_105_n44# anding_0/B3o 0.11fF
+C247 OR2_0/w_35_2# OR2_0/a_n13_10# 0.05fF
+C248 OR2_0/w_n19_2# OR2_0/a_1_10# 0.01fF
+C249 IB1 IA2 0.01fF
+C250 IB0 IA3 0.01fF
+C251 IA1 IB2 0.11fF
+C252 addersub_0/fulladder_0/XOR_0/w_32_n14# addersub_0/fulladder_0/XOR_0/a_n5_12# 0.08fF
+C253 addersub_0/XOR_3/B IA2 0.15fF
+C254 addersub_0/enable_1/w_618_0# OR2_0/ORout 0.11fF
+C255 addersub_0/fulladder_0/AND2_2/w_68_30# addersub_0/fulladder_0/OR2_1/D0 0.03fF
+C256 comparator_0/nB3 comparator_0/NOT_0/gnd 0.08fF
+C257 addersub_0/fulladder_2/XOR_0/w_n20_6# addersub_0/XOR_3/B 0.08fF
+C258 comparator_0/B3 comparator_0/A1B1out 0.12fF
+C259 enable_0/EB3 decoder_0/w_245_0# 0.03fF
+C260 comparator_0/AND3_0/a_8_20# comparator_0/AND3_0/gnd 0.02fF
+C261 enable_0/w_334_0# enable_0/B1out 0.03fF
+C262 decoder_0/S1 decoder_0/w_245_0# 0.12fF
+C263 comparator_0/OR4_0/n comparator_0/OR4_0/E 0.19fF
+C264 addersub_0/fulladder_2/XOR_0/a_n5_n29# GND 0.04fF
+C265 decoder_0/gnd decoder_0/a_298_n19# 0.02fF
+C266 enable_0/w_429_0# B2 0.28fF
+C267 addersub_0/fulladder_1/D1 VDD 0.64fF
+C268 addersub_0/fulladder_1/OR2_1/D0 addersub_0/XOR_1/Y 0.01fF
+C269 VDD decoder_0/w_n31_n66# 0.06fF
+C270 addersub_0/enable_1/w_56_0# addersub_0/XOR_3/B 0.32fF
+C271 addersub_0/fulladder_2/XOR_0/a_n5_12# addersub_0/XOR_3/B 0.08fF
+C272 comparator_0/A2 B2 0.15fF
+C273 addersub_0/fulladder_3/OR2_1/a_n13_10# addersub_0/fulladder_3/OR2_1/ORout 0.07fF
+C274 addersub_0/fulladder_0/XOR_1/w_n72_n14# OR2_0/D1 0.07fF
+C275 anding_0/w_283_n45# anding_0/A2o 0.12fF
+C276 addersub_0/fulladder_1/XOR_1/w_n20_n60# addersub_0/fulladder_1/XOR_1/a_n57_n8# 0.07fF
+C277 comparator_0/XNOR_2/NOT_0/w_n9_1# comparator_0/XNOR_2/XOR_0/Y 0.06fF
+C278 OR2_0/a_n13_10# OR2_0/ORout 0.07fF
+C279 addersub_0/fulladder_3/AND2_3/a_32_11# GND 0.02fF
+C280 IA0 IB0 0.16fF
+C281 comparator_0/XNOR_0/XOR_0/Y VDD 0.05fF
+C282 addersub_0/fulladder_3/OR2_1/NORout addersub_0/fulladder_3/OR2_1/D1 0.21fF
+C283 VDD decoder_0/nS1 0.39fF
+C284 GND comparator_0/A3B3out 0.25fF
+C285 enable_0/EB3 enable_0/a_209_n19# 0.05fF
+C286 addersub_0/fulladder_0/XOR_1/a_47_n33# GND 0.04fF
+C287 OR2_0/ORout addersub_0/enable_1/a_20_n19# 0.05fF
+C288 enable_0/A2out B2 0.09fF
+C289 addersub_0/fulladder_2/XOR_0/w_n20_6# addersub_0/fulladder_2/XOR_0/a_n57_n8# 0.07fF
+C290 addersub_0/XOR_1/Y addersub_0/fulladder_1/XOR_0/a_n5_n54# 0.08fF
+C291 B2 comparator_0/AND3_1/gnd 0.06fF
+C292 comparator_0/XNOR_2/XOR_0/w_n20_6# comparator_0/XNOR_2/XOR_0/a_n5_12# 0.02fF
+C293 comparator_0/AND3_1/a_8_20# comparator_0/AND3_1/vdd 0.05fF
+C294 comparator_0/OR4_0/w_n26_12# comparator_0/OR4_0/D 0.09fF
+C295 addersub_0/fulladder_0/OR2_1/D0 addersub_0/fulladder_0/OR2_1/D1 0.05fF
+C296 anding_0/w_68_30# anding_0/vdd 0.28fF
+C297 enable_0/EB3 IB0 0.73fF
+C298 addersub_0/fulladder_0/AND2_2/w_0_33# VDD 0.14fF
+C299 comparator_0/NOT_4/out comparator_0/NOT_4/gnd 0.08fF
+C300 addersub_0/XOR_2/w_n72_n14# addersub_0/XOR_2/a_n57_n8# 0.02fF
+C301 addersub_0/fulladder_3/XOR_1/w_n20_6# VDD 0.09fF
+C302 OR2_0/D1 decoder_0/gnd 0.26fF
+C303 B3 B2 0.83fF
+C304 addersub_0/fulladder_2/XOR_0/w_n20_n60# addersub_0/fulladder_2/XOR_0/a_n5_n54# 0.02fF
+C305 OR2_0/ORout addersub_0/enable_1/a_671_n19# 0.05fF
+C306 B2 comparator_0/XNOR_3/XOR_0/w_n72_n14# 0.15fF
+C307 comparator_0/OR4_0/D comparator_0/OR4_0/vdd 0.06fF
+C308 comparator_0/XNOR_3/XOR_0/w_n20_6# VDD 0.09fF
+C309 comparator_0/B3 comparator_0/AND2_2/a_32_11# 0.05fF
+C310 comparator_0/AND4_1/C comparator_0/A2B2out 0.07fF
+C311 comparator_0/XNOR_1/XOR_0/a_n5_n29# GND 0.04fF
+C312 comparator_0/AND3_1/gnd comparator_0/AND3_1/a_21_n19# 0.03fF
+C313 addersub_0/fulladder_2/AND2_3/w_68_30# VDD 0.14fF
+C314 anding_0/B2o anding_0/gnd 0.20fF
+C315 GND IB3 0.07fF
+C316 enable_0/w_151_0# IA1 0.12fF
+C317 addersub_0/fulladder_3/XOR_1/a_n5_12# VDD 0.28fF
+C318 comparator_0/NOT_0/in comparator_0/NOT_0/gnd 0.01fF
+C319 addersub_0/XOR_1/a_n5_n54# GND 0.15fF
+C320 comparator_0/XNOR_3/XOR_0/a_n5_12# VDD 0.28fF
+C321 comparator_0/OR4_0/n comparator_0/OR4_0/gnd 0.14fF
+C322 D0 VDD 0.09fF
+C323 addersub_0/fulladder_1/D1 addersub_0/XOR_1/Y 0.62fF
+C324 addersub_0/fulladder_3/XOR_1/w_32_n14# addersub_0/fulladder_3/XOR_1/a_n5_n54# 0.07fF
+C325 addersub_0/fulladder_0/OR2_1/w_n19_2# addersub_0/fulladder_0/OR2_1/D0 0.08fF
+C326 addersub_0/XOR_1/w_n20_n60# addersub_0/XOR_3/B 0.08fF
+C327 B2 comparator_0/B3 0.01fF
+C328 OR2_0/D1 decoder_0/w_151_0# 0.03fF
+C329 B0 IA2 0.17fF
+C330 comparator_0/B3 comparator_0/NOT_4/in 0.01fF
+C331 decoder_0/S0 decoder_0/w_56_0# 0.11fF
+C332 addersub_0/enable_1/w_429_0# addersub_0/XOR_3/B 0.32fF
+C333 comparator_0/XNOR_3/XOR_0/w_32_n14# comparator_0/XNOR_3/XOR_0/a_n5_n54# 0.07fF
+C334 anding_0/EB3 anding_0/a_221_11# 0.05fF
+C335 comparator_0/OR4_1/w_n26_12# comparator_0/OR4_1/B 0.10fF
+C336 anding_0/vdd anding_0/B2o 0.32fF
+C337 comparator_0/XNOR_0/XOR_0/w_n20_6# VDD 0.09fF
+C338 anding_0/EB3 IB0 0.15fF
+C339 addersub_0/XOR_3/Y addersub_0/fulladder_3/XOR_0/a_n57_n8# 0.08fF
+C340 addersub_0/enable_1/w_n12_3# OR2_0/ORout 0.11fF
+C341 addersub_0/fulladder_0/XOR_0/a_n5_12# GND 0.04fF
+C342 anding_0/gnd anding_0/a_405_11# 0.02fF
+C343 anding_0/EB3 anding_0/a_500_11# 0.05fF
+C344 comparator_0/OR4_1/B comparator_0/OR4_1/vdd 0.08fF
+C345 comparator_0/OR4_1/C comparator_0/OR4_1/n 0.15fF
+C346 addersub_0/fulladder_0/XOR_0/w_n72_n14# addersub_0/XOR_3/B 0.08fF
+C347 comparator_0/XNOR_0/XOR_0/a_n5_12# VDD 0.28fF
+C348 addersub_0/fulladder_0/XOR_0/a_n57_n33# GND 0.04fF
+C349 B2 comparator_0/XNOR_2/XOR_0/a_n5_n54# 0.08fF
+C350 comparator_0/AND4_2/w_n20_33# VDD 0.22fF
+C351 addersub_0/XOR_3/w_n72_n14# VDD 0.09fF
+C352 anding_0/gnd anding_0/a_499_n68# 0.02fF
+C353 anding_0/w_536_30# anding_0/vdd 0.30fF
+C354 addersub_0/enable_1/A3out GND 0.10fF
+C355 comparator_0/OR4_1/vdd comparator_0/OR4_1/a_7_20# 0.02fF
+C356 anding_0/vdd anding_0/gnd 0.98fF
+C357 addersub_0/fulladder_2/OR2_1/w_n19_2# addersub_0/fulladder_2/OR2_1/a_1_10# 0.01fF
+C358 comparator_0/AND4_1/a_7_11# comparator_0/AND4_1/a_18_11# 0.03fF
+C359 enable_0/A2out GND 0.10fF
+C360 addersub_0/fulladder_0/XOR_1/w_32_n14# addersub_0/fulladder_0/XOR_1/a_n5_12# 0.08fF
+C361 addersub_0/fulladder_1/D1 addersub_0/fulladder_1/XOR_1/a_n57_n8# 0.08fF
+C362 comparator_0/AND4_0/a_18_11# comparator_0/A1B1out 0.05fF
+C363 addersub_0/enable_1/A2out addersub_0/XOR_3/B 0.09fF
+C364 addersub_0/fulladder_1/OR2_1/NORout addersub_0/fulladder_1/OR2_1/D0 0.24fF
+C365 addersub_0/enable_1/a_393_n19# GND 0.02fF
+C366 enable_0/w_366_3# IA2 0.12fF
+C367 comparator_0/AND4_2/a_18_11# GND 0.02fF
+C368 addersub_0/XOR_2/Y OR2_0/D1 0.10fF
+C369 B3 GND 0.10fF
+C370 addersub_0/enable_1/B3out addersub_0/XOR_3/B 0.09fF
+C371 addersub_0/XOR_2/Y GND 1.47fF
+C372 B2 comparator_0/AND4_1/B 0.06fF
+C373 addersub_0/XOR_0/Y addersub_0/fulladder_0/XOR_0/w_n20_n60# 0.08fF
+C374 B0 comparator_0/A2B2out 0.09fF
+C375 comparator_0/AND5_1/w_n53_12# comparator_0/AND5_1/vdd 0.15fF
+C376 comparator_0/AND5_1/w_60_12# comparator_0/AND5_1/a_n25_20# 0.07fF
+C377 enable_0/a_488_n19# GND 0.02fF
+C378 comparator_0/AND4_0/w_68_30# opX2 0.03fF
+C379 comparator_0/AND5_1/E comparator_0/NOT_7/gnd 0.08fF
+C380 addersub_0/XOR_0/a_47_n33# GND 0.04fF
+C381 addersub_0/fulladder_1/XOR_0/w_n72_n14# addersub_0/fulladder_1/XOR_0/a_n57_n8# 0.02fF
+C382 addersub_0/fulladder_3/XOR_1/a_47_n33# GND 0.04fF
+C383 comparator_0/AND2_1/w_0_33# A3 0.11fF
+C384 comparator_0/A2B2out comparator_0/AND5_1/gnd 0.08fF
+C385 comparator_0/AND5_1/a_n25_20# comparator_0/AND5_1/vdd 0.07fF
+C386 comparator_0/AND4_0/a_32_11# comparator_0/AND4_0/D 0.05fF
+C387 comparator_0/B3 GND 0.09fF
+C388 GND comparator_0/XNOR_3/XOR_0/a_47_n33# 0.04fF
+C389 anding_0/gnd IB1 0.05fF
+C390 addersub_0/fulladder_1/XOR_1/w_n72_n14# VDD 0.09fF
+C391 comparator_0/XNOR_0/XOR_0/w_32_n14# comparator_0/XNOR_0/XOR_0/a_n5_n54# 0.07fF
+C392 comparator_0/XNOR_0/XOR_0/w_n20_n60# comparator_0/XNOR_0/XOR_0/B 0.08fF
+C393 OR2_0/ORout IA2 0.18fF
+C394 B2 comparator_0/XNOR_2/XOR_0/w_n72_n14# 0.15fF
+C395 addersub_0/fulladder_1/D1 addersub_0/fulladder_1/AND2_2/a_32_11# 0.05fF
+C396 comparator_0/AND5_1/gnd comparator_0/AND5_1/a_n7_n19# 0.03fF
+C397 addersub_0/XOR_0/Y VDD 0.69fF
+C398 comparator_0/XNOR_1/XOR_0/w_n20_n60# comparator_0/XNOR_1/XOR_0/a_n5_n54# 0.02fF
+C399 addersub_0/XOR_0/w_n20_n60# addersub_0/XOR_0/a_n5_n54# 0.02fF
+C400 comparator_0/AND4_1/B comparator_0/NOT_2/w_n9_1# 0.03fF
+C401 anding_0/w_0_33# anding_0/EB3 0.13fF
+C402 addersub_0/fulladder_2/XOR_1/w_n20_6# addersub_0/fulladder_2/XOR_1/a_n57_n8# 0.07fF
+C403 addersub_0/fulladder_3/D1 addersub_0/fulladder_3/XOR_1/w_n72_n14# 0.07fF
+C404 addersub_0/fulladder_0/OR2_1/D1 GND 0.10fF
+C405 addersub_0/enable_1/w_56_0# OR2_0/ORout 0.11fF
+C406 addersub_0/XOR_2/w_n20_6# VDD 0.09fF
+C407 addersub_0/enable_1/w_524_0# IA3 0.11fF
+C408 comparator_0/XNOR_0/XOR_0/B GND 1.37fF
+C409 addersub_0/XOR_3/w_n72_n14# addersub_0/XOR_3/a_n57_n8# 0.02fF
+C410 addersub_0/fulladder_2/XOR_0/w_n20_n60# VDD 0.09fF
+C411 addersub_0/fulladder_2/XOR_1/w_n20_n60# addersub_0/fulladder_2/XOR_1/a_n5_n54# 0.02fF
+C412 addersub_0/fulladder_2/XOR_1/w_32_n14# opY2 0.02fF
+C413 comparator_0/NOT_1/in comparator_0/NOT_1/out 0.02fF
+C414 addersub_0/fulladder_2/XOR_1/a_n57_n8# GND 0.18fF
+C415 anding_0/vdd IB1 0.32fF
+C416 comparator_0/XNOR_2/XOR_0/a_n5_n54# GND 0.15fF
+C417 addersub_0/XOR_2/a_n5_12# VDD 0.28fF
+C418 comparator_0/XNOR_0/XOR_0/a_47_n33# GND 0.04fF
+C419 addersub_0/fulladder_2/XOR_1/a_n5_n54# opY2 0.08fF
+C420 addersub_0/XOR_3/a_n5_n54# GND 0.15fF
+C421 addersub_0/fulladder_2/XOR_1/a_n5_n13# GND 0.04fF
+C422 comparator_0/AND5_0/w_60_12# comparator_0/OR4_0/E 0.03fF
+C423 comparator_0/NOT_6/gnd comparator_0/AND4_2/A 0.10fF
+C424 anding_0/w_441_30# anding_0/vdd 0.28fF
+C425 addersub_0/XOR_1/w_32_n14# addersub_0/XOR_1/a_n5_n54# 0.07fF
+C426 addersub_0/XOR_3/w_n20_n60# addersub_0/XOR_3/B 0.08fF
+C427 addersub_0/fulladder_1/AND2_3/w_0_33# addersub_0/XOR_3/B 0.11fF
+C428 comparator_0/XNOR_3/XOR_0/Y comparator_0/AND4_0/D 0.02fF
+C429 addersub_0/fulladder_3/XOR_0/a_n5_12# GND 0.04fF
+C430 comparator_0/NOT_6/w_n9_1# comparator_0/NOT_6/in 0.06fF
+C431 comparator_0/OR4_0/w_n26_12# comparator_0/OR4_0/C 0.08fF
+C432 comparator_0/AND5_0/a_n25_20# comparator_0/AND5_0/gnd 0.02fF
+C433 addersub_0/fulladder_3/XOR_0/w_32_n14# addersub_0/fulladder_3/XOR_0/a_n5_12# 0.08fF
+C434 comparator_0/AND4_1/B GND 0.02fF
+C435 addersub_0/fulladder_3/XOR_0/w_n72_n14# addersub_0/XOR_3/B 0.08fF
+C436 comparator_0/XNOR_2/XOR_0/Y comparator_0/A1B1out 0.02fF
+C437 addersub_0/fulladder_3/AND2_2/w_68_30# addersub_0/fulladder_3/OR2_1/D0 0.03fF
+C438 addersub_0/fulladder_0/XOR_1/a_n57_n8# VDD 0.43fF
+C439 addersub_0/fulladder_0/XOR_1/A addersub_0/fulladder_0/XOR_1/w_n20_6# 0.08fF
+C440 addersub_0/fulladder_3/XOR_0/a_n57_n33# GND 0.04fF
+C441 addersub_0/fulladder_3/OR2_1/NORout addersub_0/fulladder_3/OR2_1/w_35_2# 0.10fF
+C442 B2 IA3 0.85fF
+C443 comparator_0/AND5_0/gnd comparator_0/AND5_0/a_21_n19# 0.03fF
+C444 addersub_0/fulladder_1/XOR_0/w_n20_6# VDD 0.09fF
+C445 addersub_0/XOR_0/a_n57_n8# addersub_0/XOR_3/B 0.08fF
+C446 IA1 IA2 0.14fF
+C447 IB0 IB2 0.01fF
+C448 addersub_0/fulladder_2/AND2_2/a_32_11# GND 0.02fF
+C449 addersub_0/fulladder_0/XOR_1/A addersub_0/fulladder_0/XOR_1/a_n5_12# 0.08fF
+C450 addersub_0/XOR_3/B IB1 0.15fF
+C451 comparator_0/AND3_0/gnd comparator_0/NOT_1/out 0.06fF
+C452 addersub_0/enable_1/w_245_0# addersub_0/enable_1/A1out 0.03fF
+C453 comparator_0/AND3_1/gnd comparator_0/A3B3out 0.08fF
+C454 comparator_0/XNOR_1/XOR_0/w_n20_n60# VDD 0.09fF
+C455 addersub_0/fulladder_1/XOR_0/a_n5_12# VDD 0.28fF
+C456 B3 comparator_0/A3B3out 0.12fF
+C457 comparator_0/AND4_2/a_18_11# comparator_0/A3B3out 0.05fF
+C458 enable_0/w_56_0# enable_0/EB3 0.12fF
+C459 addersub_0/fulladder_1/XOR_1/a_n5_n54# GND 0.15fF
+C460 comparator_0/XNOR_2/XOR_0/w_n20_6# VDD 0.09fF
+C461 addersub_0/XOR_2/w_n72_n14# OR2_0/D1 0.08fF
+C462 enable_0/w_618_0# enable_0/EB3 0.12fF
+C463 OR2_0/w_n19_2# OR2_0/NORout 0.03fF
+C464 addersub_0/fulladder_0/XOR_0/w_n20_6# addersub_0/fulladder_0/XOR_0/a_n5_12# 0.02fF
+C465 addersub_0/enable_1/w_429_0# OR2_0/ORout 0.11fF
+C466 comparator_0/AND4_0/w_n20_33# VDD 0.22fF
+C467 B2 IA0 0.18fF
+C468 addersub_0/fulladder_3/AND2_2/w_0_33# addersub_0/fulladder_3/XOR_1/A 0.11fF
+C469 comparator_0/AND3_0/a_8_20# comparator_0/AND3_0/vdd 0.05fF
+C470 addersub_0/fulladder_3/OR2_1/D0 addersub_0/fulladder_3/OR2_1/D1 0.05fF
+C471 addersub_0/fulladder_1/AND2_2/w_68_30# VDD 0.14fF
+C472 enable_0/w_334_0# B2 0.12fF
+C473 comparator_0/XNOR_3/XOR_0/w_32_n14# comparator_0/XNOR_3/XOR_0/Y 0.02fF
+C474 addersub_0/fulladder_3/OR2_1/a_n13_10# addersub_0/fulladder_3/OR2_1/w_35_2# 0.05fF
+C475 comparator_0/AND3_0/gnd comparator_0/AND3_0/a_21_n19# 0.03fF
+C476 enable_0/w_429_0# enable_0/A2out 0.03fF
+C477 addersub_0/XOR_2/a_47_n33# GND 0.04fF
+C478 addersub_0/fulladder_1/XOR_1/w_n72_n14# addersub_0/fulladder_1/XOR_1/a_n57_n8# 0.02fF
+C479 comparator_0/AND4_0/a_18_11# GND 0.02fF
+C480 addersub_0/XOR_3/Y VDD 0.69fF
+C481 enable_0/EB3 B2 4.41fF
+C482 A3 comparator_0/XNOR_0/XOR_0/w_n20_6# 0.08fF
+C483 addersub_0/fulladder_2/AND2_3/w_68_30# addersub_0/fulladder_2/OR2_1/D1 0.03fF
+C484 comparator_0/XNOR_1/XOR_0/Y comparator_0/XNOR_1/NOT_0/gnd 0.01fF
+C485 addersub_0/XOR_2/a_n5_n54# addersub_0/XOR_3/B 0.08fF
+C486 comparator_0/XNOR_3/XOR_0/a_n5_n54# comparator_0/XNOR_3/XOR_0/Y 0.08fF
+C487 addersub_0/fulladder_3/OR2_1/D1 GND 0.10fF
+C488 addersub_0/fulladder_2/D1 addersub_0/fulladder_2/XOR_1/a_n5_n54# 0.08fF
+C489 enable_0/B0out B2 0.09fF
+C490 A3 comparator_0/XNOR_0/XOR_0/a_n5_12# 0.08fF
+C491 comparator_0/AND4_2/w_n20_33# comparator_0/A2B2out 0.11fF
+C492 VDD decoder_0/w_245_0# 0.29fF
+C493 comparator_0/XNOR_2/NOT_0/w_n9_1# VDD 0.05fF
+C494 comparator_0/AND3_1/w_n19_12# comparator_0/nA2 0.08fF
+C495 addersub_0/fulladder_1/OR2_1/D0 addersub_0/XOR_3/B 0.01fF
+C496 addersub_0/fulladder_1/OR2_1/w_n19_2# addersub_0/fulladder_1/OR2_1/D1 0.08fF
+C497 GND IA3 0.24fF
+C498 enable_0/EB3 enable_0/a_20_n19# 0.05fF
+C499 decoder_0/S1 decoder_0/a_298_n19# 0.05fF
+C500 addersub_0/fulladder_2/OR2_1/NORout addersub_0/fulladder_3/D1 0.03fF
+C501 addersub_0/fulladder_0/XOR_1/a_n5_n29# GND 0.04fF
+C502 comparator_0/XNOR_2/XOR_0/w_n20_6# comparator_0/XNOR_2/XOR_0/a_n57_n8# 0.07fF
+C503 comparator_0/OR4_0/w_n26_12# comparator_0/OR4_0/B 0.09fF
+C504 enable_0/EB3 enable_0/a_671_n19# 0.05fF
+C505 addersub_0/fulladder_2/OR2_1/a_n13_10# GND 0.19fF
+C506 comparator_0/AND5_0/gnd comparator_0/A2B2out 0.06fF
+C507 comparator_0/NOT_4/in comparator_0/NOT_4/gnd 0.01fF
+C508 VDD comparator_0/NOT_4/out 0.25fF
+C509 addersub_0/XOR_1/w_n20_6# OR2_0/D1 0.08fF
+C510 OR2_0/ORout addersub_0/enable_1/a_488_n19# 0.05fF
+C511 B0 IB1 0.01fF
+C512 addersub_0/fulladder_1/OR2_1/D1 VDD 0.10fF
+C513 comparator_0/OR4_1/D VDD 0.10fF
+C514 comparator_0/OR4_0/B comparator_0/OR4_0/vdd 0.06fF
+C515 addersub_0/fulladder_1/XOR_0/a_47_n33# GND 0.04fF
+C516 addersub_0/fulladder_0/AND2_2/w_0_33# addersub_0/fulladder_0/XOR_1/A 0.11fF
+C517 addersub_0/XOR_2/w_32_n14# addersub_0/XOR_2/a_n5_n54# 0.07fF
+C518 addersub_0/XOR_1/a_n5_12# OR2_0/D1 0.08fF
+C519 addersub_0/fulladder_3/XOR_1/a_n57_n8# VDD 0.43fF
+C520 addersub_0/XOR_1/a_n5_12# GND 0.04fF
+C521 comparator_0/OR4_0/vdd comparator_0/OR4_0/a_7_20# 0.02fF
+C522 comparator_0/XNOR_3/XOR_0/a_n57_n8# VDD 0.43fF
+C523 GND IA0 0.14fF
+C524 decoder_0/S0 decoder_0/gnd 0.90fF
+C525 addersub_0/XOR_1/w_n72_n14# addersub_0/XOR_3/B 0.07fF
+C526 addersub_0/fulladder_3/XOR_1/w_32_n14# addersub_0/fulladder_3/XOR_1/a_n5_12# 0.08fF
+C527 addersub_0/fulladder_1/XOR_1/A GND 0.10fF
+C528 comparator_0/XNOR_0/XOR_0/w_32_n14# comparator_0/XNOR_0/XOR_0/Y 0.02fF
+C529 comparator_0/AND2_2/w_0_33# VDD 0.14fF
+C530 addersub_0/XOR_1/a_n57_n33# GND 0.04fF
+C531 addersub_0/fulladder_2/XOR_1/A addersub_0/fulladder_2/XOR_0/w_32_n14# 0.02fF
+C532 OR2_0/w_n19_2# OR2_0/D1 0.11fF
+C533 anding_0/w_378_33# anding_0/EB3 0.13fF
+C534 addersub_0/enable_1/w_334_0# addersub_0/XOR_3/B 0.12fF
+C535 comparator_0/XNOR_1/NOT_0/gnd comparator_0/A2B2out 0.08fF
+C536 anding_0/B0o anding_0/gnd 0.20fF
+C537 anding_0/EB3 anding_0/a_32_11# 0.05fF
+C538 addersub_0/XOR_0/a_n5_12# VDD 0.28fF
+C539 comparator_0/XNOR_3/XOR_0/w_32_n14# comparator_0/XNOR_3/XOR_0/a_n5_12# 0.08fF
+C540 OR2_0/D1 decoder_0/S1 0.10fF
+C541 comparator_0/XNOR_0/XOR_0/a_n5_n54# comparator_0/XNOR_0/XOR_0/Y 0.08fF
+C542 addersub_0/XOR_3/Y addersub_0/fulladder_3/XOR_0/w_n20_n60# 0.08fF
+C543 addersub_0/fulladder_0/XOR_0/a_n57_n8# GND 0.18fF
+C544 addersub_0/fulladder_0/OR2_1/w_35_2# addersub_0/fulladder_1/D1 0.03fF
+C545 addersub_0/fulladder_2/XOR_1/A addersub_0/fulladder_2/XOR_0/a_n5_n54# 0.08fF
+C546 addersub_0/fulladder_2/OR2_1/a_n13_10# addersub_0/fulladder_3/D1 0.07fF
+C547 B3 comparator_0/B3 0.07fF
+C548 addersub_0/fulladder_1/D1 addersub_0/XOR_3/B 0.02fF
+C549 anding_0/gnd anding_0/a_131_n66# 0.02fF
+C550 addersub_0/fulladder_2/AND2_2/w_0_33# addersub_0/fulladder_2/D1 0.11fF
+C551 addersub_0/enable_1/B1out GND 0.10fF
+C552 comparator_0/OR4_1/w_n26_12# comparator_0/OR4_1/vdd 0.09fF
+C553 comparator_0/OR4_1/w_60_12# comparator_0/OR4_1/n 0.07fF
+C554 comparator_0/XNOR_0/XOR_0/a_n57_n8# VDD 0.43fF
+C555 enable_0/B0out GND 0.10fF
+C556 GND comparator_0/XNOR_2/XOR_0/Y 0.04fF
+C557 addersub_0/fulladder_0/XOR_0/a_n5_n13# GND 0.04fF
+C558 addersub_0/fulladder_0/OR2_1/a_n13_n20# addersub_0/fulladder_1/D1 0.08fF
+C559 comparator_0/AND5_0/D comparator_0/NOT_3/gnd 0.08fF
+C560 addersub_0/enable_1/B0out addersub_0/XOR_3/B 0.09fF
+C561 B2 comparator_0/XNOR_2/XOR_0/a_n5_12# 0.08fF
+C562 anding_0/gnd anding_0/a_683_11# 0.02fF
+C563 addersub_0/fulladder_2/XOR_1/w_32_n14# VDD 0.09fF
+C564 anding_0/vdd anding_0/B0o 0.34fF
+C565 addersub_0/fulladder_2/OR2_1/w_n19_2# addersub_0/fulladder_2/OR2_1/NORout 0.03fF
+C566 addersub_0/fulladder_0/XOR_1/w_n20_6# addersub_0/fulladder_0/XOR_1/a_n5_12# 0.02fF
+C567 comparator_0/AND4_0/a_7_11# comparator_0/A2B2out 0.04fF
+C568 addersub_0/fulladder_2/XOR_1/a_n5_n54# VDD 0.05fF
+C569 addersub_0/fulladder_1/D1 addersub_0/fulladder_1/XOR_1/w_n20_n60# 0.08fF
+C570 addersub_0/fulladder_2/OR2_1/a_n13_n20# addersub_0/fulladder_2/OR2_1/D1 0.09fF
+C571 addersub_0/fulladder_2/XOR_1/A addersub_0/fulladder_2/D1 0.02fF
+C572 addersub_0/enable_1/a_209_n19# GND 0.02fF
+C573 comparator_0/NOT_6/w_n9_1# VDD 0.05fF
+C574 anding_0/gnd IA1 0.05fF
+C575 addersub_0/XOR_0/w_n20_n60# VDD 0.09fF
+C576 OR2_0/ORout IB1 0.17fF
+C577 OR2_0/ORout addersub_0/XOR_3/B 1.24fF
+C578 addersub_0/XOR_0/Y addersub_0/fulladder_0/XOR_0/w_n72_n14# 0.07fF
+C579 comparator_0/AND4_1/w_n20_33# VDD 0.22fF
+C580 anding_0/w_711_n49# opZ0 0.03fF
+C581 comparator_0/AND5_1/w_n53_12# comparator_0/A1B1out 0.08fF
+C582 enable_0/a_298_n19# GND 0.02fF
+C583 anding_0/w_163_30# anding_0/A3o 0.03fF
+C584 addersub_0/fulladder_1/OR2_1/w_35_2# addersub_0/fulladder_2/D1 0.03fF
+C585 addersub_0/XOR_0/a_n5_n29# GND 0.04fF
+C586 comparator_0/NOT_7/in comparator_0/NOT_7/gnd 0.01fF
+C587 addersub_0/fulladder_3/XOR_1/a_n5_n29# GND 0.04fF
+C588 addersub_0/fulladder_1/AND2_3/a_32_11# addersub_0/XOR_3/B 0.05fF
+C589 B0 comparator_0/AND5_1/gnd 0.06fF
+C590 comparator_0/A1B1out comparator_0/AND5_1/a_n25_20# 0.20fF
+C591 GND comparator_0/XNOR_3/XOR_0/a_n5_n29# 0.04fF
+C592 anding_0/w_346_30# anding_0/A2o 0.03fF
+C593 comparator_0/XNOR_0/XOR_0/w_n72_n14# comparator_0/XNOR_0/XOR_0/B 0.07fF
+C594 comparator_0/XNOR_0/XOR_0/w_32_n14# comparator_0/XNOR_0/XOR_0/a_n5_12# 0.08fF
+C595 comparator_0/AND4_1/a_18_11# GND 0.02fF
+C596 comparator_0/NOT_5/w_n9_1# comparator_0/NOT_5/in 0.06fF
+C597 anding_0/vdd IA1 0.28fF
+C598 addersub_0/fulladder_1/XOR_0/w_32_n14# addersub_0/fulladder_1/XOR_0/a_n5_n54# 0.07fF
+C599 addersub_0/XOR_0/a_n5_n54# GND 0.15fF
+C600 addersub_0/fulladder_1/D1 addersub_0/fulladder_1/OR2_1/D0 0.01fF
+C601 addersub_0/fulladder_0/AND2_3/w_0_33# VDD 0.14fF
+C602 anding_0/w_163_30# anding_0/EB3 0.13fF
+C603 comparator_0/AND4_1/w_68_30# comparator_0/OR4_0/C 0.03fF
+C604 addersub_0/fulladder_3/XOR_1/A addersub_0/fulladder_3/XOR_1/w_n20_6# 0.08fF
+C605 addersub_0/fulladder_2/OR2_1/a_n13_10# addersub_0/fulladder_2/OR2_1/w_n19_2# 0.07fF
+C606 IA3 IB3 0.12fF
+C607 comparator_0/XNOR_2/XOR_0/w_32_n14# comparator_0/XNOR_2/XOR_0/a_n5_n54# 0.07fF
+C608 anding_0/w_719_30# anding_0/vdd 0.12fF
+C609 comparator_0/AND4_0/w_n20_33# comparator_0/A2B2out 0.09fF
+C610 addersub_0/XOR_3/w_n20_6# OR2_0/D1 0.08fF
+C611 addersub_0/fulladder_2/XOR_0/w_n72_n14# VDD 0.09fF
+C612 comparator_0/AND4_2/w_n20_33# comparator_0/AND4_2/A 0.09fF
+C613 addersub_0/XOR_0/w_n20_6# addersub_0/XOR_0/a_n5_12# 0.02fF
+C614 comparator_0/OR4_0/D VDD 0.10fF
+C615 addersub_0/fulladder_3/XOR_1/A addersub_0/fulladder_3/XOR_1/a_n5_12# 0.08fF
+C616 comparator_0/XNOR_2/XOR_0/a_n5_12# GND 0.04fF
+C617 addersub_0/XOR_2/a_n57_n8# VDD 0.43fF
+C618 comparator_0/XNOR_0/XOR_0/a_n5_n29# GND 0.04fF
+C619 addersub_0/XOR_3/w_32_n14# addersub_0/XOR_3/a_n5_n54# 0.07fF
+C620 OR2_0/D1 addersub_0/XOR_3/a_n5_12# 0.08fF
+C621 addersub_0/fulladder_0/OR2_1/w_n19_2# addersub_0/fulladder_0/OR2_1/D1 0.08fF
+C622 addersub_0/XOR_3/a_n5_12# GND 0.04fF
+C623 addersub_0/fulladder_2/AND2_2/w_0_33# VDD 0.14fF
+C624 comparator_0/AND3_0/w_n19_12# comparator_0/A3B3out 0.08fF
+C625 B2 IB2 0.86fF
+C626 opY2 GND 0.04fF
+C627 comparator_0/AND5_0/w_n53_12# comparator_0/AND5_0/vdd 0.14fF
+C628 comparator_0/AND5_0/w_60_12# comparator_0/AND5_0/a_n25_20# 0.07fF
+C629 anding_0/w_347_n48# anding_0/vdd 0.16fF
+C630 GND comparator_0/XNOR_2/XOR_0/a_n57_n33# 0.04fF
+C631 addersub_0/XOR_1/w_32_n14# addersub_0/XOR_1/a_n5_12# 0.08fF
+C632 IB0 IA2 0.01fF
+C633 IA1 IB1 0.11fF
+C634 opX2 VDD 0.10fF
+C635 addersub_0/XOR_3/B IA1 0.15fF
+C636 addersub_0/XOR_3/w_n72_n14# addersub_0/XOR_3/B 0.07fF
+C637 addersub_0/fulladder_3/XOR_0/a_n57_n8# GND 0.18fF
+C638 addersub_0/fulladder_3/OR2_1/a_n13_n20# addersub_0/fulladder_3/OR2_1/NORout 0.14fF
+C639 IA0 IB3 0.10fF
+C640 comparator_0/XNOR_0/NOT_0/w_n9_1# comparator_0/A3B3out 0.03fF
+C641 comparator_0/AND4_0/w_n20_33# comparator_0/AND4_0/D 0.11fF
+C642 addersub_0/XOR_3/a_n57_n33# GND 0.04fF
+C643 comparator_0/AND5_0/a_n25_20# comparator_0/AND5_0/vdd 0.07fF
+C644 comparator_0/AND5_0/D VDD 0.07fF
+C645 addersub_0/fulladder_3/XOR_0/w_n20_6# addersub_0/fulladder_3/XOR_0/a_n5_12# 0.02fF
+C646 anding_0/w_257_30# anding_0/EB3 0.13fF
+C647 anding_0/w_441_30# IA1 0.12fF
+C648 addersub_0/XOR_0/Y addersub_0/XOR_0/w_32_n14# 0.02fF
+C649 addersub_0/fulladder_0/OR2_1/a_n13_10# GND 0.19fF
+C650 addersub_0/fulladder_0/XOR_1/w_n20_n60# VDD 0.09fF
+C651 addersub_0/enable_1/w_56_0# IB0 0.11fF
+C652 addersub_0/fulladder_3/XOR_0/a_n5_n13# GND 0.04fF
+C653 addersub_0/fulladder_2/XOR_1/A VDD 1.05fF
+C654 comparator_0/AND5_0/gnd comparator_0/AND5_0/a_n7_n19# 0.03fF
+C655 decoder_0/gnd decoder_0/S1 0.37fF
+C656 enable_0/EB3 decoder_0/gnd 0.22fF
+C657 addersub_0/fulladder_2/OR2_1/D0 GND 0.10fF
+C658 opY0 VDD 0.05fF
+C659 decoder_0/A1 decoder_0/gnd 0.21fF
+C660 comparator_0/OR4_0/gnd comparator_0/OR4_0/C 0.06fF
+C661 enable_0/EB3 IB3 0.30fF
+C662 VDD comparator_0/A1B1out 0.22fF
+C663 addersub_0/fulladder_1/XOR_0/a_n57_n8# VDD 0.43fF
+C664 comparator_0/nB3 VDD 0.22fF
+C665 B2 comparator_0/XNOR_1/XOR_0/a_n5_n54# 0.08fF
+C666 addersub_0/fulladder_1/XOR_1/a_n5_12# GND 0.04fF
+C667 addersub_0/fulladder_1/OR2_1/NORout addersub_0/fulladder_1/OR2_1/D1 0.21fF
+C668 comparator_0/AND3_0/w_n19_12# comparator_0/A2 0.08fF
+C669 enable_0/w_429_0# enable_0/EB3 0.12fF
+C670 decoder_0/w_151_0# decoder_0/S1 0.11fF
+C671 addersub_0/fulladder_0/XOR_0/w_n20_6# addersub_0/fulladder_0/XOR_0/a_n57_n8# 0.07fF
+C672 addersub_0/fulladder_1/XOR_1/a_n57_n33# GND 0.04fF
+C673 decoder_0/A1 decoder_0/w_151_0# 0.12fF
+C674 addersub_0/fulladder_0/OR2_1/D0 VDD 0.10fF
+C675 addersub_0/XOR_0/Y addersub_0/XOR_3/B 0.20fF
+C676 decoder_0/w_n31_n66# decoder_0/nS1 0.03fF
+C677 enable_0/w_245_0# enable_0/A1out 0.03fF
+C678 addersub_0/fulladder_2/XOR_0/a_n5_n54# GND 0.15fF
+C679 anding_0/w_105_n44# anding_0/A3o 0.12fF
+C680 addersub_0/fulladder_0/XOR_0/w_n20_n60# addersub_0/fulladder_0/XOR_0/a_n5_n54# 0.02fF
+C681 addersub_0/enable_1/w_707_0# addersub_0/enable_1/B3out 0.03fF
+C682 decoder_0/w_56_0# VDD 0.29fF
+C683 enable_0/w_151_0# B2 0.33fF
+C684 anding_0/EB3 decoder_0/gnd 0.15fF
+C685 GND IB2 0.24fF
+C686 addersub_0/fulladder_2/OR2_1/D0 addersub_0/fulladder_3/D1 0.28fF
+C687 anding_0/EB3 IB3 0.15fF
+C688 addersub_0/XOR_2/a_n5_n29# GND 0.04fF
+C689 decoder_0/a_115_n19# decoder_0/nS1 0.05fF
+C690 addersub_0/fulladder_3/AND2_3/w_0_33# VDD 0.14fF
+C691 comparator_0/AND5_0/D comparator_0/AND5_0/w_n53_12# 0.08fF
+C692 addersub_0/fulladder_2/XOR_1/A addersub_0/fulladder_2/XOR_1/w_n72_n14# 0.08fF
+C693 OR2_0/w_35_2# OR2_0/ORout 0.03fF
+C694 enable_0/w_707_0# B2 0.12fF
+C695 addersub_0/fulladder_0/XOR_0/w_32_n14# VDD 0.09fF
+C696 addersub_0/fulladder_1/XOR_1/w_32_n14# addersub_0/fulladder_1/XOR_1/a_n5_n54# 0.07fF
+C697 OR2_0/a_n13_n20# OR2_0/ORout 0.08fF
+C698 comparator_0/AND5_0/D comparator_0/AND5_0/a_n25_20# 0.17fF
+C699 addersub_0/fulladder_2/D1 GND 1.51fF
+C700 comparator_0/NOT_2/w_n9_1# comparator_0/NOT_2/in 0.06fF
+C701 addersub_0/fulladder_0/XOR_0/a_n5_n54# VDD 0.05fF
+C702 B2 comparator_0/XNOR_1/XOR_0/w_n72_n14# 0.15fF
+C703 comparator_0/AND5_0/w_n53_12# comparator_0/A1B1out 0.08fF
+C704 anding_0/w_163_30# IB2 0.13fF
+C705 addersub_0/XOR_1/Y addersub_0/fulladder_1/XOR_0/a_n57_n8# 0.08fF
+C706 comparator_0/nA2 comparator_0/AND3_1/a_8_20# 0.21fF
+C707 comparator_0/AND3_1/w_60_12# comparator_0/AND3_1/vdd 0.06fF
+C708 B2 VDD 4.49fF
+C709 enable_0/EB3 enable_0/a_488_n19# 0.05fF
+C710 comparator_0/AND5_0/vdd comparator_0/A2B2out 0.08fF
+C711 comparator_0/NOT_4/w_n9_1# comparator_0/NOT_4/out 0.03fF
+C712 comparator_0/AND5_0/a_n25_20# comparator_0/A1B1out 0.20fF
+C713 OR2_0/ORout addersub_0/enable_1/a_298_n19# 0.05fF
+C714 enable_0/B2out B2 0.09fF
+C715 addersub_0/fulladder_2/XOR_0/w_n20_n60# addersub_0/fulladder_2/XOR_0/a_n57_n8# 0.07fF
+C716 addersub_0/fulladder_1/XOR_0/w_n20_6# addersub_0/XOR_3/B 0.08fF
+C717 comparator_0/XNOR_1/XOR_0/a_n5_n54# GND 0.15fF
+C718 comparator_0/OR4_0/w_n26_12# comparator_0/OR4_0/vdd 0.09fF
+C719 comparator_0/OR4_0/w_60_12# comparator_0/OR4_0/n 0.07fF
+C720 addersub_0/fulladder_1/XOR_0/a_n5_n29# GND 0.04fF
+C721 addersub_0/XOR_2/w_32_n14# addersub_0/XOR_2/a_n5_12# 0.08fF
+C722 addersub_0/fulladder_3/XOR_1/w_n20_n60# VDD 0.09fF
+C723 D0 decoder_0/nS1 0.16fF
+C724 addersub_0/XOR_1/a_n57_n8# GND 0.18fF
+C725 addersub_0/fulladder_1/XOR_0/a_n5_12# addersub_0/XOR_3/B 0.08fF
+C726 comparator_0/XNOR_3/XOR_0/w_n20_n60# VDD 0.09fF
+C727 anding_0/A2o anding_0/gnd 0.20fF
+C728 addersub_0/fulladder_3/XOR_1/w_n20_6# addersub_0/fulladder_3/XOR_1/a_n5_12# 0.02fF
+C729 opY3 VDD 0.05fF
+C730 addersub_0/XOR_1/a_n5_n13# GND 0.04fF
+C731 addersub_0/fulladder_2/AND2_3/a_32_11# GND 0.02fF
+C732 comparator_0/NOT_2/w_n9_1# VDD 0.05fF
+C733 addersub_0/fulladder_2/AND2_3/w_0_33# addersub_0/XOR_2/Y 0.11fF
+C734 comparator_0/OR4_0/C VDD 0.10fF
+C735 addersub_0/enable_1/w_151_0# addersub_0/XOR_3/B 0.33fF
+C736 comparator_0/XNOR_3/XOR_0/w_n20_6# comparator_0/XNOR_3/XOR_0/a_n5_12# 0.02fF
+C737 addersub_0/XOR_0/w_n72_n14# VDD 0.09fF
+C738 addersub_0/fulladder_2/OR2_1/w_n19_2# addersub_0/fulladder_2/OR2_1/D0 0.08fF
+C739 addersub_0/enable_1/A0out GND 0.10fF
+C740 comparator_0/B3 comparator_0/NOT_4/gnd 0.30fF
+C741 addersub_0/XOR_3/Y addersub_0/fulladder_3/XOR_0/w_n72_n14# 0.07fF
+C742 OR2_0/a_n13_10# OR2_0/D1 0.09fF
+C743 comparator_0/XNOR_2/XOR_0/w_32_n14# comparator_0/XNOR_2/XOR_0/Y 0.02fF
+C744 addersub_0/enable_1/w_707_0# addersub_0/XOR_3/B 0.12fF
+C745 anding_0/gnd anding_0/a_221_11# 0.02fF
+C746 anding_0/EB3 anding_0/a_310_11# 0.05fF
+C747 comparator_0/OR4_1/B comparator_0/OR4_1/C 0.03fF
+C748 comparator_0/NOT_5/in comparator_0/nA2 0.02fF
+C749 enable_0/w_245_0# IB1 0.13fF
+C750 anding_0/w_536_30# IB0 0.12fF
+C751 anding_0/vdd anding_0/A2o 0.33fF
+C752 comparator_0/XNOR_0/XOR_0/w_n20_n60# VDD 0.09fF
+C753 anding_0/gnd IB0 0.05fF
+C754 comparator_0/XNOR_2/XOR_0/a_n5_n54# comparator_0/XNOR_2/XOR_0/Y 0.08fF
+C755 addersub_0/fulladder_3/OR2_1/D0 VDD 0.10fF
+C756 comparator_0/NOT_3/in comparator_0/NOT_3/gnd 0.01fF
+C757 addersub_0/XOR_3/Y addersub_0/XOR_3/B 0.20fF
+C758 OR2_0/ORout IA1 0.15fF
+C759 decoder_0/S0 decoder_0/S1 0.02fF
+C760 B2 comparator_0/XNOR_2/XOR_0/a_n57_n8# 0.08fF
+C761 addersub_0/fulladder_2/XOR_1/w_n20_6# VDD 0.09fF
+C762 anding_0/gnd anding_0/a_500_11# 0.02fF
+C763 decoder_0/A1 decoder_0/S0 0.03fF
+C764 B2 comparator_0/AND5_0/w_n53_12# 0.09fF
+C765 comparator_0/OR4_1/w_60_12# opX1 0.03fF
+C766 comparator_0/XNOR_1/XOR_0/w_n20_6# VDD 0.09fF
+C767 addersub_0/fulladder_0/XOR_1/w_n20_6# addersub_0/fulladder_0/XOR_1/a_n57_n8# 0.07fF
+C768 addersub_0/fulladder_1/D1 addersub_0/fulladder_1/XOR_1/w_n72_n14# 0.07fF
+C769 addersub_0/fulladder_1/AND2_3/w_68_30# VDD 0.14fF
+C770 OR2_0/D1 VDD 4.09fF
+C771 decoder_0/S0 decoder_0/w_n32_n2# 0.09fF
+C772 addersub_0/fulladder_2/XOR_1/a_n5_12# VDD 0.28fF
+C773 GND VDD 2.98fF
+C774 addersub_0/enable_1/a_20_n19# GND 0.02fF
+C775 B2 comparator_0/AND5_0/a_n25_20# 0.24fF
+C776 enable_0/B2out GND 0.10fF
+C777 addersub_0/fulladder_0/XOR_1/w_n20_n60# addersub_0/fulladder_0/XOR_1/a_n5_n54# 0.02fF
+C778 addersub_0/fulladder_0/XOR_1/w_32_n14# opY0 0.02fF
+C779 addersub_0/fulladder_3/XOR_0/w_32_n14# VDD 0.09fF
+C780 anding_0/vdd IB0 0.20fF
+C781 addersub_0/fulladder_1/OR2_1/a_n13_n20# addersub_0/fulladder_2/D1 0.08fF
+C782 addersub_0/enable_1/B2out addersub_0/XOR_3/B 0.09fF
+C783 addersub_0/XOR_0/a_n5_12# addersub_0/XOR_0/w_32_n14# 0.08fF
+C784 addersub_0/enable_1/a_671_n19# GND 0.02fF
+C785 comparator_0/AND5_1/w_n53_12# comparator_0/A3B3out 0.08fF
+C786 comparator_0/OR4_1/n comparator_0/OR4_1/E 0.19fF
+C787 enable_0/a_115_n19# GND 0.02fF
+C788 addersub_0/fulladder_3/XOR_0/a_n5_n54# VDD 0.05fF
+C789 addersub_0/fulladder_0/XOR_1/a_n5_n54# opY0 0.08fF
+C790 anding_0/w_647_n46# anding_0/vdd 0.27fF
+C791 anding_0/w_630_30# IA0 0.13fF
+C792 IB2 IB3 0.15fF
+C793 comparator_0/NOT_7/w_n9_1# comparator_0/AND5_1/E 0.03fF
+C794 comparator_0/A3B3out comparator_0/AND5_1/a_n25_20# 0.19fF
+C795 comparator_0/A2B2out comparator_0/A1B1out 0.50fF
+C796 anding_0/w_471_n46# anding_0/B1o 0.11fF
+C797 comparator_0/XNOR_0/XOR_0/w_n20_6# comparator_0/XNOR_0/XOR_0/a_n5_12# 0.02fF
+C798 addersub_0/fulladder_1/XOR_0/w_32_n14# addersub_0/fulladder_1/XOR_0/a_n5_12# 0.08fF
+C799 A3 comparator_0/nB3 0.02fF
+C800 addersub_0/fulladder_1/AND2_2/w_68_30# addersub_0/fulladder_1/OR2_1/D0 0.03fF
+C801 comparator_0/XNOR_1/NOT_0/w_n9_1# VDD 0.05fF
+C802 comparator_0/XNOR_1/XOR_0/w_n20_n60# comparator_0/XNOR_1/XOR_0/a_n57_n8# 0.07fF
+C803 enable_0/w_429_0# IB2 0.13fF
+C804 addersub_0/fulladder_1/OR2_1/NORout addersub_0/fulladder_1/OR2_1/w_35_2# 0.10fF
+C805 B2 IA2 0.87fF
+C806 addersub_0/fulladder_3/D1 VDD 0.64fF
+C807 IB0 IB1 0.01fF
+C808 comparator_0/XNOR_2/XOR_0/w_32_n14# comparator_0/XNOR_2/XOR_0/a_n5_12# 0.08fF
+C809 addersub_0/fulladder_2/OR2_1/D0 addersub_0/XOR_2/Y 0.01fF
+C810 addersub_0/XOR_3/B IB0 0.15fF
+C811 IA0 IA3 0.10fF
+C812 anding_0/w_167_n47# opZ3 0.03fF
+C813 addersub_0/fulladder_2/XOR_1/w_n20_n60# addersub_0/fulladder_2/XOR_1/a_n57_n8# 0.07fF
+C814 comparator_0/AND4_0/D comparator_0/A1B1out 0.02fF
+C815 comparator_0/XNOR_2/XOR_0/a_n57_n8# GND 0.18fF
+C816 addersub_0/XOR_2/w_n20_n60# VDD 0.09fF
+C817 addersub_0/XOR_1/Y OR2_0/D1 0.16fF
+C818 addersub_0/XOR_3/w_32_n14# addersub_0/XOR_3/a_n5_12# 0.08fF
+C819 addersub_0/XOR_1/Y GND 1.47fF
+C820 comparator_0/NOT_1/out comparator_0/NOT_1/gnd 0.08fF
+C821 addersub_0/XOR_3/a_n57_n8# GND 0.18fF
+C822 GND comparator_0/XNOR_2/XOR_0/a_n5_n13# 0.04fF
+C823 comparator_0/NOT_6/w_n9_1# comparator_0/AND4_2/A 0.03fF
+C824 addersub_0/XOR_1/w_n20_6# addersub_0/XOR_1/a_n5_12# 0.02fF
+C825 addersub_0/fulladder_1/AND2_2/w_0_33# addersub_0/fulladder_1/XOR_1/A 0.11fF
+C826 enable_0/EB3 IA3 0.26fF
+C827 addersub_0/XOR_3/a_n5_n13# GND 0.04fF
+C828 comparator_0/AND3_0/a_8_20# comparator_0/A3B3out 0.20fF
+C829 addersub_0/fulladder_2/XOR_1/a_47_n33# GND 0.04fF
+C830 anding_0/w_0_33# anding_0/vdd 0.15fF
+C831 addersub_0/fulladder_3/XOR_0/w_n20_6# addersub_0/fulladder_3/XOR_0/a_n57_n8# 0.07fF
+C832 anding_0/w_630_30# anding_0/EB3 0.13fF
+C833 addersub_0/XOR_2/Y addersub_0/fulladder_2/XOR_0/a_n5_n54# 0.08fF
+C834 comparator_0/OR4_1/w_n26_12# comparator_0/OR4_1/D 0.08fF
+C835 addersub_0/XOR_0/w_n20_6# OR2_0/D1 0.08fF
+C836 comparator_0/AND4_0/D comparator_0/XNOR_3/NOT_0/gnd 0.08fF
+C837 addersub_0/fulladder_1/OR2_1/D0 addersub_0/fulladder_1/OR2_1/D1 0.05fF
+C838 addersub_0/fulladder_0/XOR_1/w_n72_n14# VDD 0.09fF
+C839 addersub_0/enable_1/w_618_0# IB3 0.11fF
+C840 addersub_0/XOR_0/w_n20_n60# addersub_0/XOR_0/a_n57_n8# 0.07fF
+C841 addersub_0/fulladder_3/XOR_0/w_n20_n60# addersub_0/fulladder_3/XOR_0/a_n5_n54# 0.02fF
+C842 addersub_0/fulladder_1/OR2_1/a_n13_10# addersub_0/fulladder_1/OR2_1/w_35_2# 0.05fF
+C843 addersub_0/XOR_0/w_n20_n60# addersub_0/XOR_3/B 0.08fF
+C844 comparator_0/XNOR_2/NOT_0/gnd comparator_0/A1B1out 0.08fF
+C845 addersub_0/fulladder_0/AND2_3/w_68_30# addersub_0/fulladder_0/OR2_1/D1 0.03fF
+C846 addersub_0/fulladder_3/OR2_1/w_35_2# addersub_0/fulladder_3/OR2_1/ORout 0.03fF
+C847 addersub_0/enable_1/w_151_0# addersub_0/enable_1/B0out 0.03fF
+C848 B2 comparator_0/A2B2out 0.80fF
+C849 comparator_0/NOT_7/w_n9_1# VDD 0.05fF
+C850 VDD comparator_0/A3B3out 0.71fF
+C851 addersub_0/fulladder_0/OR2_1/w_n19_2# addersub_0/fulladder_0/OR2_1/a_n13_10# 0.07fF
+C852 addersub_0/fulladder_0/OR2_1/w_35_2# addersub_0/fulladder_0/OR2_1/NORout 0.10fF
+C853 B2 A3 0.61fF
+C854 addersub_0/fulladder_1/XOR_0/w_n20_n60# VDD 0.09fF
+C855 comparator_0/AND2_1/w_68_30# VDD 0.14fF
+C856 comparator_0/AND4_1/w_n20_33# comparator_0/AND4_1/C 0.11fF
+C857 enable_0/EB3 IA0 0.09fF
+C858 comparator_0/XNOR_1/XOR_0/Y GND 0.04fF
+C859 addersub_0/fulladder_2/D1 addersub_0/XOR_2/Y 0.62fF
+C860 B2 comparator_0/XNOR_1/XOR_0/a_n5_12# 0.08fF
+C861 addersub_0/fulladder_1/XOR_1/a_n57_n8# GND 0.18fF
+C862 addersub_0/fulladder_0/OR2_1/NORout addersub_0/fulladder_0/OR2_1/a_n13_n20# 0.14fF
+C863 GND IA2 0.15fF
+C864 anding_0/EB3 IA3 0.15fF
+C865 addersub_0/enable_1/w_151_0# OR2_0/ORout 0.11fF
+C866 anding_0/w_68_30# anding_0/B3o 0.03fF
+C867 addersub_0/XOR_1/w_32_n14# VDD 0.09fF
+C868 addersub_0/fulladder_1/XOR_1/a_n5_n13# GND 0.04fF
+C869 VDD decoder_0/gnd 0.34fF
+C870 addersub_0/fulladder_0/AND2_3/w_0_33# addersub_0/XOR_3/B 0.11fF
+C871 comparator_0/A2 comparator_0/AND3_0/a_8_20# 0.22fF
+C872 comparator_0/AND3_0/w_60_12# comparator_0/AND3_0/vdd 0.06fF
+C873 comparator_0/OR4_0/w_n26_12# comparator_0/OR4_0/E 0.08fF
+C874 addersub_0/fulladder_2/XOR_0/a_n5_12# GND 0.04fF
+C875 enable_0/w_n12_3# B2 0.14fF
+C876 addersub_0/enable_1/w_618_0# addersub_0/enable_1/A3out 0.03fF
+C877 addersub_0/XOR_1/a_n5_n54# VDD 0.05fF
+C878 decoder_0/A1 decoder_0/S1 0.02fF
+C879 addersub_0/fulladder_2/XOR_0/w_n72_n14# addersub_0/XOR_3/B 0.08fF
+C880 addersub_0/fulladder_2/XOR_0/a_n57_n33# GND 0.04fF
+C881 enable_0/w_524_0# B2 0.30fF
+C882 decoder_0/A1 decoder_0/w_n32_n2# 0.28fF
+C883 comparator_0/XNOR_1/NOT_0/w_n9_1# comparator_0/XNOR_1/XOR_0/Y 0.06fF
+C884 VDD decoder_0/w_151_0# 0.30fF
+C885 comparator_0/OR4_1/B GND 0.10fF
+C886 anding_0/EB3 IA0 0.23fF
+C887 addersub_0/XOR_2/a_n57_n8# addersub_0/XOR_3/B 0.08fF
+C888 addersub_0/fulladder_0/XOR_0/w_n20_6# VDD 0.09fF
+C889 addersub_0/fulladder_3/OR2_1/w_n19_2# addersub_0/fulladder_3/OR2_1/a_1_10# 0.01fF
+C890 addersub_0/fulladder_1/XOR_1/w_32_n14# addersub_0/fulladder_1/XOR_1/a_n5_12# 0.08fF
+C891 addersub_0/fulladder_1/AND2_2/a_32_11# GND 0.02fF
+C892 addersub_0/fulladder_2/D1 addersub_0/fulladder_2/XOR_1/a_n57_n8# 0.08fF
+C893 addersub_0/fulladder_2/OR2_1/NORout addersub_0/fulladder_2/OR2_1/D0 0.24fF
+C894 addersub_0/fulladder_0/XOR_0/a_n5_12# VDD 0.28fF
+C895 addersub_0/fulladder_0/XOR_1/A addersub_0/fulladder_0/XOR_0/w_32_n14# 0.02fF
+C896 addersub_0/fulladder_0/XOR_1/a_n5_n54# OR2_0/D1 0.08fF
+C897 enable_0/w_707_0# B3 0.03fF
+C898 comparator_0/AND5_0/w_n53_12# comparator_0/A3B3out 0.10fF
+C899 addersub_0/fulladder_0/XOR_1/a_n5_n54# GND 0.15fF
+C900 enable_0/A1out B2 0.09fF
+C901 anding_0/EB3 enable_0/EB3 0.27fF
+C902 addersub_0/XOR_1/Y addersub_0/fulladder_1/XOR_0/w_n20_n60# 0.08fF
+C903 addersub_0/fulladder_0/XOR_1/A addersub_0/fulladder_0/XOR_0/a_n5_n54# 0.08fF
+C904 GND comparator_0/A2B2out 0.20fF
+C905 comparator_0/nA2 B2 0.06fF
+C906 comparator_0/AND3_1/w_n19_12# comparator_0/AND3_1/a_8_20# 0.05fF
+C907 comparator_0/nB3 comparator_0/NOT_0/w_n9_1# 0.03fF
+C908 comparator_0/XNOR_1/XOR_0/w_n20_6# comparator_0/XNOR_1/XOR_0/a_n5_12# 0.02fF
+C909 A3 GND 0.05fF
+C910 enable_0/EB3 enable_0/a_298_n19# 0.05fF
+C911 comparator_0/NOT_4/w_n9_1# comparator_0/NOT_4/in 0.06fF
+C912 comparator_0/AND5_0/a_n25_20# comparator_0/A3B3out 0.19fF
+C913 OR2_0/ORout addersub_0/enable_1/a_115_n19# 0.05fF
+C914 addersub_0/fulladder_2/XOR_0/w_n72_n14# addersub_0/fulladder_2/XOR_0/a_n57_n8# 0.02fF
+C915 comparator_0/XNOR_1/XOR_0/a_n5_12# GND 0.04fF
+C916 anding_0/w_257_30# IA2 0.12fF
+C917 addersub_0/enable_1/w_151_0# IA1 0.11fF
+C918 anding_0/B3o anding_0/gnd 0.20fF
+C919 addersub_0/XOR_1/Y addersub_0/XOR_1/w_32_n14# 0.02fF
+C920 addersub_0/fulladder_0/AND2_2/w_68_30# VDD 0.14fF
+C921 addersub_0/XOR_2/w_n20_6# addersub_0/XOR_2/a_n5_12# 0.02fF
+C922 addersub_0/fulladder_3/XOR_1/w_n72_n14# VDD 0.09fF
+C923 comparator_0/XNOR_3/XOR_0/w_n72_n14# VDD 0.09fF
+C924 comparator_0/XNOR_1/XOR_0/a_n57_n33# GND 0.04fF
+C925 comparator_0/OR4_0/w_60_12# opX3 0.03fF
+C926 addersub_0/fulladder_2/D1 addersub_0/fulladder_2/AND2_2/a_32_11# 0.05fF
+C927 addersub_0/XOR_2/Y VDD 0.69fF
+C928 addersub_0/XOR_1/Y addersub_0/XOR_1/a_n5_n54# 0.08fF
+C929 addersub_0/fulladder_3/XOR_1/w_n20_6# addersub_0/fulladder_3/XOR_1/a_n57_n8# 0.07fF
+C930 GND comparator_0/AND4_0/D 0.10fF
+C931 B2 comparator_0/XNOR_3/XOR_0/a_n5_n54# 0.08fF
+C932 addersub_0/fulladder_2/OR2_1/D1 GND 0.10fF
+C933 OR2_0/ORout IB0 0.15fF
+C934 comparator_0/XNOR_1/NOT_0/w_n9_1# comparator_0/A2B2out 0.03fF
+C935 comparator_0/XNOR_3/XOR_0/w_n20_6# comparator_0/XNOR_3/XOR_0/a_n57_n8# 0.07fF
+C936 addersub_0/fulladder_3/XOR_1/w_n20_n60# addersub_0/fulladder_3/XOR_1/a_n5_n54# 0.02fF
+C937 addersub_0/fulladder_3/XOR_1/w_32_n14# opY3 0.02fF
+C938 anding_0/vdd anding_0/B3o 0.33fF
+C939 addersub_0/fulladder_0/OR2_1/D0 addersub_0/XOR_3/B 0.01fF
+C940 comparator_0/B3 VDD 0.15fF
+C941 addersub_0/enable_1/w_524_0# addersub_0/XOR_3/B 0.33fF
+C942 anding_0/gnd anding_0/a_32_11# 0.02fF
+C943 comparator_0/XNOR_3/XOR_0/w_n20_n60# comparator_0/XNOR_3/XOR_0/a_n5_n54# 0.02fF
+C944 addersub_0/fulladder_3/XOR_1/a_n5_n54# opY3 0.08fF
+C945 comparator_0/AND4_1/B comparator_0/NOT_2/in 0.02fF
+C946 comparator_0/OR4_1/w_n26_12# comparator_0/OR4_1/C 0.08fF
+C947 comparator_0/XNOR_0/XOR_0/w_n72_n14# VDD 0.09fF
+C948 comparator_0/NOT_3/w_n9_1# comparator_0/AND5_0/D 0.03fF
+C949 addersub_0/fulladder_1/OR2_1/a_n13_10# GND 0.19fF
+C950 addersub_0/fulladder_0/OR2_1/NORout addersub_0/fulladder_1/D1 0.03fF
+C951 B2 comparator_0/XNOR_2/XOR_0/w_n20_n60# 0.08fF
+C952 addersub_0/fulladder_3/AND2_3/w_0_33# addersub_0/XOR_3/B 0.11fF
+C953 anding_0/EB3 anding_0/a_594_11# 0.05fF
+C954 anding_0/gnd opZ2 0.36fF
+C955 comparator_0/XNOR_2/XOR_0/w_32_n14# VDD 0.09fF
+C956 addersub_0/fulladder_0/OR2_1/D1 VDD 0.10fF
+C957 addersub_0/enable_1/A2out GND 0.10fF
+C958 comparator_0/XNOR_0/XOR_0/B VDD 0.49fF
+C959 anding_0/w_647_n46# anding_0/B0o 0.11fF
+C960 comparator_0/NOT_0/w_n9_1# comparator_0/NOT_0/in 0.06fF
+C961 B2 comparator_0/AND4_2/A 0.06fF
+C962 enable_0/A1out GND 0.10fF
+C963 addersub_0/XOR_3/w_32_n14# VDD 0.09fF
+C964 addersub_0/fulladder_0/XOR_0/a_47_n33# GND 0.04fF
+C965 IA2 IB3 0.13fF
+C966 IB2 IA3 0.01fF
+C967 comparator_0/AND4_2/w_68_30# VDD 0.14fF
+C968 addersub_0/fulladder_2/XOR_1/a_n57_n8# VDD 0.43fF
+C969 addersub_0/fulladder_1/XOR_1/A addersub_0/fulladder_1/XOR_1/w_n20_6# 0.08fF
+C970 addersub_0/enable_1/A1out addersub_0/XOR_3/B 0.09fF
+C971 anding_0/gnd opZ0 0.42fF
+C972 addersub_0/enable_1/w_366_3# IA2 0.11fF
+C973 comparator_0/XNOR_2/XOR_0/a_n5_n54# VDD 0.05fF
+C974 addersub_0/enable_1/B3out GND 0.10fF
+C975 comparator_0/OR4_1/vdd comparator_0/OR4_1/a_21_20# 0.02fF
+C976 anding_0/w_378_33# anding_0/vdd 0.14fF
+C977 addersub_0/fulladder_3/XOR_0/w_n20_6# VDD 0.09fF
+C978 addersub_0/XOR_3/a_n5_n54# VDD 0.05fF
+C979 addersub_0/fulladder_1/XOR_1/A addersub_0/fulladder_1/XOR_1/a_n5_12# 0.08fF
+C980 addersub_0/fulladder_0/XOR_1/A OR2_0/D1 0.02fF
+C981 addersub_0/fulladder_0/XOR_1/A GND 0.10fF
+C982 addersub_0/enable_1/a_488_n19# GND 0.02fF
+C983 decoder_0/S0 VDD 0.62fF
+C984 anding_0/vdd opZ2 0.09fF
+C985 anding_0/w_535_n49# opZ1 0.03fF
+C986 comparator_0/AND4_2/a_32_11# GND 0.02fF
+C987 B2 IB1 0.79fF
+C988 addersub_0/fulladder_3/XOR_0/a_n5_12# VDD 0.28fF
+C989 comparator_0/NOT_7/w_n9_1# comparator_0/NOT_7/in 0.06fF
+C990 IB0 IA1 0.01fF
+C991 addersub_0/fulladder_3/XOR_1/a_n5_n54# GND 0.15fF
+C992 comparator_0/AND4_1/B VDD 0.22fF
+C993 B0 comparator_0/A1B1out 0.47fF
+C994 comparator_0/AND5_1/w_60_12# comparator_0/AND5_1/vdd 0.06fF
+C995 comparator_0/A3B3out comparator_0/A2B2out 0.58fF
+C996 anding_0/vdd opZ0 0.09fF
+C997 IA0 IB2 0.10fF
+C998 enable_0/a_582_n19# GND 0.02fF
+C999 addersub_0/fulladder_1/OR2_1/a_n13_n20# addersub_0/fulladder_1/OR2_1/NORout 0.14fF
+C1000 GND comparator_0/XNOR_3/XOR_0/a_n5_n54# 0.15fF
+C1001 A3 comparator_0/A3B3out 0.09fF
+C1002 comparator_0/XNOR_0/XOR_0/w_n20_6# comparator_0/XNOR_0/XOR_0/a_n57_n8# 0.07fF
+C1003 addersub_0/fulladder_1/XOR_0/w_n20_6# addersub_0/fulladder_1/XOR_0/a_n5_12# 0.02fF
+C1004 comparator_0/AND2_1/w_0_33# comparator_0/nB3 0.11fF
+C1005 comparator_0/A1B1out comparator_0/AND5_1/gnd 0.06fF
+C1006 anding_0/w_378_33# IB1 0.14fF
+C1007 addersub_0/fulladder_1/XOR_1/w_32_n14# VDD 0.09fF
+C1008 comparator_0/XNOR_0/XOR_0/w_n20_n60# comparator_0/XNOR_0/XOR_0/a_n5_n54# 0.02fF
+C1009 addersub_0/fulladder_3/AND2_2/w_68_30# VDD 0.14fF
+C1010 comparator_0/AND5_1/gnd comparator_0/AND5_1/a_7_n19# 0.03fF
+C1011 comparator_0/XNOR_2/XOR_0/w_n72_n14# VDD 0.09fF
+C1012 enable_0/EB3 IB2 0.40fF
+C1013 addersub_0/XOR_0/a_n57_n8# addersub_0/XOR_0/w_n72_n14# 0.02fF
+C1014 addersub_0/XOR_0/w_n72_n14# addersub_0/XOR_3/B 0.07fF
+C1015 addersub_0/fulladder_2/XOR_1/w_n72_n14# addersub_0/fulladder_2/XOR_1/a_n57_n8# 0.02fF
+C1016 addersub_0/fulladder_1/XOR_1/a_n5_n54# VDD 0.05fF
+C1017 addersub_0/fulladder_3/AND2_3/w_68_30# addersub_0/fulladder_3/OR2_1/D1 0.03fF
+C1018 addersub_0/XOR_2/w_n72_n14# VDD 0.09fF
+C1019 comparator_0/XNOR_0/XOR_0/a_n5_n54# GND 0.15fF
+C1020 addersub_0/XOR_3/w_n20_6# addersub_0/XOR_3/a_n5_12# 0.02fF
+C1021 comparator_0/NOT_1/in comparator_0/NOT_1/gnd 0.01fF
+C1022 comparator_0/AND4_2/A GND 0.05fF
+C1023 addersub_0/fulladder_3/D1 addersub_0/fulladder_3/XOR_1/a_n5_n54# 0.08fF
+C1024 anding_0/A3o IB2 0.02fF
+C1025 addersub_0/XOR_1/w_n20_6# addersub_0/XOR_1/a_n57_n8# 0.07fF
+C1026 anding_0/w_257_30# anding_0/B2o 0.03fF
+C1027 addersub_0/fulladder_3/OR2_1/D0 addersub_0/XOR_3/B 0.01fF
+C1028 addersub_0/fulladder_2/OR2_1/w_n19_2# addersub_0/fulladder_2/OR2_1/D1 0.08fF
+C1029 addersub_0/fulladder_0/AND2_3/a_32_11# addersub_0/XOR_3/B 0.05fF
+C1030 addersub_0/fulladder_2/XOR_1/a_n5_n29# GND 0.04fF
+C1031 anding_0/w_163_30# anding_0/vdd 0.30fF
+C1032 addersub_0/XOR_1/w_n20_n60# addersub_0/XOR_1/a_n5_n54# 0.02fF
+C1033 comparator_0/XNOR_3/XOR_0/Y comparator_0/XNOR_3/NOT_0/gnd 0.01fF
+C1034 OR2_0/D1 addersub_0/XOR_3/B 0.70fF
+C1035 addersub_0/XOR_0/a_n57_n8# GND 0.18fF
+C1036 addersub_0/fulladder_3/OR2_1/a_n13_n20# addersub_0/fulladder_3/OR2_1/ORout 0.08fF
+C1037 addersub_0/XOR_3/B GND 6.22fF
+C1038 GND IB1 0.24fF
+C1039 anding_0/EB3 IB2 0.19fF
+C1040 addersub_0/fulladder_0/OR2_1/D0 addersub_0/fulladder_1/D1 0.39fF
+C1041 addersub_0/fulladder_3/OR2_1/D1 VDD 0.10fF
+C1042 comparator_0/AND4_1/C GND 0.12fF
+C1043 addersub_0/fulladder_0/XOR_1/A addersub_0/fulladder_0/XOR_1/w_n72_n14# 0.08fF
+C1044 comparator_0/A2 comparator_0/NOT_1/out 0.06fF
+C1045 addersub_0/fulladder_3/XOR_0/a_47_n33# GND 0.04fF
+C1046 B2 B0 0.02fF
+C1047 addersub_0/fulladder_1/XOR_0/w_n72_n14# VDD 0.09fF
+C1048 comparator_0/OR4_1/gnd comparator_0/OR4_1/D 0.09fF
+C1049 comparator_0/XNOR_2/XOR_0/w_n72_n14# comparator_0/XNOR_2/XOR_0/a_n57_n8# 0.02fF
+C1050 B2 comparator_0/XNOR_1/XOR_0/a_n57_n8# 0.08fF
+C1051 addersub_0/fulladder_3/XOR_1/A GND 0.10fF
+C1052 enable_0/w_151_0# enable_0/EB3 0.12fF
+C1053 addersub_0/fulladder_3/XOR_1/A addersub_0/fulladder_3/XOR_0/w_32_n14# 0.02fF
+C1054 addersub_0/fulladder_1/AND2_2/w_0_33# VDD 0.14fF
+C1055 comparator_0/NOT_1/w_n9_1# VDD 0.05fF
+C1056 anding_0/w_257_30# anding_0/vdd 0.29fF
+C1057 opY1 GND 0.04fF
+C1058 addersub_0/XOR_1/w_n20_6# VDD 0.09fF
+C1059 decoder_0/w_56_0# decoder_0/nS1 0.11fF
+C1060 comparator_0/AND3_0/w_n19_12# comparator_0/AND3_0/a_8_20# 0.05fF
+C1061 comparator_0/XNOR_3/NOT_0/w_n9_1# VDD 0.05fF
+C1062 enable_0/w_151_0# enable_0/B0out 0.03fF
+C1063 addersub_0/fulladder_3/XOR_1/A addersub_0/fulladder_3/XOR_0/a_n5_n54# 0.08fF
+C1064 addersub_0/fulladder_2/XOR_0/a_n57_n8# GND 0.18fF
+C1065 OR2_0/w_n19_2# OR2_0/a_n13_10# 0.07fF
+C1066 OR2_0/w_35_2# OR2_0/NORout 0.10fF
+C1067 addersub_0/fulladder_3/D1 addersub_0/XOR_3/B 0.02fF
+C1068 addersub_0/fulladder_0/XOR_0/w_n20_n60# addersub_0/fulladder_0/XOR_0/a_n57_n8# 0.07fF
+C1069 addersub_0/enable_1/w_524_0# OR2_0/ORout 0.11fF
+C1070 comparator_0/AND4_0/w_68_30# VDD 0.14fF
+C1071 addersub_0/fulladder_3/AND2_2/w_0_33# addersub_0/fulladder_3/D1 0.11fF
+C1072 addersub_0/XOR_1/a_n5_12# VDD 0.28fF
+C1073 comparator_0/B3 comparator_0/A2B2out 0.12fF
+C1074 addersub_0/XOR_2/a_n5_n54# GND 0.15fF
+C1075 addersub_0/fulladder_2/XOR_0/a_n5_n13# GND 0.04fF
+C1076 OR2_0/NORout OR2_0/a_n13_n20# 0.14fF
+C1077 addersub_0/fulladder_1/XOR_1/A VDD 1.05fF
+C1078 enable_0/w_366_3# B2 0.15fF
+C1079 addersub_0/XOR_2/w_n20_n60# addersub_0/XOR_3/B 0.08fF
+C1080 comparator_0/XNOR_0/XOR_0/Y comparator_0/XNOR_0/NOT_0/gnd 0.01fF
+C1081 addersub_0/fulladder_3/OR2_1/w_n19_2# addersub_0/fulladder_3/OR2_1/NORout 0.03fF
+C1082 addersub_0/fulladder_1/OR2_1/D0 GND 0.10fF
+C1083 B2 m1_1696_1104# 0.24fF
+C1084 comparator_0/AND4_0/a_32_11# GND 0.02fF
+C1085 anding_0/gnd IB3 0.05fF
+C1086 addersub_0/fulladder_1/XOR_1/w_n20_6# addersub_0/fulladder_1/XOR_1/a_n5_12# 0.02fF
+C1087 comparator_0/OR4_0/gnd comparator_0/OR4_0/E 0.06fF
+C1088 addersub_0/fulladder_2/D1 addersub_0/fulladder_2/XOR_1/w_n20_n60# 0.08fF
+C1089 OR2_0/NORout OR2_0/ORout 0.03fF
+C1090 A3 comparator_0/XNOR_0/XOR_0/w_n72_n14# 0.08fF
+C1091 addersub_0/fulladder_3/XOR_1/A addersub_0/fulladder_3/D1 0.02fF
+C1092 VDD decoder_0/S1 0.41fF
+C1093 enable_0/EB3 VDD 0.09fF
+C1094 addersub_0/fulladder_3/OR2_1/a_n13_n20# addersub_0/fulladder_3/OR2_1/D1 0.09fF
+C1095 addersub_0/fulladder_0/AND2_3/w_0_33# addersub_0/XOR_0/Y 0.11fF
+C1096 addersub_0/fulladder_0/XOR_0/a_n57_n8# VDD 0.43fF
+C1097 comparator_0/XNOR_0/XOR_0/B comparator_0/A2B2out 0.10fF
+C1098 decoder_0/A1 VDD 0.60fF
+C1099 decoder_0/w_56_0# D0 0.03fF
+C1100 comparator_0/XNOR_0/NOT_0/w_n9_1# VDD 0.05fF
+C1101 enable_0/w_618_0# enable_0/A3out 0.03fF
+C1102 addersub_0/fulladder_0/XOR_1/a_n5_12# GND 0.04fF
+C1103 comparator_0/AND5_0/D comparator_0/AND5_0/gnd 0.06fF
+C1104 A3 comparator_0/XNOR_0/XOR_0/B 0.01fF
+C1105 addersub_0/XOR_1/Y addersub_0/fulladder_1/XOR_0/w_n72_n14# 0.07fF
+C1106 VDD decoder_0/w_n32_n2# 0.20fF
+C1107 comparator_0/XNOR_2/XOR_0/Y VDD 0.05fF
+C1108 comparator_0/AND3_1/w_n19_12# B2 0.08fF
+C1109 comparator_0/XNOR_1/XOR_0/w_n20_6# comparator_0/XNOR_1/XOR_0/a_n57_n8# 0.07fF
+C1110 enable_0/EB3 enable_0/a_115_n19# 0.05fF
+C1111 addersub_0/fulladder_2/OR2_1/w_35_2# addersub_0/fulladder_3/D1 0.03fF
+C1112 addersub_0/fulladder_0/XOR_1/a_n57_n33# GND 0.04fF
+C1113 anding_0/vdd IB3 0.32fF
+C1114 addersub_0/fulladder_3/AND2_3/a_32_11# addersub_0/XOR_3/B 0.05fF
+C1115 anding_0/EB3 decoder_0/w_334_0# 0.03fF
+C1116 comparator_0/XNOR_1/XOR_0/a_n57_n8# GND 0.18fF
+C1117 addersub_0/fulladder_1/XOR_0/a_n5_n54# GND 0.15fF
+C1118 OR2_0/NORout D0 0.24fF
+C1119 addersub_0/enable_1/w_n12_3# IA0 0.11fF
+C1120 comparator_0/AND5_0/gnd comparator_0/A1B1out 0.06fF
+C1121 addersub_0/XOR_2/w_n20_6# addersub_0/XOR_2/a_n57_n8# 0.07fF
+C1122 addersub_0/XOR_1/w_n72_n14# OR2_0/D1 0.08fF
+C1123 B2 comparator_0/AND4_2/a_7_11# 0.04fF
+C1124 OR2_0/ORout addersub_0/enable_1/a_582_n19# 0.05fF
+C1125 B2 comparator_0/XNOR_3/XOR_0/w_n20_6# 0.08fF
+C1126 enable_0/A3out B2 0.09fF
+C1127 addersub_0/fulladder_2/XOR_0/w_32_n14# addersub_0/fulladder_2/XOR_0/a_n5_n54# 0.07fF
+C1128 anding_0/w_105_n44# anding_0/vdd 0.15fF
+C1129 comparator_0/XNOR_1/XOR_0/a_n5_n13# GND 0.04fF
+C1130 comparator_0/AND4_1/C comparator_0/A3B3out 0.13fF
+C1131 comparator_0/AND3_1/gnd comparator_0/AND3_1/a_8_n19# 0.03fF
+C1132 comparator_0/OR4_0/D comparator_0/OR4_0/n 0.15fF
+C1133 addersub_0/fulladder_2/D1 addersub_0/fulladder_2/OR2_1/D0 0.01fF
+C1134 addersub_0/fulladder_2/AND2_3/w_0_33# VDD 0.14fF
+C1135 anding_0/EB3 VDD 0.09fF
+C1136 GND comparator_0/XNOR_3/XOR_0/Y 0.04fF
+C1137 addersub_0/XOR_2/w_n20_n60# addersub_0/XOR_2/a_n5_n54# 0.02fF
+C1138 addersub_0/fulladder_3/OR2_1/a_n13_10# addersub_0/fulladder_3/OR2_1/w_n19_2# 0.07fF
+C1139 B2 comparator_0/XNOR_3/XOR_0/a_n5_12# 0.08fF
+C1140 comparator_0/OR4_0/vdd comparator_0/OR4_0/a_21_20# 0.02fF
+C1141 anding_0/B1o anding_0/gnd 0.19fF
+C1142 addersub_0/fulladder_1/D1 GND 1.51fF
+C1143 comparator_0/AND2_2/w_68_30# VDD 0.14fF
+C1144 comparator_0/AND2_2/w_0_33# comparator_0/NOT_4/out 0.11fF
+C1145 addersub_0/XOR_1/a_47_n33# GND 0.04fF
+C1146 IB1 IB3 0.16fF
+C1147 IA2 IA3 0.13fF
+C1148 addersub_0/XOR_3/B IB3 0.15fF
+C1149 addersub_0/enable_1/w_366_3# addersub_0/XOR_3/B 0.15fF
+C1150 anding_0/EB3 anding_0/a_127_11# 0.05fF
+C1151 anding_0/A0o anding_0/gnd 0.10fF
+C1152 addersub_0/XOR_1/a_n5_n54# addersub_0/XOR_3/B 0.08fF
+C1153 addersub_0/XOR_0/a_n5_n54# VDD 0.05fF
+C1154 addersub_0/enable_1/B0out GND 0.10fF
+C1155 comparator_0/NOT_3/w_n9_1# comparator_0/NOT_3/in 0.06fF
+C1156 comparator_0/nB3 comparator_0/AND2_1/a_32_11# 0.05fF
+C1157 anding_0/gnd anding_0/a_310_11# 0.02fF
+C1158 comparator_0/XNOR_0/XOR_0/Y GND 0.04fF
+C1159 comparator_0/OR4_1/w_60_12# comparator_0/OR4_1/vdd 0.06fF
+C1160 comparator_0/NOT_5/gnd comparator_0/nA2 0.08fF
+C1161 B2 IA1 0.89fF
+C1162 anding_0/vdd anding_0/B1o 0.29fF
+C1163 addersub_0/fulladder_0/XOR_0/w_n20_6# addersub_0/XOR_3/B 0.08fF
+C1164 B2 comparator_0/AND4_2/w_n20_33# 0.09fF
+C1165 addersub_0/fulladder_0/XOR_0/a_n5_n29# GND 0.04fF
+C1166 OR2_0/ORout OR2_0/D1 0.29fF
+C1167 addersub_0/XOR_3/w_n20_6# VDD 0.09fF
+C1168 addersub_0/fulladder_2/XOR_1/w_n20_n60# VDD 0.09fF
+C1169 anding_0/gnd opZ1 0.49fF
+C1170 OR2_0/ORout GND 0.10fF
+C1171 comparator_0/XNOR_2/XOR_0/a_n5_12# VDD 0.28fF
+C1172 addersub_0/fulladder_0/OR2_1/D0 addersub_0/XOR_0/Y 0.01fF
+C1173 comparator_0/OR4_1/C comparator_0/OR4_1/gnd 0.06fF
+C1174 comparator_0/OR4_1/vdd comparator_0/OR4_1/a_n8_20# 0.02fF
+C1175 addersub_0/fulladder_0/XOR_0/a_n5_12# addersub_0/XOR_3/B 0.08fF
+C1176 IA0 IA2 0.13fF
+C1177 anding_0/vdd anding_0/A0o 0.10fF
+C1178 addersub_0/fulladder_0/XOR_1/w_n20_n60# addersub_0/fulladder_0/XOR_1/a_n57_n8# 0.07fF
+C1179 addersub_0/XOR_3/a_n5_12# VDD 0.28fF
+C1180 addersub_0/fulladder_0/AND2_2/w_0_33# OR2_0/D1 0.11fF
+C1181 opY2 VDD 0.05fF
+C1182 addersub_0/enable_1/a_298_n19# GND 0.02fF
+C1183 addersub_0/fulladder_1/AND2_3/a_32_11# GND 0.02fF
+C1184 comparator_0/AND4_1/B comparator_0/NOT_2/gnd 0.08fF
+C1185 comparator_0/AND4_2/a_7_11# GND 0.02fF
+C1186 enable_0/A3out GND 0.10fF
+C1187 addersub_0/fulladder_3/XOR_0/a_n57_n8# VDD 0.43fF
+C1188 addersub_0/enable_1/A3out addersub_0/XOR_3/B 0.09fF
+C1189 addersub_0/fulladder_3/XOR_1/a_n5_12# GND 0.04fF
+C1190 comparator_0/AND5_1/E comparator_0/AND5_1/w_n53_12# 0.08fF
+C1191 comparator_0/AND4_1/w_68_30# VDD 0.14fF
+C1192 addersub_0/fulladder_2/OR2_1/NORout addersub_0/fulladder_2/OR2_1/D1 0.21fF
+C1193 enable_0/EB3 IA2 0.45fF
+C1194 anding_0/vdd opZ1 0.09fF
+C1195 B0 comparator_0/A3B3out 0.07fF
+C1196 comparator_0/AND5_1/w_n53_12# comparator_0/AND5_1/a_n25_20# 0.08fF
+C1197 enable_0/a_393_n19# GND 0.02fF
+C1198 OR2_0/D1 D0 0.13fF
+C1199 GND comparator_0/XNOR_3/XOR_0/a_n5_12# 0.04fF
+C1200 comparator_0/OR4_0/B comparator_0/AND3_0/w_60_12# 0.03fF
+C1201 addersub_0/XOR_0/a_n57_n33# GND 0.04fF
+C1202 addersub_0/fulladder_1/XOR_0/w_n20_6# addersub_0/fulladder_1/XOR_0/a_n57_n8# 0.07fF
+C1203 addersub_0/fulladder_3/XOR_1/a_n57_n33# GND 0.04fF
+C1204 addersub_0/XOR_0/Y addersub_0/fulladder_0/XOR_0/a_n5_n54# 0.08fF
+C1205 comparator_0/AND5_1/E comparator_0/AND5_1/a_n25_20# 0.25fF
+C1206 addersub_0/fulladder_2/OR2_1/D0 VDD 0.10fF
+C1207 comparator_0/A3B3out comparator_0/AND5_1/gnd 0.06fF
+C1208 addersub_0/XOR_2/Y addersub_0/XOR_3/B 0.20fF
+C1209 GND comparator_0/XNOR_3/XOR_0/a_n57_n33# 0.04fF
+C1210 anding_0/w_471_n46# anding_0/A1o 0.12fF
+C1211 anding_0/w_441_30# anding_0/B1o 0.03fF
+C1212 addersub_0/fulladder_1/XOR_1/w_n20_6# VDD 0.09fF
+C1213 comparator_0/AND4_1/a_32_11# GND 0.02fF
+C1214 addersub_0/fulladder_1/XOR_0/w_n20_n60# addersub_0/fulladder_1/XOR_0/a_n5_n54# 0.02fF
+C1215 comparator_0/AND5_1/gnd comparator_0/AND5_1/a_n25_n19# 0.03fF
+C1216 comparator_0/XNOR_1/XOR_0/w_32_n14# comparator_0/XNOR_1/XOR_0/a_n5_n54# 0.07fF
+C1217 addersub_0/fulladder_0/AND2_3/w_68_30# VDD 0.14fF
+C1218 addersub_0/fulladder_1/XOR_1/a_n5_12# VDD 0.28fF
+C1219 B0 IB3 0.02fF
+C1220 comparator_0/XNOR_0/XOR_0/B comparator_0/XNOR_0/XOR_0/a_n5_n54# 0.08fF
+C1221 addersub_0/fulladder_3/XOR_1/A addersub_0/fulladder_3/XOR_1/w_n72_n14# 0.08fF
+C1222 comparator_0/XNOR_2/XOR_0/w_n20_n60# comparator_0/XNOR_2/XOR_0/a_n5_n54# 0.02fF
+C1223 comparator_0/AND4_0/w_n20_33# comparator_0/A1B1out 0.11fF
+C1224 comparator_0/XNOR_0/XOR_0/a_n5_12# GND 0.04fF
+C1225 addersub_0/XOR_3/w_n72_n14# OR2_0/D1 0.08fF
+C1226 addersub_0/XOR_3/w_n20_6# addersub_0/XOR_3/a_n57_n8# 0.07fF
+C1227 addersub_0/fulladder_2/XOR_0/w_32_n14# VDD 0.09fF
+C1228 anding_0/w_68_30# IA3 0.13fF
+C1229 comparator_0/NOT_1/w_n9_1# comparator_0/NOT_1/out 0.03fF
+C1230 anding_0/w_347_n48# opZ2 0.03fF
+C1231 addersub_0/fulladder_2/XOR_1/w_32_n14# addersub_0/fulladder_2/XOR_1/a_n5_n54# 0.07fF
+C1232 GND IA1 0.24fF
+C1233 anding_0/EB3 IA2 0.15fF
+C1234 addersub_0/fulladder_2/XOR_0/a_n5_n54# VDD 0.05fF
+C1235 comparator_0/XNOR_0/XOR_0/a_n57_n33# GND 0.04fF
+C1236 addersub_0/XOR_3/w_n20_n60# addersub_0/XOR_3/a_n5_n54# 0.02fF
+C1237 enable_0/w_524_0# IA3 0.12fF
+C1238 comparator_0/A3B3out m1_1696_1104# 0.08fF
+C1239 comparator_0/AND5_0/w_60_12# comparator_0/AND5_0/vdd 0.06fF
+C1240 GND comparator_0/XNOR_2/XOR_0/a_47_n33# 0.04fF
+C1241 anding_0/w_167_n47# anding_0/vdd 0.14fF
+C1242 addersub_0/XOR_2/Y addersub_0/XOR_2/w_32_n14# 0.02fF
+C1243 addersub_0/XOR_2/Y addersub_0/fulladder_2/XOR_0/a_n57_n8# 0.08fF
+C1244 comparator_0/XNOR_3/NOT_0/w_n9_1# comparator_0/AND4_0/D 0.03fF
+C1245 addersub_0/fulladder_0/OR2_1/a_n13_n20# addersub_0/fulladder_0/OR2_1/D1 0.09fF
+C1246 comparator_0/AND3_0/gnd comparator_0/A3B3out 0.06fF
+C1247 comparator_0/XNOR_0/XOR_0/Y comparator_0/A3B3out 0.02fF
+C1248 addersub_0/XOR_3/a_47_n33# GND 0.04fF
+C1249 addersub_0/XOR_2/Y addersub_0/XOR_2/a_n5_n54# 0.08fF
+C1250 addersub_0/fulladder_3/XOR_0/w_n20_n60# addersub_0/fulladder_3/XOR_0/a_n57_n8# 0.07fF
+C1251 comparator_0/OR4_1/C comparator_0/OR4_1/D 0.05fF
+C1252 addersub_0/fulladder_3/XOR_0/w_n20_6# addersub_0/XOR_3/B 0.08fF
+C1253 enable_0/w_n12_3# IA0 0.11fF
+C1254 addersub_0/XOR_3/a_n5_n54# addersub_0/XOR_3/B 0.08fF
+C1255 comparator_0/XNOR_2/NOT_0/w_n9_1# comparator_0/A1B1out 0.03fF
+C1256 comparator_0/AND3_0/w_n19_12# comparator_0/NOT_1/out 0.08fF
+C1257 addersub_0/fulladder_3/XOR_0/a_n5_n29# GND 0.04fF
+C1258 comparator_0/AND3_1/w_n19_12# comparator_0/A3B3out 0.08fF
+C1259 addersub_0/fulladder_2/D1 VDD 0.64fF
+C1260 comparator_0/OR4_0/n comparator_0/OR4_0/C 0.15fF
+C1261 addersub_0/fulladder_1/OR2_1/w_n19_2# addersub_0/fulladder_1/OR2_1/a_1_10# 0.01fF
+C1262 comparator_0/AND5_0/gnd comparator_0/AND5_0/a_7_n19# 0.03fF
+C1263 addersub_0/fulladder_3/XOR_0/a_n5_12# addersub_0/XOR_3/B 0.08fF
+C1264 decoder_0/gnd decoder_0/a_115_n19# 0.02fF
+C1265 B2 comparator_0/XNOR_1/XOR_0/w_n20_n60# 0.08fF
+C1266 comparator_0/AND5_1/E VDD 0.07fF
+C1267 comparator_0/XNOR_1/XOR_0/w_32_n14# VDD 0.09fF
+C1268 addersub_0/XOR_0/Y OR2_0/D1 0.82fF
+C1269 comparator_0/OR4_1/B comparator_0/AND2_2/w_68_30# 0.03fF
+C1270 comparator_0/AND4_1/B comparator_0/AND4_1/C 0.05fF
+C1271 enable_0/w_n12_3# enable_0/EB3 0.12fF
+C1272 decoder_0/gnd decoder_0/nS1 0.29fF
+C1273 addersub_0/fulladder_3/AND2_3/w_0_33# addersub_0/XOR_3/Y 0.11fF
+C1274 addersub_0/XOR_0/Y GND 1.47fF
+C1275 anding_0/w_630_30# anding_0/vdd 0.29fF
+C1276 B2 comparator_0/XNOR_2/XOR_0/w_n20_6# 0.08fF
+C1277 comparator_0/XNOR_1/XOR_0/a_n5_n54# VDD 0.05fF
+C1278 addersub_0/XOR_2/w_n20_6# OR2_0/D1 0.08fF
+C1279 addersub_0/fulladder_3/OR2_1/w_n19_2# addersub_0/fulladder_3/OR2_1/D0 0.08fF
+C1280 comparator_0/AND2_1/a_32_11# GND 0.02fF
+C1281 anding_0/gnd IA3 0.05fF
+C1282 enable_0/w_524_0# enable_0/EB3 0.12fF
+C1283 OR2_0/ORout IB3 0.18fF
+C1284 addersub_0/fulladder_0/XOR_0/w_n72_n14# addersub_0/fulladder_0/XOR_0/a_n57_n8# 0.02fF
+C1285 addersub_0/fulladder_1/XOR_1/a_47_n33# GND 0.04fF
+C1286 addersub_0/enable_1/w_366_3# OR2_0/ORout 0.11fF
+C1287 addersub_0/enable_1/w_524_0# addersub_0/enable_1/B2out 0.03fF
+C1288 addersub_0/XOR_1/a_n57_n8# VDD 0.43fF
+C1289 addersub_0/XOR_2/a_n5_12# OR2_0/D1 0.08fF
+C1290 addersub_0/XOR_2/a_n5_12# GND 0.04fF
+C1291 comparator_0/AND4_1/a_32_11# comparator_0/A3B3out 0.05fF
+C1292 enable_0/w_245_0# B2 0.29fF
+C1293 addersub_0/XOR_2/w_n72_n14# addersub_0/XOR_3/B 0.07fF
+C1294 comparator_0/AND3_0/gnd comparator_0/AND3_0/a_8_n19# 0.03fF
+C1295 addersub_0/XOR_2/a_n57_n33# GND 0.04fF
+C1296 addersub_0/fulladder_1/XOR_1/w_n20_6# addersub_0/fulladder_1/XOR_1/a_n57_n8# 0.07fF
+C1297 comparator_0/AND4_0/a_7_11# GND 0.02fF
+C1298 anding_0/w_283_n45# anding_0/B2o 0.11fF
+C1299 addersub_0/fulladder_3/AND2_3/w_68_30# VDD 0.14fF
+C1300 D0 decoder_0/gnd 0.26fF
+C1301 anding_0/vdd IA3 0.32fF
+C1302 addersub_0/fulladder_2/D1 addersub_0/fulladder_2/XOR_1/w_n72_n14# 0.07fF
+C1303 anding_0/w_68_30# anding_0/EB3 0.13fF
+C1304 anding_0/gnd IA0 0.05fF
+C1305 addersub_0/fulladder_0/XOR_0/w_n20_n60# VDD 0.09fF
+C1306 addersub_0/fulladder_0/XOR_1/a_n57_n8# OR2_0/D1 0.08fF
+C1307 addersub_0/fulladder_1/XOR_1/w_n20_n60# addersub_0/fulladder_1/XOR_1/a_n5_n54# 0.02fF
+C1308 addersub_0/fulladder_1/XOR_1/w_32_n14# opY1 0.02fF
+C1309 comparator_0/XNOR_2/XOR_0/Y comparator_0/XNOR_2/NOT_0/gnd 0.01fF
+C1310 addersub_0/fulladder_0/XOR_1/a_n57_n8# GND 0.18fF
+C1311 addersub_0/fulladder_2/OR2_1/a_n13_n20# addersub_0/fulladder_3/D1 0.08fF
+C1312 comparator_0/AND4_2/w_n20_33# comparator_0/A3B3out 0.11fF
+C1313 VDD decoder_0/w_334_0# 0.12fF
+C1314 B3 m1_1696_1104# 0.07fF
+C1315 comparator_0/XNOR_1/XOR_0/w_n72_n14# VDD 0.09fF
+C1316 enable_0/w_56_0# IB0 0.12fF
+C1317 addersub_0/fulladder_1/XOR_1/a_n5_n54# opY1 0.08fF
+C1318 addersub_0/fulladder_0/XOR_1/a_n5_n13# GND 0.04fF
+C1319 enable_0/B1out B2 0.09fF
+C1320 B2 comparator_0/AND3_1/a_8_20# 0.16fF
+C1321 anding_0/vdd IA0 0.29fF
+C1322 addersub_0/fulladder_1/XOR_0/a_n5_12# GND 0.04fF
+C1323 decoder_0/a_209_n19# decoder_0/gnd 0.02fF
+C1324 comparator_0/AND5_0/gnd comparator_0/A3B3out 0.09fF
+C1325 comparator_0/NOT_4/in comparator_0/NOT_4/out 0.02fF
+C1326 enable_0/EB3 enable_0/a_582_n19# 0.05fF
+C1327 OR2_0/ORout addersub_0/enable_1/a_393_n19# 0.05fF
+C1328 addersub_0/fulladder_2/XOR_0/w_32_n14# addersub_0/fulladder_2/XOR_0/a_n5_12# 0.08fF
+C1329 IA1 IB3 0.11fF
+C1330 IB1 IA3 0.01fF
+C1331 IA2 IB2 0.01fF
+C1332 addersub_0/fulladder_1/XOR_0/w_n72_n14# addersub_0/XOR_3/B 0.08fF
+C1333 addersub_0/XOR_3/B IA3 0.15fF
+C1334 comparator_0/OR4_0/w_60_12# comparator_0/OR4_0/vdd 0.06fF
+C1335 addersub_0/fulladder_2/AND2_2/w_68_30# addersub_0/fulladder_2/OR2_1/D0 0.03fF
+C1336 addersub_0/fulladder_2/OR2_1/NORout addersub_0/fulladder_2/OR2_1/w_35_2# 0.10fF
+C1337 addersub_0/fulladder_1/XOR_0/a_n57_n33# GND 0.04fF
+C1338 anding_0/A3o anding_0/gnd 0.19fF
+C1339 B2 comparator_0/XNOR_3/XOR_0/a_n57_n8# 0.08fF
+C1340 anding_0/w_283_n45# anding_0/vdd 0.15fF
+C1341 addersub_0/fulladder_0/AND2_2/a_32_11# OR2_0/D1 0.05fF
+C1342 comparator_0/OR4_0/vdd comparator_0/OR4_0/a_n8_20# 0.02fF
+C1343 addersub_0/fulladder_3/OR2_1/D0 addersub_0/XOR_3/Y 0.01fF
+C1344 addersub_0/fulladder_0/AND2_2/a_32_11# GND 0.02fF
+C1345 comparator_0/AND4_2/a_7_11# comparator_0/AND4_2/a_18_11# 0.03fF
+C1346 addersub_0/fulladder_3/XOR_1/w_n20_n60# addersub_0/fulladder_3/XOR_1/a_n57_n8# 0.07fF
+C1347 B2 IB0 0.40fF
+C1348 addersub_0/XOR_1/a_n5_n29# GND 0.04fF
+C1349 comparator_0/XNOR_0/XOR_0/B m1_1696_1104# 0.24fF
+C1350 addersub_0/XOR_3/Y OR2_0/D1 0.12fF
+C1351 anding_0/w_536_30# anding_0/EB3 0.13fF
+C1352 addersub_0/enable_1/w_245_0# IB1 0.11fF
+C1353 addersub_0/enable_1/w_245_0# addersub_0/XOR_3/B 0.35fF
+C1354 comparator_0/XNOR_1/XOR_0/w_32_n14# comparator_0/XNOR_1/XOR_0/Y 0.02fF
+C1355 addersub_0/fulladder_0/OR2_1/NORout addersub_0/fulladder_0/OR2_1/D0 0.24fF
+C1356 comparator_0/XNOR_3/XOR_0/w_n20_n60# comparator_0/XNOR_3/XOR_0/a_n57_n8# 0.07fF
+C1357 addersub_0/XOR_3/Y GND 1.47fF
+C1358 IA0 IB1 0.10fF
+C1359 addersub_0/XOR_3/B IA0 0.15fF
+C1360 anding_0/vdd anding_0/A3o 0.33fF
+C1361 comparator_0/XNOR_1/XOR_0/a_n5_n54# comparator_0/XNOR_1/XOR_0/Y 0.08fF
+C1362 anding_0/EB3 anding_0/a_405_11# 0.05fF
+C1363 anding_0/gnd opZ3 0.25fF
+C1364 addersub_0/fulladder_2/AND2_2/w_0_33# addersub_0/fulladder_2/XOR_1/A 0.11fF
+C1365 comparator_0/OR4_1/w_n26_12# comparator_0/OR4_1/n 0.03fF
+C1366 comparator_0/NOT_5/w_n9_1# VDD 0.05fF
+C1367 addersub_0/XOR_3/Y addersub_0/fulladder_3/XOR_0/a_n5_n54# 0.08fF
+C1368 addersub_0/fulladder_2/OR2_1/D0 addersub_0/fulladder_2/OR2_1/D1 0.05fF
+C1369 addersub_0/fulladder_2/XOR_1/w_n72_n14# VDD 0.09fF
+C1370 comparator_0/XNOR_2/XOR_0/a_n57_n8# VDD 0.43fF
+C1371 anding_0/gnd anding_0/a_594_11# 0.02fF
+C1372 enable_0/EB3 IB1 0.60fF
+C1373 addersub_0/enable_1/B2out GND 0.10fF
+C1374 comparator_0/OR4_1/n comparator_0/OR4_1/vdd 0.02fF
+C1375 anding_0/vdd anding_0/EB3 2.13fF
+C1376 addersub_0/fulladder_2/OR2_1/a_n13_10# addersub_0/fulladder_2/OR2_1/w_35_2# 0.05fF
+C1377 enable_0/B1out GND 0.10fF
+C1378 addersub_0/fulladder_0/XOR_1/w_n72_n14# addersub_0/fulladder_0/XOR_1/a_n57_n8# 0.02fF
+C1379 addersub_0/XOR_1/Y VDD 0.69fF
+C1380 decoder_0/S0 decoder_0/nS1 0.17fF
+C1381 addersub_0/XOR_3/a_n57_n8# VDD 0.43fF
+C1382 addersub_0/enable_1/B1out addersub_0/XOR_3/B 0.09fF
+C1383 addersub_0/fulladder_1/AND2_3/w_68_30# addersub_0/fulladder_1/OR2_1/D1 0.03fF
+C1384 GND comparator_0/NOT_4/out 0.05fF
+C1385 addersub_0/enable_1/a_115_n19# GND 0.02fF
+C1386 B2 comparator_0/AND5_0/vdd 0.06fF
+C1387 comparator_0/OR4_1/w_n26_12# comparator_0/OR4_1/E 0.08fF
+C1388 anding_0/vdd opZ3 0.09fF
+C1389 addersub_0/fulladder_1/OR2_1/D1 GND 0.10fF
+C1390 comparator_0/OR4_1/D GND 0.10fF
+C1391 addersub_0/fulladder_3/XOR_0/w_n20_n60# VDD 0.09fF
+C1392 addersub_0/fulladder_1/D1 addersub_0/fulladder_1/XOR_1/a_n5_n54# 0.08fF
+C1393 B2 comparator_0/AND4_1/w_n20_33# 0.11fF
+C1394 addersub_0/fulladder_3/D1 addersub_0/XOR_3/Y 0.62fF
+C1395 addersub_0/XOR_0/a_n5_n54# addersub_0/XOR_0/w_32_n14# 0.07fF
+C1396 addersub_0/fulladder_3/XOR_1/a_n57_n8# GND 0.18fF
+C1397 comparator_0/AND5_1/w_n53_12# comparator_0/A2B2out 0.08fF
+C1398 GND comparator_0/XNOR_3/XOR_0/a_n57_n8# 0.18fF
+C1399 enable_0/a_209_n19# GND 0.02fF
+C1400 addersub_0/XOR_0/w_n20_6# VDD 0.09fF
+C1401 B0 IA3 0.02fF
+C1402 anding_0/w_719_30# anding_0/A0o 0.03fF
+C1403 anding_0/w_711_n49# anding_0/vdd 0.16fF
+C1404 addersub_0/fulladder_1/OR2_1/NORout addersub_0/fulladder_2/D1 0.03fF
+C1405 comparator_0/NOT_7/in comparator_0/AND5_1/E 0.02fF
+C1406 addersub_0/XOR_0/a_n5_n13# GND 0.04fF
+C1407 addersub_0/fulladder_3/XOR_1/a_n5_n13# GND 0.04fF
+C1408 addersub_0/enable_1/w_56_0# addersub_0/enable_1/A0out 0.03fF
+C1409 addersub_0/enable_1/w_429_0# IB2 0.11fF
+C1410 comparator_0/A2B2out comparator_0/AND5_1/a_n25_20# 0.16fF
+C1411 GND IB0 0.24fF
+C1412 GND comparator_0/XNOR_3/XOR_0/a_n5_n13# 0.04fF
+C1413 addersub_0/fulladder_2/AND2_3/w_0_33# addersub_0/XOR_3/B 0.11fF
+C1414 anding_0/EB3 IB1 0.16fF
+C1415 addersub_0/XOR_0/a_n5_12# OR2_0/D1 0.08fF
+C1416 comparator_0/XNOR_0/XOR_0/w_n20_n60# comparator_0/XNOR_0/XOR_0/a_n57_n8# 0.07fF
+C1417 comparator_0/AND4_1/a_7_11# GND 0.02fF
+C1418 decoder_0/S0 D0 0.09fF
+C1419 addersub_0/XOR_0/a_n5_12# GND 0.04fF
+C1420 comparator_0/XNOR_1/XOR_0/Y VDD 0.05fF
+C1421 comparator_0/XNOR_1/XOR_0/w_32_n14# comparator_0/XNOR_1/XOR_0/a_n5_12# 0.08fF
+C1422 addersub_0/fulladder_1/XOR_1/a_n57_n8# VDD 0.43fF
+C1423 anding_0/w_441_30# anding_0/EB3 0.13fF
+C1424 comparator_0/AND4_0/w_n20_33# comparator_0/A3B3out 0.11fF
+C1425 addersub_0/fulladder_2/XOR_0/w_n20_6# VDD 0.09fF
+C1426 comparator_0/XNOR_0/XOR_0/a_n57_n8# GND 0.18fF
+C1427 addersub_0/fulladder_3/AND2_2/a_32_11# GND 0.02fF
+C1428 addersub_0/fulladder_2/XOR_1/w_32_n14# addersub_0/fulladder_2/XOR_1/a_n5_12# 0.08fF
+C1429 comparator_0/NOT_1/w_n9_1# comparator_0/NOT_1/in 0.06fF
+C1430 addersub_0/XOR_0/a_n5_n54# addersub_0/XOR_3/B 0.08fF
+C1431 comparator_0/AND4_1/C comparator_0/AND4_1/a_18_11# 0.05fF
+C1432 addersub_0/fulladder_3/D1 addersub_0/fulladder_3/XOR_1/a_n57_n8# 0.08fF
+C1433 addersub_0/fulladder_1/XOR_1/A addersub_0/fulladder_1/XOR_0/w_32_n14# 0.02fF
+C1434 addersub_0/fulladder_3/OR2_1/NORout addersub_0/fulladder_3/OR2_1/D0 0.24fF
+C1435 addersub_0/fulladder_2/XOR_0/a_n5_12# VDD 0.28fF
+C1436 comparator_0/XNOR_0/XOR_0/a_n5_n13# GND 0.04fF
+C1437 addersub_0/fulladder_2/XOR_1/a_n5_n54# GND 0.15fF
+C1438 m1_n78_n1231# Gnd 0.13fF **FLOATING
+C1439 m1_1696_1104# Gnd 0.52fF **FLOATING
+C1440 decoder_0/a_298_n19# Gnd 0.01fF
+C1441 decoder_0/a_209_n19# Gnd 0.01fF
+C1442 decoder_0/a_115_n19# Gnd 0.01fF
+C1443 decoder_0/a_20_n19# Gnd 0.01fF
+C1444 decoder_0/gnd Gnd 2.58fF
+C1445 D0 Gnd 0.80fF
+C1446 decoder_0/nS1 Gnd 2.56fF
+C1447 decoder_0/A1 Gnd 0.14fF
+C1448 decoder_0/S0 Gnd 6.01fF
+C1449 decoder_0/S1 Gnd 8.32fF
+C1450 decoder_0/w_n31_n66# Gnd 0.62fF
+C1451 decoder_0/w_334_0# Gnd 0.50fF
+C1452 decoder_0/w_245_0# Gnd 1.66fF
+C1453 decoder_0/w_151_0# Gnd 1.76fF
+C1454 decoder_0/w_56_0# Gnd 0.96fF
+C1455 decoder_0/w_n32_n2# Gnd 1.64fF
+C1456 comparator_0/AND5_1/gnd Gnd 0.46fF
+C1457 comparator_0/OR4_1/E Gnd 0.56fF
+C1458 comparator_0/AND5_1/vdd Gnd 0.31fF
+C1459 comparator_0/AND5_1/a_n25_20# Gnd 0.30fF
+C1460 comparator_0/A1B1out Gnd 11.99fF
+C1461 comparator_0/A2B2out Gnd 13.40fF
+C1462 comparator_0/A3B3out Gnd 22.84fF
+C1463 comparator_0/AND5_1/w_60_12# Gnd 0.78fF
+C1464 comparator_0/AND5_1/w_n53_12# Gnd 2.15fF
+C1465 comparator_0/NOT_4/gnd Gnd 0.08fF
+C1466 VDD Gnd 12.90fF
+C1467 comparator_0/NOT_4/in Gnd 0.17fF
+C1468 comparator_0/NOT_4/w_n9_1# Gnd 0.40fF
+C1469 comparator_0/AND5_0/gnd Gnd 0.46fF
+C1470 comparator_0/OR4_0/E Gnd 0.54fF
+C1471 comparator_0/AND5_0/vdd Gnd 0.31fF
+C1472 comparator_0/AND5_0/a_n25_20# Gnd 0.30fF
+C1473 comparator_0/AND5_0/w_60_12# Gnd 0.78fF
+C1474 comparator_0/AND5_0/w_n53_12# Gnd 2.15fF
+C1475 comparator_0/NOT_3/gnd Gnd 0.08fF
+C1476 comparator_0/AND5_0/D Gnd 1.15fF
+C1477 comparator_0/NOT_3/in Gnd 0.17fF
+C1478 comparator_0/NOT_3/w_n9_1# Gnd 0.40fF
+C1479 comparator_0/NOT_2/gnd Gnd 0.08fF
+C1480 comparator_0/NOT_2/in Gnd 0.17fF
+C1481 comparator_0/NOT_2/w_n9_1# Gnd 0.40fF
+C1482 comparator_0/XNOR_3/NOT_0/gnd Gnd 0.08fF
+C1483 comparator_0/AND4_0/D Gnd 1.46fF
+C1484 comparator_0/XNOR_3/XOR_0/Y Gnd 0.32fF
+C1485 comparator_0/XNOR_3/NOT_0/w_n9_1# Gnd 0.40fF
+C1486 comparator_0/XNOR_3/XOR_0/a_47_n33# Gnd 0.01fF
+C1487 comparator_0/XNOR_3/XOR_0/a_n57_n33# Gnd 0.01fF
+C1488 comparator_0/XNOR_3/XOR_0/a_n5_n29# Gnd 0.01fF
+C1489 comparator_0/XNOR_3/XOR_0/a_n5_n13# Gnd 0.01fF
+C1490 comparator_0/XNOR_3/XOR_0/a_n5_n54# Gnd 0.50fF
+C1491 comparator_0/XNOR_3/XOR_0/a_n5_12# Gnd 0.43fF
+C1492 comparator_0/XNOR_3/XOR_0/a_n57_n8# Gnd 0.02fF
+C1493 comparator_0/XNOR_3/XOR_0/w_n20_n60# Gnd 0.64fF
+C1494 comparator_0/XNOR_3/XOR_0/w_32_n14# Gnd 0.64fF
+C1495 comparator_0/XNOR_3/XOR_0/w_n72_n14# Gnd 0.64fF
+C1496 comparator_0/XNOR_3/XOR_0/w_n20_6# Gnd 0.64fF
+C1497 comparator_0/NOT_1/gnd Gnd 0.08fF
+C1498 comparator_0/NOT_1/out Gnd 0.88fF
+C1499 comparator_0/NOT_1/in Gnd 0.17fF
+C1500 comparator_0/NOT_1/w_n9_1# Gnd 0.40fF
+C1501 comparator_0/NOT_0/gnd Gnd 0.08fF
+C1502 comparator_0/NOT_0/in Gnd 0.17fF
+C1503 comparator_0/NOT_0/w_n9_1# Gnd 0.40fF
+C1504 comparator_0/XNOR_2/NOT_0/gnd Gnd 0.08fF
+C1505 comparator_0/XNOR_2/XOR_0/Y Gnd 0.32fF
+C1506 comparator_0/XNOR_2/NOT_0/w_n9_1# Gnd 0.40fF
+C1507 comparator_0/XNOR_2/XOR_0/a_47_n33# Gnd 0.01fF
+C1508 comparator_0/XNOR_2/XOR_0/a_n57_n33# Gnd 0.01fF
+C1509 comparator_0/XNOR_2/XOR_0/a_n5_n29# Gnd 0.01fF
+C1510 comparator_0/XNOR_2/XOR_0/a_n5_n13# Gnd 0.01fF
+C1511 GND Gnd 11.88fF
+C1512 comparator_0/XNOR_2/XOR_0/a_n5_n54# Gnd 0.50fF
+C1513 comparator_0/XNOR_2/XOR_0/a_n5_12# Gnd 0.43fF
+C1514 comparator_0/XNOR_2/XOR_0/a_n57_n8# Gnd 0.02fF
+C1515 comparator_0/XNOR_2/XOR_0/w_n20_n60# Gnd 0.64fF
+C1516 comparator_0/XNOR_2/XOR_0/w_32_n14# Gnd 0.64fF
+C1517 comparator_0/XNOR_2/XOR_0/w_n72_n14# Gnd 0.64fF
+C1518 comparator_0/XNOR_2/XOR_0/w_n20_6# Gnd 0.64fF
+C1519 comparator_0/XNOR_1/NOT_0/gnd Gnd 0.08fF
+C1520 comparator_0/XNOR_1/XOR_0/Y Gnd 0.32fF
+C1521 comparator_0/XNOR_1/NOT_0/w_n9_1# Gnd 0.40fF
+C1522 comparator_0/XNOR_1/XOR_0/a_47_n33# Gnd 0.01fF
+C1523 comparator_0/XNOR_1/XOR_0/a_n57_n33# Gnd 0.01fF
+C1524 comparator_0/XNOR_1/XOR_0/a_n5_n29# Gnd 0.01fF
+C1525 comparator_0/XNOR_1/XOR_0/a_n5_n13# Gnd 0.01fF
+C1526 comparator_0/XNOR_1/XOR_0/a_n5_n54# Gnd 0.50fF
+C1527 comparator_0/XNOR_1/XOR_0/a_n5_12# Gnd 0.43fF
+C1528 comparator_0/XNOR_1/XOR_0/a_n57_n8# Gnd 0.02fF
+C1529 comparator_0/XNOR_1/XOR_0/w_n20_n60# Gnd 0.64fF
+C1530 comparator_0/XNOR_1/XOR_0/w_32_n14# Gnd 0.64fF
+C1531 comparator_0/XNOR_1/XOR_0/w_n72_n14# Gnd 0.64fF
+C1532 comparator_0/XNOR_1/XOR_0/w_n20_6# Gnd 0.64fF
+C1533 comparator_0/XNOR_0/NOT_0/gnd Gnd 0.08fF
+C1534 comparator_0/XNOR_0/XOR_0/Y Gnd 0.32fF
+C1535 comparator_0/XNOR_0/NOT_0/w_n9_1# Gnd 0.40fF
+C1536 comparator_0/XNOR_0/XOR_0/a_47_n33# Gnd 0.01fF
+C1537 comparator_0/XNOR_0/XOR_0/a_n57_n33# Gnd 0.01fF
+C1538 comparator_0/XNOR_0/XOR_0/a_n5_n29# Gnd 0.01fF
+C1539 comparator_0/XNOR_0/XOR_0/a_n5_n13# Gnd 0.01fF
+C1540 comparator_0/XNOR_0/XOR_0/a_n5_n54# Gnd 0.50fF
+C1541 comparator_0/XNOR_0/XOR_0/B Gnd 1.42fF
+C1542 comparator_0/XNOR_0/XOR_0/a_n5_12# Gnd 0.43fF
+C1543 comparator_0/XNOR_0/XOR_0/a_n57_n8# Gnd 0.02fF
+C1544 comparator_0/XNOR_0/XOR_0/w_n20_n60# Gnd 0.64fF
+C1545 comparator_0/XNOR_0/XOR_0/w_32_n14# Gnd 0.64fF
+C1546 comparator_0/XNOR_0/XOR_0/w_n72_n14# Gnd 0.64fF
+C1547 comparator_0/XNOR_0/XOR_0/w_n20_6# Gnd 0.64fF
+C1548 comparator_0/AND2_2/a_32_11# Gnd 0.01fF
+C1549 comparator_0/B3 Gnd 0.57fF
+C1550 comparator_0/AND2_2/w_68_30# Gnd 0.43fF
+C1551 comparator_0/AND2_2/w_0_33# Gnd 1.18fF
+C1552 comparator_0/AND2_1/a_32_11# Gnd 0.01fF
+C1553 comparator_0/nB3 Gnd 0.65fF
+C1554 A3 Gnd 7.65fF
+C1555 comparator_0/AND2_1/w_68_30# Gnd 0.43fF
+C1556 comparator_0/AND2_1/w_0_33# Gnd 1.18fF
+C1557 comparator_0/AND4_2/a_32_11# Gnd 0.01fF
+C1558 comparator_0/AND4_2/a_18_11# Gnd 0.01fF
+C1559 comparator_0/AND4_2/a_7_11# Gnd 0.01fF
+C1560 comparator_0/AND4_2/A Gnd 0.40fF
+C1561 comparator_0/AND4_2/w_68_30# Gnd 0.69fF
+C1562 comparator_0/AND4_2/w_n20_33# Gnd 1.56fF
+C1563 comparator_0/AND4_0/a_32_11# Gnd 0.01fF
+C1564 comparator_0/AND4_0/a_18_11# Gnd 0.01fF
+C1565 comparator_0/AND4_0/a_7_11# Gnd 0.01fF
+C1566 opX2 Gnd 0.87fF
+C1567 comparator_0/AND4_0/w_68_30# Gnd 0.69fF
+C1568 comparator_0/AND4_0/w_n20_33# Gnd 1.56fF
+C1569 comparator_0/AND4_1/a_32_11# Gnd 0.01fF
+C1570 comparator_0/AND4_1/a_18_11# Gnd 0.01fF
+C1571 comparator_0/AND4_1/a_7_11# Gnd 0.01fF
+C1572 comparator_0/OR4_0/C Gnd 0.63fF
+C1573 comparator_0/AND4_1/C Gnd 0.66fF
+C1574 comparator_0/AND4_1/B Gnd 1.01fF
+C1575 comparator_0/AND4_1/w_68_30# Gnd 0.69fF
+C1576 comparator_0/AND4_1/w_n20_33# Gnd 1.56fF
+C1577 comparator_0/NOT_7/gnd Gnd 0.08fF
+C1578 comparator_0/NOT_7/in Gnd 0.17fF
+C1579 comparator_0/NOT_7/w_n9_1# Gnd 0.40fF
+C1580 comparator_0/AND3_1/gnd Gnd 0.37fF
+C1581 comparator_0/AND3_1/vdd Gnd 0.21fF
+C1582 comparator_0/AND3_1/a_8_20# Gnd 0.21fF
+C1583 B2 Gnd 67.77fF
+C1584 comparator_0/nA2 Gnd 0.63fF
+C1585 comparator_0/AND3_1/w_60_12# Gnd 0.78fF
+C1586 comparator_0/AND3_1/w_n19_12# Gnd 1.47fF
+C1587 comparator_0/NOT_6/gnd Gnd 0.08fF
+C1588 comparator_0/NOT_6/in Gnd 0.17fF
+C1589 comparator_0/NOT_6/w_n9_1# Gnd 0.40fF
+C1590 comparator_0/OR4_1/gnd Gnd 0.42fF
+C1591 opX1 Gnd 0.80fF
+C1592 comparator_0/OR4_1/vdd Gnd 0.27fF
+C1593 comparator_0/OR4_1/n Gnd 0.22fF
+C1594 comparator_0/OR4_1/w_60_12# Gnd 0.78fF
+C1595 comparator_0/OR4_1/w_n26_12# Gnd 1.61fF
+C1596 comparator_0/AND3_0/gnd Gnd 0.37fF
+C1597 comparator_0/AND3_0/vdd Gnd 0.21fF
+C1598 comparator_0/AND3_0/a_8_20# Gnd 0.21fF
+C1599 comparator_0/A2 Gnd 1.77fF
+C1600 comparator_0/AND3_0/w_60_12# Gnd 0.78fF
+C1601 comparator_0/AND3_0/w_n19_12# Gnd 1.47fF
+C1602 comparator_0/NOT_5/gnd Gnd 0.08fF
+C1603 comparator_0/NOT_5/in Gnd 0.17fF
+C1604 comparator_0/NOT_5/w_n9_1# Gnd 0.40fF
+C1605 comparator_0/OR4_0/gnd Gnd 0.42fF
+C1606 opX3 Gnd 0.25fF
+C1607 comparator_0/OR4_0/vdd Gnd 0.27fF
+C1608 comparator_0/OR4_0/n Gnd 0.22fF
+C1609 comparator_0/OR4_0/D Gnd 0.57fF
+C1610 comparator_0/OR4_0/B Gnd 0.56fF
+C1611 comparator_0/OR4_0/w_60_12# Gnd 0.78fF
+C1612 comparator_0/OR4_0/w_n26_12# Gnd 1.61fF
+C1613 enable_0/a_671_n19# Gnd 0.01fF
+C1614 enable_0/a_582_n19# Gnd 0.01fF
+C1615 enable_0/a_488_n19# Gnd 0.01fF
+C1616 enable_0/a_393_n19# Gnd 0.01fF
+C1617 enable_0/a_298_n19# Gnd 0.01fF
+C1618 enable_0/a_209_n19# Gnd 0.01fF
+C1619 enable_0/a_115_n19# Gnd 0.01fF
+C1620 enable_0/a_20_n19# Gnd 0.01fF
+C1621 B3 Gnd 7.13fF
+C1622 enable_0/A3out Gnd 0.08fF
+C1623 enable_0/B2out Gnd 0.08fF
+C1624 enable_0/A2out Gnd 0.08fF
+C1625 enable_0/B1out Gnd 0.08fF
+C1626 enable_0/A1out Gnd 0.08fF
+C1627 enable_0/B0out Gnd 0.08fF
+C1628 enable_0/A0out Gnd 0.08fF
+C1629 enable_0/EB3 Gnd 71.61fF
+C1630 enable_0/w_707_0# Gnd 0.50fF
+C1631 enable_0/w_618_0# Gnd 1.66fF
+C1632 enable_0/w_524_0# Gnd 1.28fF
+C1633 enable_0/w_429_0# Gnd 1.74fF
+C1634 enable_0/w_366_3# Gnd 1.09fF
+C1635 enable_0/w_334_0# Gnd 0.50fF
+C1636 enable_0/w_245_0# Gnd 1.66fF
+C1637 enable_0/w_151_0# Gnd 1.76fF
+C1638 enable_0/w_56_0# Gnd 1.74fF
+C1639 enable_0/w_n12_3# Gnd 1.18fF
+C1640 anding_0/a_675_n68# Gnd 0.01fF
+C1641 opZ0 Gnd 0.78fF
+C1642 anding_0/a_499_n68# Gnd 0.01fF
+C1643 opZ1 Gnd 1.50fF
+C1644 anding_0/a_683_11# Gnd 0.01fF
+C1645 anding_0/a_594_11# Gnd 0.01fF
+C1646 anding_0/a_500_11# Gnd 0.01fF
+C1647 anding_0/a_311_n67# Gnd 0.01fF
+C1648 opZ2 Gnd 1.51fF
+C1649 anding_0/a_405_11# Gnd 0.01fF
+C1650 anding_0/a_310_11# Gnd 0.01fF
+C1651 anding_0/a_131_n66# Gnd 0.01fF
+C1652 opZ3 Gnd 1.50fF
+C1653 anding_0/a_221_11# Gnd 0.01fF
+C1654 anding_0/a_127_11# Gnd 0.01fF
+C1655 anding_0/a_32_11# Gnd 0.01fF
+C1656 anding_0/gnd Gnd 9.04fF
+C1657 anding_0/A0o Gnd 0.12fF
+C1658 anding_0/B0o Gnd 1.31fF
+C1659 anding_0/EB3 Gnd 59.50fF
+C1660 anding_0/A1o Gnd 0.95fF
+C1661 anding_0/B1o Gnd 1.00fF
+C1662 anding_0/A2o Gnd 0.92fF
+C1663 anding_0/B2o Gnd 0.99fF
+C1664 anding_0/A3o Gnd 0.91fF
+C1665 anding_0/B3o Gnd 0.13fF
+C1666 anding_0/vdd Gnd 9.89fF
+C1667 anding_0/w_711_n49# Gnd 0.77fF
+C1668 anding_0/w_647_n46# Gnd 1.11fF
+C1669 anding_0/w_535_n49# Gnd 0.77fF
+C1670 anding_0/w_471_n46# Gnd 1.11fF
+C1671 anding_0/w_347_n48# Gnd 0.77fF
+C1672 anding_0/w_283_n45# Gnd 1.11fF
+C1673 anding_0/w_167_n47# Gnd 0.66fF
+C1674 anding_0/w_105_n44# Gnd 1.07fF
+C1675 anding_0/w_719_30# Gnd 0.50fF
+C1676 anding_0/w_630_30# Gnd 1.66fF
+C1677 anding_0/w_536_30# Gnd 1.76fF
+C1678 anding_0/w_441_30# Gnd 0.96fF
+C1679 anding_0/w_378_33# Gnd 1.09fF
+C1680 anding_0/w_346_30# Gnd 0.50fF
+C1681 anding_0/w_257_30# Gnd 1.66fF
+C1682 anding_0/w_163_30# Gnd 1.76fF
+C1683 anding_0/w_68_30# Gnd 0.48fF
+C1684 anding_0/w_0_33# Gnd 1.18fF
+C1685 addersub_0/XOR_3/B Gnd 25.82fF
+C1686 addersub_0/XOR_3/a_47_n33# Gnd 0.01fF
+C1687 addersub_0/XOR_3/a_n57_n33# Gnd 0.01fF
+C1688 addersub_0/XOR_3/a_n5_n29# Gnd 0.01fF
+C1689 addersub_0/XOR_3/a_n5_n13# Gnd 0.01fF
+C1690 addersub_0/XOR_3/a_n5_n54# Gnd 0.50fF
+C1691 addersub_0/XOR_3/a_n5_12# Gnd 0.43fF
+C1692 addersub_0/XOR_3/a_n57_n8# Gnd 0.02fF
+C1693 OR2_0/D1 Gnd 7.92fF
+C1694 addersub_0/XOR_3/w_n20_n60# Gnd 0.64fF
+C1695 addersub_0/XOR_3/w_32_n14# Gnd 0.64fF
+C1696 addersub_0/XOR_3/w_n72_n14# Gnd 0.64fF
+C1697 addersub_0/XOR_3/w_n20_6# Gnd 0.64fF
+C1698 addersub_0/XOR_2/a_47_n33# Gnd 0.01fF
+C1699 addersub_0/XOR_2/a_n57_n33# Gnd 0.01fF
+C1700 addersub_0/XOR_2/a_n5_n29# Gnd 0.01fF
+C1701 addersub_0/XOR_2/a_n5_n13# Gnd 0.01fF
+C1702 addersub_0/XOR_2/a_n5_n54# Gnd 0.50fF
+C1703 addersub_0/XOR_2/a_n5_12# Gnd 0.43fF
+C1704 addersub_0/XOR_2/a_n57_n8# Gnd 0.02fF
+C1705 addersub_0/XOR_2/w_n20_n60# Gnd 0.64fF
+C1706 addersub_0/XOR_2/w_32_n14# Gnd 0.64fF
+C1707 addersub_0/XOR_2/w_n72_n14# Gnd 0.64fF
+C1708 addersub_0/XOR_2/w_n20_6# Gnd 0.64fF
+C1709 addersub_0/XOR_1/a_47_n33# Gnd 0.01fF
+C1710 addersub_0/XOR_1/a_n57_n33# Gnd 0.01fF
+C1711 addersub_0/XOR_1/a_n5_n29# Gnd 0.01fF
+C1712 addersub_0/XOR_1/a_n5_n13# Gnd 0.01fF
+C1713 addersub_0/XOR_1/a_n5_n54# Gnd 0.50fF
+C1714 addersub_0/XOR_1/a_n5_12# Gnd 0.43fF
+C1715 addersub_0/XOR_1/a_n57_n8# Gnd 0.02fF
+C1716 addersub_0/XOR_1/w_n20_n60# Gnd 0.64fF
+C1717 addersub_0/XOR_1/w_32_n14# Gnd 0.64fF
+C1718 addersub_0/XOR_1/w_n72_n14# Gnd 0.64fF
+C1719 addersub_0/XOR_1/w_n20_6# Gnd 0.64fF
+C1720 addersub_0/XOR_0/a_47_n33# Gnd 0.01fF
+C1721 addersub_0/XOR_0/a_n57_n33# Gnd 0.01fF
+C1722 addersub_0/XOR_0/a_n5_n29# Gnd 0.01fF
+C1723 addersub_0/XOR_0/a_n5_n13# Gnd 0.01fF
+C1724 addersub_0/XOR_0/a_n5_n54# Gnd 0.50fF
+C1725 addersub_0/XOR_0/a_n5_12# Gnd 0.43fF
+C1726 addersub_0/XOR_0/a_n57_n8# Gnd 0.02fF
+C1727 addersub_0/XOR_0/w_n20_n60# Gnd 0.64fF
+C1728 addersub_0/XOR_0/w_32_n14# Gnd 0.64fF
+C1729 addersub_0/XOR_0/w_n72_n14# Gnd 0.64fF
+C1730 addersub_0/XOR_0/w_n20_6# Gnd 0.64fF
+C1731 addersub_0/fulladder_3/XOR_1/a_47_n33# Gnd 0.01fF
+C1732 addersub_0/fulladder_3/XOR_1/a_n57_n33# Gnd 0.01fF
+C1733 addersub_0/fulladder_3/XOR_1/a_n5_n29# Gnd 0.01fF
+C1734 addersub_0/fulladder_3/XOR_1/a_n5_n13# Gnd 0.01fF
+C1735 opY3 Gnd 1.20fF
+C1736 addersub_0/fulladder_3/XOR_1/a_n5_n54# Gnd 0.50fF
+C1737 addersub_0/fulladder_3/XOR_1/a_n5_12# Gnd 0.43fF
+C1738 addersub_0/fulladder_3/XOR_1/a_n57_n8# Gnd 0.02fF
+C1739 addersub_0/fulladder_3/XOR_1/w_n20_n60# Gnd 0.64fF
+C1740 addersub_0/fulladder_3/XOR_1/w_32_n14# Gnd 0.64fF
+C1741 addersub_0/fulladder_3/XOR_1/w_n72_n14# Gnd 0.64fF
+C1742 addersub_0/fulladder_3/XOR_1/w_n20_6# Gnd 0.64fF
+C1743 addersub_0/fulladder_3/XOR_0/a_47_n33# Gnd 0.01fF
+C1744 addersub_0/fulladder_3/XOR_0/a_n57_n33# Gnd 0.01fF
+C1745 addersub_0/fulladder_3/XOR_0/a_n5_n29# Gnd 0.01fF
+C1746 addersub_0/fulladder_3/XOR_0/a_n5_n13# Gnd 0.01fF
+C1747 addersub_0/fulladder_3/XOR_0/a_n5_n54# Gnd 0.50fF
+C1748 addersub_0/fulladder_3/XOR_0/a_n5_12# Gnd 0.43fF
+C1749 addersub_0/fulladder_3/XOR_0/a_n57_n8# Gnd 0.02fF
+C1750 addersub_0/fulladder_3/XOR_0/w_n20_n60# Gnd 0.64fF
+C1751 addersub_0/fulladder_3/XOR_0/w_32_n14# Gnd 0.64fF
+C1752 addersub_0/fulladder_3/XOR_0/w_n72_n14# Gnd 0.64fF
+C1753 addersub_0/fulladder_3/XOR_0/w_n20_6# Gnd 0.64fF
+C1754 addersub_0/fulladder_3/AND2_3/a_32_11# Gnd 0.01fF
+C1755 addersub_0/fulladder_3/OR2_1/D1 Gnd 0.45fF
+C1756 addersub_0/XOR_3/Y Gnd 10.47fF
+C1757 addersub_0/fulladder_3/AND2_3/w_68_30# Gnd 0.43fF
+C1758 addersub_0/fulladder_3/AND2_3/w_0_33# Gnd 1.18fF
+C1759 addersub_0/fulladder_3/AND2_2/a_32_11# Gnd 0.01fF
+C1760 addersub_0/fulladder_3/D1 Gnd 6.12fF
+C1761 addersub_0/fulladder_3/AND2_2/w_68_30# Gnd 0.43fF
+C1762 addersub_0/fulladder_3/AND2_2/w_0_33# Gnd 1.18fF
+C1763 addersub_0/fulladder_3/OR2_1/a_n13_n20# Gnd 0.33fF
+C1764 addersub_0/fulladder_3/OR2_1/ORout Gnd 0.43fF
+C1765 addersub_0/fulladder_3/OR2_1/a_n13_10# Gnd 0.20fF
+C1766 addersub_0/fulladder_3/OR2_1/NORout Gnd 0.44fF
+C1767 addersub_0/fulladder_3/OR2_1/w_35_2# Gnd 0.52fF
+C1768 addersub_0/fulladder_3/OR2_1/w_n19_2# Gnd 0.96fF
+C1769 addersub_0/fulladder_2/XOR_1/a_47_n33# Gnd 0.01fF
+C1770 addersub_0/fulladder_2/XOR_1/a_n57_n33# Gnd 0.01fF
+C1771 addersub_0/fulladder_2/XOR_1/a_n5_n29# Gnd 0.01fF
+C1772 addersub_0/fulladder_2/XOR_1/a_n5_n13# Gnd 0.01fF
+C1773 opY2 Gnd 1.20fF
+C1774 addersub_0/fulladder_2/XOR_1/a_n5_n54# Gnd 0.50fF
+C1775 addersub_0/fulladder_2/XOR_1/a_n5_12# Gnd 0.43fF
+C1776 addersub_0/fulladder_2/XOR_1/a_n57_n8# Gnd 0.02fF
+C1777 addersub_0/fulladder_2/XOR_1/w_n20_n60# Gnd 0.64fF
+C1778 addersub_0/fulladder_2/XOR_1/w_32_n14# Gnd 0.64fF
+C1779 addersub_0/fulladder_2/XOR_1/w_n72_n14# Gnd 0.64fF
+C1780 addersub_0/fulladder_2/XOR_1/w_n20_6# Gnd 0.64fF
+C1781 addersub_0/fulladder_2/XOR_0/a_47_n33# Gnd 0.01fF
+C1782 addersub_0/fulladder_2/XOR_0/a_n57_n33# Gnd 0.01fF
+C1783 addersub_0/fulladder_2/XOR_0/a_n5_n29# Gnd 0.01fF
+C1784 addersub_0/fulladder_2/XOR_0/a_n5_n13# Gnd 0.01fF
+C1785 addersub_0/fulladder_2/XOR_0/a_n5_n54# Gnd 0.50fF
+C1786 addersub_0/fulladder_2/XOR_0/a_n5_12# Gnd 0.43fF
+C1787 addersub_0/fulladder_2/XOR_0/a_n57_n8# Gnd 0.02fF
+C1788 addersub_0/fulladder_2/XOR_0/w_n20_n60# Gnd 0.64fF
+C1789 addersub_0/fulladder_2/XOR_0/w_32_n14# Gnd 0.64fF
+C1790 addersub_0/fulladder_2/XOR_0/w_n72_n14# Gnd 0.64fF
+C1791 addersub_0/fulladder_2/XOR_0/w_n20_6# Gnd 0.64fF
+C1792 addersub_0/fulladder_2/AND2_3/a_32_11# Gnd 0.01fF
+C1793 addersub_0/fulladder_2/OR2_1/D1 Gnd 0.45fF
+C1794 addersub_0/XOR_2/Y Gnd 6.81fF
+C1795 addersub_0/fulladder_2/AND2_3/w_68_30# Gnd 0.43fF
+C1796 addersub_0/fulladder_2/AND2_3/w_0_33# Gnd 1.18fF
+C1797 addersub_0/fulladder_2/AND2_2/a_32_11# Gnd 0.01fF
+C1798 addersub_0/fulladder_2/AND2_2/w_68_30# Gnd 0.43fF
+C1799 addersub_0/fulladder_2/AND2_2/w_0_33# Gnd 1.18fF
+C1800 addersub_0/fulladder_2/OR2_1/a_n13_n20# Gnd 0.33fF
+C1801 addersub_0/fulladder_2/OR2_1/a_n13_10# Gnd 0.20fF
+C1802 addersub_0/fulladder_2/OR2_1/NORout Gnd 0.44fF
+C1803 addersub_0/fulladder_2/OR2_1/w_35_2# Gnd 0.52fF
+C1804 addersub_0/fulladder_2/OR2_1/w_n19_2# Gnd 0.96fF
+C1805 addersub_0/fulladder_1/XOR_1/a_47_n33# Gnd 0.01fF
+C1806 addersub_0/fulladder_1/XOR_1/a_n57_n33# Gnd 0.01fF
+C1807 addersub_0/fulladder_1/XOR_1/a_n5_n29# Gnd 0.01fF
+C1808 addersub_0/fulladder_1/XOR_1/a_n5_n13# Gnd 0.01fF
+C1809 opY1 Gnd 1.20fF
+C1810 addersub_0/fulladder_1/XOR_1/a_n5_n54# Gnd 0.50fF
+C1811 addersub_0/fulladder_1/XOR_1/a_n5_12# Gnd 0.43fF
+C1812 addersub_0/fulladder_1/XOR_1/a_n57_n8# Gnd 0.02fF
+C1813 addersub_0/fulladder_1/XOR_1/w_n20_n60# Gnd 0.64fF
+C1814 addersub_0/fulladder_1/XOR_1/w_32_n14# Gnd 0.64fF
+C1815 addersub_0/fulladder_1/XOR_1/w_n72_n14# Gnd 0.64fF
+C1816 addersub_0/fulladder_1/XOR_1/w_n20_6# Gnd 0.64fF
+C1817 addersub_0/fulladder_1/XOR_0/a_47_n33# Gnd 0.01fF
+C1818 addersub_0/fulladder_1/XOR_0/a_n57_n33# Gnd 0.01fF
+C1819 addersub_0/fulladder_1/XOR_0/a_n5_n29# Gnd 0.01fF
+C1820 addersub_0/fulladder_1/XOR_0/a_n5_n13# Gnd 0.01fF
+C1821 addersub_0/fulladder_1/XOR_0/a_n5_n54# Gnd 0.50fF
+C1822 addersub_0/fulladder_1/XOR_0/a_n5_12# Gnd 0.43fF
+C1823 addersub_0/fulladder_1/XOR_0/a_n57_n8# Gnd 0.02fF
+C1824 addersub_0/fulladder_1/XOR_0/w_n20_n60# Gnd 0.64fF
+C1825 addersub_0/fulladder_1/XOR_0/w_32_n14# Gnd 0.64fF
+C1826 addersub_0/fulladder_1/XOR_0/w_n72_n14# Gnd 0.64fF
+C1827 addersub_0/fulladder_1/XOR_0/w_n20_6# Gnd 0.64fF
+C1828 addersub_0/fulladder_1/AND2_3/a_32_11# Gnd 0.01fF
+C1829 addersub_0/fulladder_1/OR2_1/D1 Gnd 0.45fF
+C1830 addersub_0/XOR_1/Y Gnd 6.78fF
+C1831 addersub_0/fulladder_1/AND2_3/w_68_30# Gnd 0.43fF
+C1832 addersub_0/fulladder_1/AND2_3/w_0_33# Gnd 1.18fF
+C1833 addersub_0/fulladder_1/AND2_2/a_32_11# Gnd 0.01fF
+C1834 addersub_0/fulladder_1/D1 Gnd 6.00fF
+C1835 addersub_0/fulladder_1/AND2_2/w_68_30# Gnd 0.43fF
+C1836 addersub_0/fulladder_1/AND2_2/w_0_33# Gnd 1.18fF
+C1837 addersub_0/fulladder_1/OR2_1/a_n13_n20# Gnd 0.33fF
+C1838 addersub_0/fulladder_1/OR2_1/a_n13_10# Gnd 0.20fF
+C1839 addersub_0/fulladder_1/OR2_1/NORout Gnd 0.44fF
+C1840 addersub_0/fulladder_1/OR2_1/w_35_2# Gnd 0.52fF
+C1841 addersub_0/fulladder_1/OR2_1/w_n19_2# Gnd 0.96fF
+C1842 addersub_0/fulladder_0/XOR_1/a_47_n33# Gnd 0.01fF
+C1843 addersub_0/fulladder_0/XOR_1/a_n57_n33# Gnd 0.01fF
+C1844 addersub_0/fulladder_0/XOR_1/a_n5_n29# Gnd 0.01fF
+C1845 addersub_0/fulladder_0/XOR_1/a_n5_n13# Gnd 0.01fF
+C1846 opY0 Gnd 1.20fF
+C1847 addersub_0/fulladder_0/XOR_1/a_n5_n54# Gnd 0.50fF
+C1848 addersub_0/fulladder_0/XOR_1/a_n5_12# Gnd 0.43fF
+C1849 addersub_0/fulladder_0/XOR_1/a_n57_n8# Gnd 0.02fF
+C1850 addersub_0/fulladder_0/XOR_1/w_n20_n60# Gnd 0.64fF
+C1851 addersub_0/fulladder_0/XOR_1/w_32_n14# Gnd 0.64fF
+C1852 addersub_0/fulladder_0/XOR_1/w_n72_n14# Gnd 0.64fF
+C1853 addersub_0/fulladder_0/XOR_1/w_n20_6# Gnd 0.64fF
+C1854 addersub_0/fulladder_0/XOR_0/a_47_n33# Gnd 0.01fF
+C1855 addersub_0/fulladder_0/XOR_0/a_n57_n33# Gnd 0.01fF
+C1856 addersub_0/fulladder_0/XOR_0/a_n5_n29# Gnd 0.01fF
+C1857 addersub_0/fulladder_0/XOR_0/a_n5_n13# Gnd 0.01fF
+C1858 addersub_0/fulladder_0/XOR_0/a_n5_n54# Gnd 0.50fF
+C1859 addersub_0/fulladder_0/XOR_0/a_n5_12# Gnd 0.43fF
+C1860 addersub_0/fulladder_0/XOR_0/a_n57_n8# Gnd 0.02fF
+C1861 addersub_0/fulladder_0/XOR_0/w_n20_n60# Gnd 0.64fF
+C1862 addersub_0/fulladder_0/XOR_0/w_32_n14# Gnd 0.64fF
+C1863 addersub_0/fulladder_0/XOR_0/w_n72_n14# Gnd 0.64fF
+C1864 addersub_0/fulladder_0/XOR_0/w_n20_6# Gnd 0.64fF
+C1865 addersub_0/fulladder_0/AND2_3/a_32_11# Gnd 0.01fF
+C1866 addersub_0/fulladder_0/OR2_1/D1 Gnd 0.45fF
+C1867 addersub_0/XOR_0/Y Gnd 6.79fF
+C1868 addersub_0/fulladder_0/AND2_3/w_68_30# Gnd 0.43fF
+C1869 addersub_0/fulladder_0/AND2_3/w_0_33# Gnd 1.18fF
+C1870 addersub_0/fulladder_0/AND2_2/a_32_11# Gnd 0.01fF
+C1871 addersub_0/fulladder_0/AND2_2/w_68_30# Gnd 0.43fF
+C1872 addersub_0/fulladder_0/AND2_2/w_0_33# Gnd 1.18fF
+C1873 addersub_0/fulladder_0/OR2_1/a_n13_n20# Gnd 0.33fF
+C1874 addersub_0/fulladder_0/OR2_1/a_n13_10# Gnd 0.20fF
+C1875 addersub_0/fulladder_0/OR2_1/NORout Gnd 0.44fF
+C1876 addersub_0/fulladder_0/OR2_1/w_35_2# Gnd 0.52fF
+C1877 addersub_0/fulladder_0/OR2_1/w_n19_2# Gnd 0.96fF
+C1878 addersub_0/enable_1/a_671_n19# Gnd 0.01fF
+C1879 addersub_0/enable_1/a_582_n19# Gnd 0.01fF
+C1880 addersub_0/enable_1/a_488_n19# Gnd 0.01fF
+C1881 addersub_0/enable_1/a_393_n19# Gnd 0.01fF
+C1882 addersub_0/enable_1/a_298_n19# Gnd 0.01fF
+C1883 addersub_0/enable_1/a_209_n19# Gnd 0.01fF
+C1884 addersub_0/enable_1/a_115_n19# Gnd 0.01fF
+C1885 addersub_0/enable_1/a_20_n19# Gnd 0.01fF
+C1886 addersub_0/enable_1/B3out Gnd 0.08fF
+C1887 addersub_0/enable_1/A3out Gnd 0.08fF
+C1888 addersub_0/enable_1/B2out Gnd 0.08fF
+C1889 addersub_0/enable_1/A2out Gnd 0.08fF
+C1890 addersub_0/enable_1/B1out Gnd 0.08fF
+C1891 addersub_0/enable_1/A1out Gnd 0.08fF
+C1892 addersub_0/enable_1/B0out Gnd 0.08fF
+C1893 addersub_0/enable_1/A0out Gnd 0.08fF
+C1894 addersub_0/enable_1/w_707_0# Gnd 0.50fF
+C1895 addersub_0/enable_1/w_618_0# Gnd 1.66fF
+C1896 addersub_0/enable_1/w_524_0# Gnd 1.28fF
+C1897 addersub_0/enable_1/w_429_0# Gnd 1.74fF
+C1898 addersub_0/enable_1/w_366_3# Gnd 1.09fF
+C1899 addersub_0/enable_1/w_334_0# Gnd 0.50fF
+C1900 addersub_0/enable_1/w_245_0# Gnd 1.66fF
+C1901 addersub_0/enable_1/w_151_0# Gnd 1.76fF
+C1902 addersub_0/enable_1/w_56_0# Gnd 1.74fF
+C1903 addersub_0/enable_1/w_n12_3# Gnd 1.18fF
+C1904 OR2_0/a_n13_n20# Gnd 0.33fF
+C1905 OR2_0/a_n13_10# Gnd 0.20fF
+C1906 OR2_0/NORout Gnd 0.44fF
+C1907 OR2_0/w_35_2# Gnd 0.52fF
+C1908 OR2_0/w_n19_2# Gnd 0.96fF

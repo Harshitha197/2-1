@@ -1,0 +1,89 @@
+magic
+tech scmos
+timestamp 1668775392
+<< nwell >>
+rect -62 38 -25 58
+rect -19 38 16 58
+rect 21 38 60 58
+rect 62 38 98 58
+<< polysilicon >>
+rect 0 65 42 67
+rect -43 33 -39 34
+rect -79 31 -68 33
+rect -43 32 -25 33
+rect -41 31 -25 32
+rect -79 10 -77 31
+rect -43 14 -41 24
+rect 0 14 2 65
+rect 40 61 42 65
+rect 46 65 113 67
+rect 46 61 48 65
+rect 40 59 48 61
+rect 99 59 101 65
+rect 107 59 109 65
+rect 40 34 42 59
+rect -43 12 2 14
+rect 5 32 15 34
+rect 28 32 42 34
+rect 5 10 7 32
+rect 13 31 15 32
+rect -79 8 7 10
+rect 81 5 83 34
+rect 76 3 83 5
+<< metal1 >>
+rect -46 63 -37 67
+rect -4 63 48 67
+rect 78 63 87 67
+rect 117 63 128 67
+rect -3 38 3 42
+rect -45 31 -40 35
+rect -3 31 1 38
+rect 36 31 54 35
+rect 78 31 87 35
+rect 119 31 130 35
+rect -44 28 -40 31
+rect 83 25 87 31
+rect 126 24 130 31
+rect -46 11 -30 15
+rect -4 11 53 15
+rect 78 11 92 15
+rect 118 11 129 15
+rect 52 2 69 6
+<< metal2 >>
+rect 3 6 7 38
+rect 3 2 46 6
+<< polycontact >>
+rect -44 24 -40 28
+rect 54 31 58 35
+rect 69 2 76 6
+<< m2contact >>
+rect 3 38 7 42
+rect 46 2 52 6
+use nand  nand_4
+timestamp 1668773740
+transform 1 0 165 0 1 45
+box -81 -34 -41 22
+use nand  nand_3
+timestamp 1668773740
+transform 1 0 124 0 1 45
+box -81 -34 -41 22
+use nand  nand_2
+timestamp 1668773740
+transform 1 0 83 0 1 45
+box -81 -34 -41 22
+use nand  nand_1
+timestamp 1668773740
+transform 1 0 43 0 1 45
+box -81 -34 -41 22
+use nand  nand_0
+timestamp 1668773740
+transform 1 0 0 0 1 45
+box -81 -34 -41 22
+<< labels >>
+rlabel metal1 123 65 123 65 5 VDD
+rlabel metal1 120 13 120 13 1 GND
+rlabel metal1 86 29 86 29 1 sum
+rlabel metal1 128 31 128 31 7 carry
+rlabel polysilicon -78 28 -78 28 3 A
+rlabel polysilicon -33 32 -33 32 1 B
+<< end >>

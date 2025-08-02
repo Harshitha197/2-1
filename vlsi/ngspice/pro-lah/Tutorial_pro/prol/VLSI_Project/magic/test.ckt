@@ -1,0 +1,1170 @@
+* SPICE3 file created from and.ext - technology: scmos
+.include 22nm_MGK.pm
+.param SUPPLY = 1
+.option scale=0.01u
+
+VDS VDD GND 'SUPPLY'
+
+
+va A3 gnd pulse 0 1 0ns 100ps 100ps 10ns 20ns
+vb A2 gnd pulse 0 1 0ns 100ps 100ps 10ns 20ns
+vc A1 gnd pulse 0 1 0ns 100ps 100ps 10ns 20ns
+vd A0 gnd pulse 0 1 0ns 100ps 100ps 10ns 20ns
+
+ve B3 gnd pulse 0 1 0ns 100ps 100ps 10ns 20ns
+vf B2 gnd pulse 0 1 0ns 100ps 100ps 10ns 20ns
+vg B1 gnd pulse 0 1 0ns 100ps 100ps 10ns 20ns
+vh B0 gnd pulse 0 1 0ns 100ps 100ps 10ns 20ns
+
+* SPICE3 file created from half_adder.ext - technology: scmos
+
+* .option scale=1u
+
+M1000 VDD B3 and_layer_3/and_0/in and_layer_3/w_n13_19# pfet w=8 l=2
++  ad=11040 pd=7176 as=48 ps=28
+M1001 and_layer_3/a2b and_layer_3/and_0/in GND Gnd nfet w=4 l=2
++  ad=20 pd=18 as=3280 ps=2952
+M1002 and_layer_3/and_0/in A2 VDD and_layer_3/w_n13_19# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1003 and_layer_3/and_0/in B3 and_layer_3/and_0/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1004 and_layer_3/a2b and_layer_3/and_0/in VDD and_layer_3/w_n13_19# pfet w=8 l=2
++  ad=40 pd=26 as=0 ps=0
+M1005 and_layer_3/and_0/a_n64_n23# A2 GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1006 VDD B3 and_layer_3/and_1/in and_layer_3/w_n13_19# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1007 and_layer_3/a3b and_layer_3/and_1/in GND Gnd nfet w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1008 and_layer_3/and_1/in A3 VDD and_layer_3/w_n13_19# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1009 and_layer_3/and_1/in B3 and_layer_3/and_1/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1010 and_layer_3/a3b and_layer_3/and_1/in VDD and_layer_3/w_n13_19# pfet w=8 l=2
++  ad=40 pd=26 as=0 ps=0
+M1011 and_layer_3/and_1/a_n64_n23# A3 GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1012 VDD B3 and_layer_3/and_2/in and_layer_3/w_n7_n40# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1013 and_layer_3/a1b and_layer_3/and_2/in GND Gnd nfet w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1014 and_layer_3/and_2/in A1 VDD and_layer_3/w_n7_n40# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1015 and_layer_3/and_2/in B3 and_layer_3/and_2/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1016 and_layer_3/a1b and_layer_3/and_2/in VDD and_layer_3/w_n7_n40# pfet w=8 l=2
++  ad=40 pd=26 as=0 ps=0
+M1017 and_layer_3/and_2/a_n64_n23# A1 GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1018 VDD B3 and_layer_3/and_3/in and_layer_3/w_n7_n40# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1019 and_layer_3/a0b and_layer_3/and_3/in GND Gnd nfet w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1020 and_layer_3/and_3/in A0 VDD and_layer_3/w_n7_n40# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1021 and_layer_3/and_3/in B3 and_layer_3/and_3/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1022 and_layer_3/a0b and_layer_3/and_3/in VDD and_layer_3/w_n7_n40# pfet w=8 l=2
++  ad=40 pd=26 as=0 ps=0
+M1023 and_layer_3/and_3/a_n64_n23# A0 GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1024 4_adder_new_0/full_adder_0/or_0/in 4_adder_new_0/full_adder_0/or_0/B 4_adder_new_0/full_adder_0/or_0/a_n64_n1# 4_adder_new_0/full_adder_0/or_0/w_n77_n7# pfet w=8 l=2
++  ad=40 pd=26 as=48 ps=28
+M1025 4_adder_new_0/c1 4_adder_new_0/full_adder_0/or_0/in GND Gnd nfet w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1026 4_adder_new_0/full_adder_0/or_0/a_n64_n1# 4_adder_new_0/full_adder_0/or_0/A VDD 4_adder_new_0/full_adder_0/or_0/w_n77_n7# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1027 GND 4_adder_new_0/full_adder_0/or_0/B 4_adder_new_0/full_adder_0/or_0/in Gnd nfet w=4 l=2
++  ad=0 pd=0 as=24 ps=20
+M1028 4_adder_new_0/c1 4_adder_new_0/full_adder_0/or_0/in VDD 4_adder_new_0/full_adder_0/or_0/w_n77_n7# pfet w=8 l=2
++  ad=40 pd=26 as=0 ps=0
+M1029 4_adder_new_0/full_adder_0/or_0/in 4_adder_new_0/full_adder_0/or_0/A GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1030 VDD 4_adder_new_0/full_adder_0/half_adder_1/a_69_2# 4_adder_new_0/full_adder_0/half_adder_0/B 4_adder_new_0/full_adder_0/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1031 4_adder_new_0/full_adder_0/half_adder_0/B 4_adder_new_0/full_adder_0/half_adder_1/a_54_31# VDD 4_adder_new_0/full_adder_0/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1032 4_adder_new_0/full_adder_0/half_adder_0/B 4_adder_new_0/full_adder_0/half_adder_1/a_69_2# 4_adder_new_0/full_adder_0/half_adder_1/nand_3/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1033 4_adder_new_0/full_adder_0/half_adder_1/nand_3/a_n64_n23# 4_adder_new_0/full_adder_0/half_adder_1/a_54_31# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1034 VDD 4_adder_new_0/full_adder_0/half_adder_1/a_n44_24# 4_adder_new_0/full_adder_0/or_0/B 4_adder_new_0/full_adder_0/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1035 4_adder_new_0/full_adder_0/or_0/B 4_adder_new_0/full_adder_0/half_adder_1/a_n44_24# VDD 4_adder_new_0/full_adder_0/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1036 4_adder_new_0/full_adder_0/or_0/B 4_adder_new_0/full_adder_0/half_adder_1/a_n44_24# 4_adder_new_0/full_adder_0/half_adder_1/nand_4/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1037 4_adder_new_0/full_adder_0/half_adder_1/nand_4/a_n64_n23# 4_adder_new_0/full_adder_0/half_adder_1/a_n44_24# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1038 VDD and_layer_0/a2b 4_adder_new_0/full_adder_0/half_adder_1/a_n44_24# 4_adder_new_0/full_adder_0/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1039 4_adder_new_0/full_adder_0/half_adder_1/a_n44_24# and_layer_1/a1b VDD 4_adder_new_0/full_adder_0/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1040 4_adder_new_0/full_adder_0/half_adder_1/a_n44_24# and_layer_0/a2b 4_adder_new_0/full_adder_0/half_adder_1/nand_0/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1041 4_adder_new_0/full_adder_0/half_adder_1/nand_0/a_n64_n23# and_layer_1/a1b GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1042 VDD 4_adder_new_0/full_adder_0/half_adder_1/a_n44_24# 4_adder_new_0/full_adder_0/half_adder_1/a_69_2# 4_adder_new_0/full_adder_0/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1043 4_adder_new_0/full_adder_0/half_adder_1/a_69_2# and_layer_0/a2b VDD 4_adder_new_0/full_adder_0/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1044 4_adder_new_0/full_adder_0/half_adder_1/a_69_2# 4_adder_new_0/full_adder_0/half_adder_1/a_n44_24# 4_adder_new_0/full_adder_0/half_adder_1/nand_1/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1045 4_adder_new_0/full_adder_0/half_adder_1/nand_1/a_n64_n23# and_layer_0/a2b GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1046 VDD 4_adder_new_0/full_adder_0/half_adder_1/a_n44_24# 4_adder_new_0/full_adder_0/half_adder_1/a_54_31# 4_adder_new_0/full_adder_0/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1047 4_adder_new_0/full_adder_0/half_adder_1/a_54_31# and_layer_1/a1b VDD 4_adder_new_0/full_adder_0/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1048 4_adder_new_0/full_adder_0/half_adder_1/a_54_31# 4_adder_new_0/full_adder_0/half_adder_1/a_n44_24# 4_adder_new_0/full_adder_0/half_adder_1/nand_2/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1049 4_adder_new_0/full_adder_0/half_adder_1/nand_2/a_n64_n23# and_layer_1/a1b GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1050 VDD 4_adder_new_0/full_adder_0/half_adder_0/a_69_2# 4_adder_new_1/B0 4_adder_new_0/full_adder_0/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1051 4_adder_new_1/B0 4_adder_new_0/full_adder_0/half_adder_0/a_54_31# VDD 4_adder_new_0/full_adder_0/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1052 4_adder_new_1/B0 4_adder_new_0/full_adder_0/half_adder_0/a_69_2# 4_adder_new_0/full_adder_0/half_adder_0/nand_3/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1053 4_adder_new_0/full_adder_0/half_adder_0/nand_3/a_n64_n23# 4_adder_new_0/full_adder_0/half_adder_0/a_54_31# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1054 VDD 4_adder_new_0/full_adder_0/half_adder_0/a_n44_24# 4_adder_new_0/full_adder_0/or_0/A 4_adder_new_0/full_adder_0/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1055 4_adder_new_0/full_adder_0/or_0/A 4_adder_new_0/full_adder_0/half_adder_0/a_n44_24# VDD 4_adder_new_0/full_adder_0/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1056 4_adder_new_0/full_adder_0/or_0/A 4_adder_new_0/full_adder_0/half_adder_0/a_n44_24# 4_adder_new_0/full_adder_0/half_adder_0/nand_4/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1057 4_adder_new_0/full_adder_0/half_adder_0/nand_4/a_n64_n23# 4_adder_new_0/full_adder_0/half_adder_0/a_n44_24# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1058 VDD 4_adder_new_0/full_adder_0/half_adder_0/B 4_adder_new_0/full_adder_0/half_adder_0/a_n44_24# 4_adder_new_0/full_adder_0/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1059 4_adder_new_0/full_adder_0/half_adder_0/a_n44_24# 4_adder_new_0/full_adder_0/C VDD 4_adder_new_0/full_adder_0/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1060 4_adder_new_0/full_adder_0/half_adder_0/a_n44_24# 4_adder_new_0/full_adder_0/half_adder_0/B 4_adder_new_0/full_adder_0/half_adder_0/nand_0/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1061 4_adder_new_0/full_adder_0/half_adder_0/nand_0/a_n64_n23# 4_adder_new_0/full_adder_0/C GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1062 VDD 4_adder_new_0/full_adder_0/half_adder_0/a_n44_24# 4_adder_new_0/full_adder_0/half_adder_0/a_69_2# 4_adder_new_0/full_adder_0/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1063 4_adder_new_0/full_adder_0/half_adder_0/a_69_2# 4_adder_new_0/full_adder_0/half_adder_0/B VDD 4_adder_new_0/full_adder_0/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1064 4_adder_new_0/full_adder_0/half_adder_0/a_69_2# 4_adder_new_0/full_adder_0/half_adder_0/a_n44_24# 4_adder_new_0/full_adder_0/half_adder_0/nand_1/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1065 4_adder_new_0/full_adder_0/half_adder_0/nand_1/a_n64_n23# 4_adder_new_0/full_adder_0/half_adder_0/B GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1066 VDD 4_adder_new_0/full_adder_0/half_adder_0/a_n44_24# 4_adder_new_0/full_adder_0/half_adder_0/a_54_31# 4_adder_new_0/full_adder_0/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1067 4_adder_new_0/full_adder_0/half_adder_0/a_54_31# 4_adder_new_0/full_adder_0/C VDD 4_adder_new_0/full_adder_0/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1068 4_adder_new_0/full_adder_0/half_adder_0/a_54_31# 4_adder_new_0/full_adder_0/half_adder_0/a_n44_24# 4_adder_new_0/full_adder_0/half_adder_0/nand_2/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1069 4_adder_new_0/full_adder_0/half_adder_0/nand_2/a_n64_n23# 4_adder_new_0/full_adder_0/C GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1070 4_adder_new_0/full_adder_1/or_0/in 4_adder_new_0/full_adder_1/or_0/B 4_adder_new_0/full_adder_1/or_0/a_n64_n1# 4_adder_new_0/full_adder_1/or_0/w_n77_n7# pfet w=8 l=2
++  ad=40 pd=26 as=48 ps=28
+M1071 4_adder_new_0/full_adder_2/C 4_adder_new_0/full_adder_1/or_0/in GND Gnd nfet w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1072 4_adder_new_0/full_adder_1/or_0/a_n64_n1# 4_adder_new_0/full_adder_1/or_0/A VDD 4_adder_new_0/full_adder_1/or_0/w_n77_n7# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1073 GND 4_adder_new_0/full_adder_1/or_0/B 4_adder_new_0/full_adder_1/or_0/in Gnd nfet w=4 l=2
++  ad=0 pd=0 as=24 ps=20
+M1074 4_adder_new_0/full_adder_2/C 4_adder_new_0/full_adder_1/or_0/in VDD 4_adder_new_0/full_adder_1/or_0/w_n77_n7# pfet w=8 l=2
++  ad=40 pd=26 as=0 ps=0
+M1075 4_adder_new_0/full_adder_1/or_0/in 4_adder_new_0/full_adder_1/or_0/A GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1076 VDD 4_adder_new_0/full_adder_1/half_adder_1/a_69_2# 4_adder_new_0/full_adder_1/half_adder_0/B 4_adder_new_0/full_adder_1/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1077 4_adder_new_0/full_adder_1/half_adder_0/B 4_adder_new_0/full_adder_1/half_adder_1/a_54_31# VDD 4_adder_new_0/full_adder_1/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1078 4_adder_new_0/full_adder_1/half_adder_0/B 4_adder_new_0/full_adder_1/half_adder_1/a_69_2# 4_adder_new_0/full_adder_1/half_adder_1/nand_3/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1079 4_adder_new_0/full_adder_1/half_adder_1/nand_3/a_n64_n23# 4_adder_new_0/full_adder_1/half_adder_1/a_54_31# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1080 VDD 4_adder_new_0/full_adder_1/half_adder_1/a_n44_24# 4_adder_new_0/full_adder_1/or_0/B 4_adder_new_0/full_adder_1/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1081 4_adder_new_0/full_adder_1/or_0/B 4_adder_new_0/full_adder_1/half_adder_1/a_n44_24# VDD 4_adder_new_0/full_adder_1/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1082 4_adder_new_0/full_adder_1/or_0/B 4_adder_new_0/full_adder_1/half_adder_1/a_n44_24# 4_adder_new_0/full_adder_1/half_adder_1/nand_4/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1083 4_adder_new_0/full_adder_1/half_adder_1/nand_4/a_n64_n23# 4_adder_new_0/full_adder_1/half_adder_1/a_n44_24# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1084 VDD and_layer_0/a3b 4_adder_new_0/full_adder_1/half_adder_1/a_n44_24# 4_adder_new_0/full_adder_1/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1085 4_adder_new_0/full_adder_1/half_adder_1/a_n44_24# and_layer_1/a2b VDD 4_adder_new_0/full_adder_1/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1086 4_adder_new_0/full_adder_1/half_adder_1/a_n44_24# and_layer_0/a3b 4_adder_new_0/full_adder_1/half_adder_1/nand_0/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1087 4_adder_new_0/full_adder_1/half_adder_1/nand_0/a_n64_n23# and_layer_1/a2b GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1088 VDD 4_adder_new_0/full_adder_1/half_adder_1/a_n44_24# 4_adder_new_0/full_adder_1/half_adder_1/a_69_2# 4_adder_new_0/full_adder_1/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1089 4_adder_new_0/full_adder_1/half_adder_1/a_69_2# and_layer_0/a3b VDD 4_adder_new_0/full_adder_1/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1090 4_adder_new_0/full_adder_1/half_adder_1/a_69_2# 4_adder_new_0/full_adder_1/half_adder_1/a_n44_24# 4_adder_new_0/full_adder_1/half_adder_1/nand_1/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1091 4_adder_new_0/full_adder_1/half_adder_1/nand_1/a_n64_n23# and_layer_0/a3b GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1092 VDD 4_adder_new_0/full_adder_1/half_adder_1/a_n44_24# 4_adder_new_0/full_adder_1/half_adder_1/a_54_31# 4_adder_new_0/full_adder_1/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1093 4_adder_new_0/full_adder_1/half_adder_1/a_54_31# and_layer_1/a2b VDD 4_adder_new_0/full_adder_1/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1094 4_adder_new_0/full_adder_1/half_adder_1/a_54_31# 4_adder_new_0/full_adder_1/half_adder_1/a_n44_24# 4_adder_new_0/full_adder_1/half_adder_1/nand_2/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1095 4_adder_new_0/full_adder_1/half_adder_1/nand_2/a_n64_n23# and_layer_1/a2b GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1096 VDD 4_adder_new_0/full_adder_1/half_adder_0/a_69_2# 4_adder_new_1/B1 4_adder_new_0/full_adder_1/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1097 4_adder_new_1/B1 4_adder_new_0/full_adder_1/half_adder_0/a_54_31# VDD 4_adder_new_0/full_adder_1/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1098 4_adder_new_1/B1 4_adder_new_0/full_adder_1/half_adder_0/a_69_2# 4_adder_new_0/full_adder_1/half_adder_0/nand_3/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1099 4_adder_new_0/full_adder_1/half_adder_0/nand_3/a_n64_n23# 4_adder_new_0/full_adder_1/half_adder_0/a_54_31# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1100 VDD 4_adder_new_0/full_adder_1/half_adder_0/a_n44_24# 4_adder_new_0/full_adder_1/or_0/A 4_adder_new_0/full_adder_1/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1101 4_adder_new_0/full_adder_1/or_0/A 4_adder_new_0/full_adder_1/half_adder_0/a_n44_24# VDD 4_adder_new_0/full_adder_1/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1102 4_adder_new_0/full_adder_1/or_0/A 4_adder_new_0/full_adder_1/half_adder_0/a_n44_24# 4_adder_new_0/full_adder_1/half_adder_0/nand_4/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1103 4_adder_new_0/full_adder_1/half_adder_0/nand_4/a_n64_n23# 4_adder_new_0/full_adder_1/half_adder_0/a_n44_24# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1104 VDD 4_adder_new_0/full_adder_1/half_adder_0/B 4_adder_new_0/full_adder_1/half_adder_0/a_n44_24# 4_adder_new_0/full_adder_1/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1105 4_adder_new_0/full_adder_1/half_adder_0/a_n44_24# 4_adder_new_0/c1 VDD 4_adder_new_0/full_adder_1/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1106 4_adder_new_0/full_adder_1/half_adder_0/a_n44_24# 4_adder_new_0/full_adder_1/half_adder_0/B 4_adder_new_0/full_adder_1/half_adder_0/nand_0/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1107 4_adder_new_0/full_adder_1/half_adder_0/nand_0/a_n64_n23# 4_adder_new_0/c1 GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1108 VDD 4_adder_new_0/full_adder_1/half_adder_0/a_n44_24# 4_adder_new_0/full_adder_1/half_adder_0/a_69_2# 4_adder_new_0/full_adder_1/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1109 4_adder_new_0/full_adder_1/half_adder_0/a_69_2# 4_adder_new_0/full_adder_1/half_adder_0/B VDD 4_adder_new_0/full_adder_1/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1110 4_adder_new_0/full_adder_1/half_adder_0/a_69_2# 4_adder_new_0/full_adder_1/half_adder_0/a_n44_24# 4_adder_new_0/full_adder_1/half_adder_0/nand_1/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1111 4_adder_new_0/full_adder_1/half_adder_0/nand_1/a_n64_n23# 4_adder_new_0/full_adder_1/half_adder_0/B GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1112 VDD 4_adder_new_0/full_adder_1/half_adder_0/a_n44_24# 4_adder_new_0/full_adder_1/half_adder_0/a_54_31# 4_adder_new_0/full_adder_1/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1113 4_adder_new_0/full_adder_1/half_adder_0/a_54_31# 4_adder_new_0/c1 VDD 4_adder_new_0/full_adder_1/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1114 4_adder_new_0/full_adder_1/half_adder_0/a_54_31# 4_adder_new_0/full_adder_1/half_adder_0/a_n44_24# 4_adder_new_0/full_adder_1/half_adder_0/nand_2/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1115 4_adder_new_0/full_adder_1/half_adder_0/nand_2/a_n64_n23# 4_adder_new_0/c1 GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1116 4_adder_new_0/full_adder_2/or_0/in 4_adder_new_0/full_adder_2/or_0/B 4_adder_new_0/full_adder_2/or_0/a_n64_n1# 4_adder_new_0/full_adder_2/or_0/w_n77_n7# pfet w=8 l=2
++  ad=40 pd=26 as=48 ps=28
+M1117 4_adder_new_1/B3 4_adder_new_0/full_adder_2/or_0/in GND Gnd nfet w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1118 4_adder_new_0/full_adder_2/or_0/a_n64_n1# 4_adder_new_0/full_adder_2/or_0/A VDD 4_adder_new_0/full_adder_2/or_0/w_n77_n7# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1119 GND 4_adder_new_0/full_adder_2/or_0/B 4_adder_new_0/full_adder_2/or_0/in Gnd nfet w=4 l=2
++  ad=0 pd=0 as=24 ps=20
+M1120 4_adder_new_1/B3 4_adder_new_0/full_adder_2/or_0/in VDD 4_adder_new_0/full_adder_2/or_0/w_n77_n7# pfet w=8 l=2
++  ad=40 pd=26 as=0 ps=0
+M1121 4_adder_new_0/full_adder_2/or_0/in 4_adder_new_0/full_adder_2/or_0/A GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1122 VDD 4_adder_new_0/full_adder_2/half_adder_1/a_69_2# 4_adder_new_0/full_adder_2/half_adder_0/B 4_adder_new_0/full_adder_2/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1123 4_adder_new_0/full_adder_2/half_adder_0/B 4_adder_new_0/full_adder_2/half_adder_1/a_54_31# VDD 4_adder_new_0/full_adder_2/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1124 4_adder_new_0/full_adder_2/half_adder_0/B 4_adder_new_0/full_adder_2/half_adder_1/a_69_2# 4_adder_new_0/full_adder_2/half_adder_1/nand_3/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1125 4_adder_new_0/full_adder_2/half_adder_1/nand_3/a_n64_n23# 4_adder_new_0/full_adder_2/half_adder_1/a_54_31# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1126 VDD 4_adder_new_0/full_adder_2/half_adder_1/a_n44_24# 4_adder_new_0/full_adder_2/or_0/B 4_adder_new_0/full_adder_2/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1127 4_adder_new_0/full_adder_2/or_0/B 4_adder_new_0/full_adder_2/half_adder_1/a_n44_24# VDD 4_adder_new_0/full_adder_2/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1128 4_adder_new_0/full_adder_2/or_0/B 4_adder_new_0/full_adder_2/half_adder_1/a_n44_24# 4_adder_new_0/full_adder_2/half_adder_1/nand_4/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1129 4_adder_new_0/full_adder_2/half_adder_1/nand_4/a_n64_n23# 4_adder_new_0/full_adder_2/half_adder_1/a_n44_24# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1130 VDD and_layer_1/a3b 4_adder_new_0/full_adder_2/half_adder_1/a_n44_24# 4_adder_new_0/full_adder_2/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1131 4_adder_new_0/full_adder_2/half_adder_1/a_n44_24# GND VDD 4_adder_new_0/full_adder_2/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1132 4_adder_new_0/full_adder_2/half_adder_1/a_n44_24# and_layer_1/a3b 4_adder_new_0/full_adder_2/half_adder_1/nand_0/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1133 4_adder_new_0/full_adder_2/half_adder_1/nand_0/a_n64_n23# GND GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1134 VDD 4_adder_new_0/full_adder_2/half_adder_1/a_n44_24# 4_adder_new_0/full_adder_2/half_adder_1/a_69_2# 4_adder_new_0/full_adder_2/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1135 4_adder_new_0/full_adder_2/half_adder_1/a_69_2# and_layer_1/a3b VDD 4_adder_new_0/full_adder_2/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1136 4_adder_new_0/full_adder_2/half_adder_1/a_69_2# 4_adder_new_0/full_adder_2/half_adder_1/a_n44_24# 4_adder_new_0/full_adder_2/half_adder_1/nand_1/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1137 4_adder_new_0/full_adder_2/half_adder_1/nand_1/a_n64_n23# and_layer_1/a3b GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1138 VDD 4_adder_new_0/full_adder_2/half_adder_1/a_n44_24# 4_adder_new_0/full_adder_2/half_adder_1/a_54_31# 4_adder_new_0/full_adder_2/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1139 4_adder_new_0/full_adder_2/half_adder_1/a_54_31# GND VDD 4_adder_new_0/full_adder_2/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1140 4_adder_new_0/full_adder_2/half_adder_1/a_54_31# 4_adder_new_0/full_adder_2/half_adder_1/a_n44_24# 4_adder_new_0/full_adder_2/half_adder_1/nand_2/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1141 4_adder_new_0/full_adder_2/half_adder_1/nand_2/a_n64_n23# GND GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1142 VDD 4_adder_new_0/full_adder_2/half_adder_0/a_69_2# 4_adder_new_1/B2 4_adder_new_0/full_adder_2/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1143 4_adder_new_1/B2 4_adder_new_0/full_adder_2/half_adder_0/a_54_31# VDD 4_adder_new_0/full_adder_2/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1144 4_adder_new_1/B2 4_adder_new_0/full_adder_2/half_adder_0/a_69_2# 4_adder_new_0/full_adder_2/half_adder_0/nand_3/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1145 4_adder_new_0/full_adder_2/half_adder_0/nand_3/a_n64_n23# 4_adder_new_0/full_adder_2/half_adder_0/a_54_31# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1146 VDD 4_adder_new_0/full_adder_2/half_adder_0/a_n44_24# 4_adder_new_0/full_adder_2/or_0/A 4_adder_new_0/full_adder_2/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1147 4_adder_new_0/full_adder_2/or_0/A 4_adder_new_0/full_adder_2/half_adder_0/a_n44_24# VDD 4_adder_new_0/full_adder_2/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1148 4_adder_new_0/full_adder_2/or_0/A 4_adder_new_0/full_adder_2/half_adder_0/a_n44_24# 4_adder_new_0/full_adder_2/half_adder_0/nand_4/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1149 4_adder_new_0/full_adder_2/half_adder_0/nand_4/a_n64_n23# 4_adder_new_0/full_adder_2/half_adder_0/a_n44_24# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1150 VDD 4_adder_new_0/full_adder_2/half_adder_0/B 4_adder_new_0/full_adder_2/half_adder_0/a_n44_24# 4_adder_new_0/full_adder_2/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1151 4_adder_new_0/full_adder_2/half_adder_0/a_n44_24# 4_adder_new_0/full_adder_2/C VDD 4_adder_new_0/full_adder_2/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1152 4_adder_new_0/full_adder_2/half_adder_0/a_n44_24# 4_adder_new_0/full_adder_2/half_adder_0/B 4_adder_new_0/full_adder_2/half_adder_0/nand_0/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1153 4_adder_new_0/full_adder_2/half_adder_0/nand_0/a_n64_n23# 4_adder_new_0/full_adder_2/C GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1154 VDD 4_adder_new_0/full_adder_2/half_adder_0/a_n44_24# 4_adder_new_0/full_adder_2/half_adder_0/a_69_2# 4_adder_new_0/full_adder_2/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1155 4_adder_new_0/full_adder_2/half_adder_0/a_69_2# 4_adder_new_0/full_adder_2/half_adder_0/B VDD 4_adder_new_0/full_adder_2/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1156 4_adder_new_0/full_adder_2/half_adder_0/a_69_2# 4_adder_new_0/full_adder_2/half_adder_0/a_n44_24# 4_adder_new_0/full_adder_2/half_adder_0/nand_1/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1157 4_adder_new_0/full_adder_2/half_adder_0/nand_1/a_n64_n23# 4_adder_new_0/full_adder_2/half_adder_0/B GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1158 VDD 4_adder_new_0/full_adder_2/half_adder_0/a_n44_24# 4_adder_new_0/full_adder_2/half_adder_0/a_54_31# 4_adder_new_0/full_adder_2/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1159 4_adder_new_0/full_adder_2/half_adder_0/a_54_31# 4_adder_new_0/full_adder_2/C VDD 4_adder_new_0/full_adder_2/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1160 4_adder_new_0/full_adder_2/half_adder_0/a_54_31# 4_adder_new_0/full_adder_2/half_adder_0/a_n44_24# 4_adder_new_0/full_adder_2/half_adder_0/nand_2/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1161 4_adder_new_0/full_adder_2/half_adder_0/nand_2/a_n64_n23# 4_adder_new_0/full_adder_2/C GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1162 VDD 4_adder_new_0/half_adder_0/a_69_2# o1 4_adder_new_0/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1163 o1 4_adder_new_0/half_adder_0/a_54_31# VDD 4_adder_new_0/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1164 o1 4_adder_new_0/half_adder_0/a_69_2# 4_adder_new_0/half_adder_0/nand_3/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1165 4_adder_new_0/half_adder_0/nand_3/a_n64_n23# 4_adder_new_0/half_adder_0/a_54_31# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1166 VDD 4_adder_new_0/half_adder_0/a_n44_24# 4_adder_new_0/full_adder_0/C 4_adder_new_0/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1167 4_adder_new_0/full_adder_0/C 4_adder_new_0/half_adder_0/a_n44_24# VDD 4_adder_new_0/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1168 4_adder_new_0/full_adder_0/C 4_adder_new_0/half_adder_0/a_n44_24# 4_adder_new_0/half_adder_0/nand_4/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1169 4_adder_new_0/half_adder_0/nand_4/a_n64_n23# 4_adder_new_0/half_adder_0/a_n44_24# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1170 VDD and_layer_0/a1b 4_adder_new_0/half_adder_0/a_n44_24# 4_adder_new_0/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1171 4_adder_new_0/half_adder_0/a_n44_24# and_layer_1/a0b VDD 4_adder_new_0/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1172 4_adder_new_0/half_adder_0/a_n44_24# and_layer_0/a1b 4_adder_new_0/half_adder_0/nand_0/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1173 4_adder_new_0/half_adder_0/nand_0/a_n64_n23# and_layer_1/a0b GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1174 VDD 4_adder_new_0/half_adder_0/a_n44_24# 4_adder_new_0/half_adder_0/a_69_2# 4_adder_new_0/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1175 4_adder_new_0/half_adder_0/a_69_2# and_layer_0/a1b VDD 4_adder_new_0/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1176 4_adder_new_0/half_adder_0/a_69_2# 4_adder_new_0/half_adder_0/a_n44_24# 4_adder_new_0/half_adder_0/nand_1/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1177 4_adder_new_0/half_adder_0/nand_1/a_n64_n23# and_layer_0/a1b GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1178 VDD 4_adder_new_0/half_adder_0/a_n44_24# 4_adder_new_0/half_adder_0/a_54_31# 4_adder_new_0/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1179 4_adder_new_0/half_adder_0/a_54_31# and_layer_1/a0b VDD 4_adder_new_0/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1180 4_adder_new_0/half_adder_0/a_54_31# 4_adder_new_0/half_adder_0/a_n44_24# 4_adder_new_0/half_adder_0/nand_2/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1181 4_adder_new_0/half_adder_0/nand_2/a_n64_n23# and_layer_1/a0b GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1182 4_adder_new_1/full_adder_0/or_0/in 4_adder_new_1/full_adder_0/or_0/B 4_adder_new_1/full_adder_0/or_0/a_n64_n1# 4_adder_new_1/full_adder_0/or_0/w_n77_n7# pfet w=8 l=2
++  ad=40 pd=26 as=48 ps=28
+M1183 4_adder_new_1/c1 4_adder_new_1/full_adder_0/or_0/in GND Gnd nfet w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1184 4_adder_new_1/full_adder_0/or_0/a_n64_n1# 4_adder_new_1/full_adder_0/or_0/A VDD 4_adder_new_1/full_adder_0/or_0/w_n77_n7# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1185 GND 4_adder_new_1/full_adder_0/or_0/B 4_adder_new_1/full_adder_0/or_0/in Gnd nfet w=4 l=2
++  ad=0 pd=0 as=24 ps=20
+M1186 4_adder_new_1/c1 4_adder_new_1/full_adder_0/or_0/in VDD 4_adder_new_1/full_adder_0/or_0/w_n77_n7# pfet w=8 l=2
++  ad=40 pd=26 as=0 ps=0
+M1187 4_adder_new_1/full_adder_0/or_0/in 4_adder_new_1/full_adder_0/or_0/A GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1188 VDD 4_adder_new_1/full_adder_0/half_adder_1/a_69_2# 4_adder_new_1/full_adder_0/half_adder_0/B 4_adder_new_1/full_adder_0/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1189 4_adder_new_1/full_adder_0/half_adder_0/B 4_adder_new_1/full_adder_0/half_adder_1/a_54_31# VDD 4_adder_new_1/full_adder_0/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1190 4_adder_new_1/full_adder_0/half_adder_0/B 4_adder_new_1/full_adder_0/half_adder_1/a_69_2# 4_adder_new_1/full_adder_0/half_adder_1/nand_3/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1191 4_adder_new_1/full_adder_0/half_adder_1/nand_3/a_n64_n23# 4_adder_new_1/full_adder_0/half_adder_1/a_54_31# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1192 VDD 4_adder_new_1/full_adder_0/half_adder_1/a_n44_24# 4_adder_new_1/full_adder_0/or_0/B 4_adder_new_1/full_adder_0/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1193 4_adder_new_1/full_adder_0/or_0/B 4_adder_new_1/full_adder_0/half_adder_1/a_n44_24# VDD 4_adder_new_1/full_adder_0/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1194 4_adder_new_1/full_adder_0/or_0/B 4_adder_new_1/full_adder_0/half_adder_1/a_n44_24# 4_adder_new_1/full_adder_0/half_adder_1/nand_4/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1195 4_adder_new_1/full_adder_0/half_adder_1/nand_4/a_n64_n23# 4_adder_new_1/full_adder_0/half_adder_1/a_n44_24# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1196 VDD 4_adder_new_1/B1 4_adder_new_1/full_adder_0/half_adder_1/a_n44_24# 4_adder_new_1/full_adder_0/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1197 4_adder_new_1/full_adder_0/half_adder_1/a_n44_24# no4 VDD 4_adder_new_1/full_adder_0/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1198 4_adder_new_1/full_adder_0/half_adder_1/a_n44_24# 4_adder_new_1/B1 4_adder_new_1/full_adder_0/half_adder_1/nand_0/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1199 4_adder_new_1/full_adder_0/half_adder_1/nand_0/a_n64_n23# no4 GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1200 VDD 4_adder_new_1/full_adder_0/half_adder_1/a_n44_24# 4_adder_new_1/full_adder_0/half_adder_1/a_69_2# 4_adder_new_1/full_adder_0/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1201 4_adder_new_1/full_adder_0/half_adder_1/a_69_2# 4_adder_new_1/B1 VDD 4_adder_new_1/full_adder_0/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1202 4_adder_new_1/full_adder_0/half_adder_1/a_69_2# 4_adder_new_1/full_adder_0/half_adder_1/a_n44_24# 4_adder_new_1/full_adder_0/half_adder_1/nand_1/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1203 4_adder_new_1/full_adder_0/half_adder_1/nand_1/a_n64_n23# 4_adder_new_1/B1 GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1204 VDD 4_adder_new_1/full_adder_0/half_adder_1/a_n44_24# 4_adder_new_1/full_adder_0/half_adder_1/a_54_31# 4_adder_new_1/full_adder_0/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1205 4_adder_new_1/full_adder_0/half_adder_1/a_54_31# no4 VDD 4_adder_new_1/full_adder_0/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1206 4_adder_new_1/full_adder_0/half_adder_1/a_54_31# 4_adder_new_1/full_adder_0/half_adder_1/a_n44_24# 4_adder_new_1/full_adder_0/half_adder_1/nand_2/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1207 4_adder_new_1/full_adder_0/half_adder_1/nand_2/a_n64_n23# no4 GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1208 VDD 4_adder_new_1/full_adder_0/half_adder_0/a_69_2# 4_adder_new_2/B0 4_adder_new_1/full_adder_0/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1209 4_adder_new_2/B0 4_adder_new_1/full_adder_0/half_adder_0/a_54_31# VDD 4_adder_new_1/full_adder_0/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1210 4_adder_new_2/B0 4_adder_new_1/full_adder_0/half_adder_0/a_69_2# 4_adder_new_1/full_adder_0/half_adder_0/nand_3/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1211 4_adder_new_1/full_adder_0/half_adder_0/nand_3/a_n64_n23# 4_adder_new_1/full_adder_0/half_adder_0/a_54_31# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1212 VDD 4_adder_new_1/full_adder_0/half_adder_0/a_n44_24# 4_adder_new_1/full_adder_0/or_0/A 4_adder_new_1/full_adder_0/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1213 4_adder_new_1/full_adder_0/or_0/A 4_adder_new_1/full_adder_0/half_adder_0/a_n44_24# VDD 4_adder_new_1/full_adder_0/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1214 4_adder_new_1/full_adder_0/or_0/A 4_adder_new_1/full_adder_0/half_adder_0/a_n44_24# 4_adder_new_1/full_adder_0/half_adder_0/nand_4/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1215 4_adder_new_1/full_adder_0/half_adder_0/nand_4/a_n64_n23# 4_adder_new_1/full_adder_0/half_adder_0/a_n44_24# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1216 VDD 4_adder_new_1/full_adder_0/half_adder_0/B 4_adder_new_1/full_adder_0/half_adder_0/a_n44_24# 4_adder_new_1/full_adder_0/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1217 4_adder_new_1/full_adder_0/half_adder_0/a_n44_24# 4_adder_new_1/full_adder_0/C VDD 4_adder_new_1/full_adder_0/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1218 4_adder_new_1/full_adder_0/half_adder_0/a_n44_24# 4_adder_new_1/full_adder_0/half_adder_0/B 4_adder_new_1/full_adder_0/half_adder_0/nand_0/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1219 4_adder_new_1/full_adder_0/half_adder_0/nand_0/a_n64_n23# 4_adder_new_1/full_adder_0/C GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1220 VDD 4_adder_new_1/full_adder_0/half_adder_0/a_n44_24# 4_adder_new_1/full_adder_0/half_adder_0/a_69_2# 4_adder_new_1/full_adder_0/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1221 4_adder_new_1/full_adder_0/half_adder_0/a_69_2# 4_adder_new_1/full_adder_0/half_adder_0/B VDD 4_adder_new_1/full_adder_0/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1222 4_adder_new_1/full_adder_0/half_adder_0/a_69_2# 4_adder_new_1/full_adder_0/half_adder_0/a_n44_24# 4_adder_new_1/full_adder_0/half_adder_0/nand_1/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1223 4_adder_new_1/full_adder_0/half_adder_0/nand_1/a_n64_n23# 4_adder_new_1/full_adder_0/half_adder_0/B GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1224 VDD 4_adder_new_1/full_adder_0/half_adder_0/a_n44_24# 4_adder_new_1/full_adder_0/half_adder_0/a_54_31# 4_adder_new_1/full_adder_0/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1225 4_adder_new_1/full_adder_0/half_adder_0/a_54_31# 4_adder_new_1/full_adder_0/C VDD 4_adder_new_1/full_adder_0/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1226 4_adder_new_1/full_adder_0/half_adder_0/a_54_31# 4_adder_new_1/full_adder_0/half_adder_0/a_n44_24# 4_adder_new_1/full_adder_0/half_adder_0/nand_2/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1227 4_adder_new_1/full_adder_0/half_adder_0/nand_2/a_n64_n23# 4_adder_new_1/full_adder_0/C GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1228 4_adder_new_1/full_adder_1/or_0/in 4_adder_new_1/full_adder_1/or_0/B 4_adder_new_1/full_adder_1/or_0/a_n64_n1# 4_adder_new_1/full_adder_1/or_0/w_n77_n7# pfet w=8 l=2
++  ad=40 pd=26 as=48 ps=28
+M1229 4_adder_new_1/full_adder_2/C 4_adder_new_1/full_adder_1/or_0/in GND Gnd nfet w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1230 4_adder_new_1/full_adder_1/or_0/a_n64_n1# 4_adder_new_1/full_adder_1/or_0/A VDD 4_adder_new_1/full_adder_1/or_0/w_n77_n7# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1231 GND 4_adder_new_1/full_adder_1/or_0/B 4_adder_new_1/full_adder_1/or_0/in Gnd nfet w=4 l=2
++  ad=0 pd=0 as=24 ps=20
+M1232 4_adder_new_1/full_adder_2/C 4_adder_new_1/full_adder_1/or_0/in VDD 4_adder_new_1/full_adder_1/or_0/w_n77_n7# pfet w=8 l=2
++  ad=40 pd=26 as=0 ps=0
+M1233 4_adder_new_1/full_adder_1/or_0/in 4_adder_new_1/full_adder_1/or_0/A GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1234 VDD 4_adder_new_1/full_adder_1/half_adder_1/a_69_2# 4_adder_new_1/full_adder_1/half_adder_0/B 4_adder_new_1/full_adder_1/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1235 4_adder_new_1/full_adder_1/half_adder_0/B 4_adder_new_1/full_adder_1/half_adder_1/a_54_31# VDD 4_adder_new_1/full_adder_1/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1236 4_adder_new_1/full_adder_1/half_adder_0/B 4_adder_new_1/full_adder_1/half_adder_1/a_69_2# 4_adder_new_1/full_adder_1/half_adder_1/nand_3/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1237 4_adder_new_1/full_adder_1/half_adder_1/nand_3/a_n64_n23# 4_adder_new_1/full_adder_1/half_adder_1/a_54_31# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1238 VDD 4_adder_new_1/full_adder_1/half_adder_1/a_n44_24# 4_adder_new_1/full_adder_1/or_0/B 4_adder_new_1/full_adder_1/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1239 4_adder_new_1/full_adder_1/or_0/B 4_adder_new_1/full_adder_1/half_adder_1/a_n44_24# VDD 4_adder_new_1/full_adder_1/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1240 4_adder_new_1/full_adder_1/or_0/B 4_adder_new_1/full_adder_1/half_adder_1/a_n44_24# 4_adder_new_1/full_adder_1/half_adder_1/nand_4/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1241 4_adder_new_1/full_adder_1/half_adder_1/nand_4/a_n64_n23# 4_adder_new_1/full_adder_1/half_adder_1/a_n44_24# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1242 VDD 4_adder_new_1/B2 4_adder_new_1/full_adder_1/half_adder_1/a_n44_24# 4_adder_new_1/full_adder_1/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1243 4_adder_new_1/full_adder_1/half_adder_1/a_n44_24# no2 VDD 4_adder_new_1/full_adder_1/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1244 4_adder_new_1/full_adder_1/half_adder_1/a_n44_24# 4_adder_new_1/B2 4_adder_new_1/full_adder_1/half_adder_1/nand_0/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1245 4_adder_new_1/full_adder_1/half_adder_1/nand_0/a_n64_n23# no2 GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1246 VDD 4_adder_new_1/full_adder_1/half_adder_1/a_n44_24# 4_adder_new_1/full_adder_1/half_adder_1/a_69_2# 4_adder_new_1/full_adder_1/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1247 4_adder_new_1/full_adder_1/half_adder_1/a_69_2# 4_adder_new_1/B2 VDD 4_adder_new_1/full_adder_1/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1248 4_adder_new_1/full_adder_1/half_adder_1/a_69_2# 4_adder_new_1/full_adder_1/half_adder_1/a_n44_24# 4_adder_new_1/full_adder_1/half_adder_1/nand_1/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1249 4_adder_new_1/full_adder_1/half_adder_1/nand_1/a_n64_n23# 4_adder_new_1/B2 GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1250 VDD 4_adder_new_1/full_adder_1/half_adder_1/a_n44_24# 4_adder_new_1/full_adder_1/half_adder_1/a_54_31# 4_adder_new_1/full_adder_1/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1251 4_adder_new_1/full_adder_1/half_adder_1/a_54_31# no2 VDD 4_adder_new_1/full_adder_1/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1252 4_adder_new_1/full_adder_1/half_adder_1/a_54_31# 4_adder_new_1/full_adder_1/half_adder_1/a_n44_24# 4_adder_new_1/full_adder_1/half_adder_1/nand_2/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1253 4_adder_new_1/full_adder_1/half_adder_1/nand_2/a_n64_n23# no2 GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1254 VDD 4_adder_new_1/full_adder_1/half_adder_0/a_69_2# 4_adder_new_2/B1 4_adder_new_1/full_adder_1/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1255 4_adder_new_2/B1 4_adder_new_1/full_adder_1/half_adder_0/a_54_31# VDD 4_adder_new_1/full_adder_1/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1256 4_adder_new_2/B1 4_adder_new_1/full_adder_1/half_adder_0/a_69_2# 4_adder_new_1/full_adder_1/half_adder_0/nand_3/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1257 4_adder_new_1/full_adder_1/half_adder_0/nand_3/a_n64_n23# 4_adder_new_1/full_adder_1/half_adder_0/a_54_31# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1258 VDD 4_adder_new_1/full_adder_1/half_adder_0/a_n44_24# 4_adder_new_1/full_adder_1/or_0/A 4_adder_new_1/full_adder_1/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1259 4_adder_new_1/full_adder_1/or_0/A 4_adder_new_1/full_adder_1/half_adder_0/a_n44_24# VDD 4_adder_new_1/full_adder_1/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1260 4_adder_new_1/full_adder_1/or_0/A 4_adder_new_1/full_adder_1/half_adder_0/a_n44_24# 4_adder_new_1/full_adder_1/half_adder_0/nand_4/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1261 4_adder_new_1/full_adder_1/half_adder_0/nand_4/a_n64_n23# 4_adder_new_1/full_adder_1/half_adder_0/a_n44_24# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1262 VDD 4_adder_new_1/full_adder_1/half_adder_0/B 4_adder_new_1/full_adder_1/half_adder_0/a_n44_24# 4_adder_new_1/full_adder_1/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1263 4_adder_new_1/full_adder_1/half_adder_0/a_n44_24# 4_adder_new_1/c1 VDD 4_adder_new_1/full_adder_1/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1264 4_adder_new_1/full_adder_1/half_adder_0/a_n44_24# 4_adder_new_1/full_adder_1/half_adder_0/B 4_adder_new_1/full_adder_1/half_adder_0/nand_0/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1265 4_adder_new_1/full_adder_1/half_adder_0/nand_0/a_n64_n23# 4_adder_new_1/c1 GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1266 VDD 4_adder_new_1/full_adder_1/half_adder_0/a_n44_24# 4_adder_new_1/full_adder_1/half_adder_0/a_69_2# 4_adder_new_1/full_adder_1/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1267 4_adder_new_1/full_adder_1/half_adder_0/a_69_2# 4_adder_new_1/full_adder_1/half_adder_0/B VDD 4_adder_new_1/full_adder_1/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1268 4_adder_new_1/full_adder_1/half_adder_0/a_69_2# 4_adder_new_1/full_adder_1/half_adder_0/a_n44_24# 4_adder_new_1/full_adder_1/half_adder_0/nand_1/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1269 4_adder_new_1/full_adder_1/half_adder_0/nand_1/a_n64_n23# 4_adder_new_1/full_adder_1/half_adder_0/B GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1270 VDD 4_adder_new_1/full_adder_1/half_adder_0/a_n44_24# 4_adder_new_1/full_adder_1/half_adder_0/a_54_31# 4_adder_new_1/full_adder_1/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1271 4_adder_new_1/full_adder_1/half_adder_0/a_54_31# 4_adder_new_1/c1 VDD 4_adder_new_1/full_adder_1/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1272 4_adder_new_1/full_adder_1/half_adder_0/a_54_31# 4_adder_new_1/full_adder_1/half_adder_0/a_n44_24# 4_adder_new_1/full_adder_1/half_adder_0/nand_2/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1273 4_adder_new_1/full_adder_1/half_adder_0/nand_2/a_n64_n23# 4_adder_new_1/c1 GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1274 4_adder_new_1/full_adder_2/or_0/in 4_adder_new_1/full_adder_2/or_0/B 4_adder_new_1/full_adder_2/or_0/a_n64_n1# 4_adder_new_1/full_adder_2/or_0/w_n77_n7# pfet w=8 l=2
++  ad=40 pd=26 as=48 ps=28
+M1275 4_adder_new_2/B3 4_adder_new_1/full_adder_2/or_0/in GND Gnd nfet w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1276 4_adder_new_1/full_adder_2/or_0/a_n64_n1# 4_adder_new_1/full_adder_2/or_0/A VDD 4_adder_new_1/full_adder_2/or_0/w_n77_n7# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1277 GND 4_adder_new_1/full_adder_2/or_0/B 4_adder_new_1/full_adder_2/or_0/in Gnd nfet w=4 l=2
++  ad=0 pd=0 as=24 ps=20
+M1278 4_adder_new_2/B3 4_adder_new_1/full_adder_2/or_0/in VDD 4_adder_new_1/full_adder_2/or_0/w_n77_n7# pfet w=8 l=2
++  ad=40 pd=26 as=0 ps=0
+M1279 4_adder_new_1/full_adder_2/or_0/in 4_adder_new_1/full_adder_2/or_0/A GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1280 VDD 4_adder_new_1/full_adder_2/half_adder_1/a_69_2# 4_adder_new_1/full_adder_2/half_adder_0/B 4_adder_new_1/full_adder_2/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1281 4_adder_new_1/full_adder_2/half_adder_0/B 4_adder_new_1/full_adder_2/half_adder_1/a_54_31# VDD 4_adder_new_1/full_adder_2/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1282 4_adder_new_1/full_adder_2/half_adder_0/B 4_adder_new_1/full_adder_2/half_adder_1/a_69_2# 4_adder_new_1/full_adder_2/half_adder_1/nand_3/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1283 4_adder_new_1/full_adder_2/half_adder_1/nand_3/a_n64_n23# 4_adder_new_1/full_adder_2/half_adder_1/a_54_31# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1284 VDD 4_adder_new_1/full_adder_2/half_adder_1/a_n44_24# 4_adder_new_1/full_adder_2/or_0/B 4_adder_new_1/full_adder_2/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1285 4_adder_new_1/full_adder_2/or_0/B 4_adder_new_1/full_adder_2/half_adder_1/a_n44_24# VDD 4_adder_new_1/full_adder_2/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1286 4_adder_new_1/full_adder_2/or_0/B 4_adder_new_1/full_adder_2/half_adder_1/a_n44_24# 4_adder_new_1/full_adder_2/half_adder_1/nand_4/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1287 4_adder_new_1/full_adder_2/half_adder_1/nand_4/a_n64_n23# 4_adder_new_1/full_adder_2/half_adder_1/a_n44_24# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1288 VDD no1 4_adder_new_1/full_adder_2/half_adder_1/a_n44_24# 4_adder_new_1/full_adder_2/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1289 4_adder_new_1/full_adder_2/half_adder_1/a_n44_24# 4_adder_new_1/B3 VDD 4_adder_new_1/full_adder_2/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1290 4_adder_new_1/full_adder_2/half_adder_1/a_n44_24# no1 4_adder_new_1/full_adder_2/half_adder_1/nand_0/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1291 4_adder_new_1/full_adder_2/half_adder_1/nand_0/a_n64_n23# 4_adder_new_1/B3 GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1292 VDD 4_adder_new_1/full_adder_2/half_adder_1/a_n44_24# 4_adder_new_1/full_adder_2/half_adder_1/a_69_2# 4_adder_new_1/full_adder_2/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1293 4_adder_new_1/full_adder_2/half_adder_1/a_69_2# no1 VDD 4_adder_new_1/full_adder_2/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1294 4_adder_new_1/full_adder_2/half_adder_1/a_69_2# 4_adder_new_1/full_adder_2/half_adder_1/a_n44_24# 4_adder_new_1/full_adder_2/half_adder_1/nand_1/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1295 4_adder_new_1/full_adder_2/half_adder_1/nand_1/a_n64_n23# no1 GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1296 VDD 4_adder_new_1/full_adder_2/half_adder_1/a_n44_24# 4_adder_new_1/full_adder_2/half_adder_1/a_54_31# 4_adder_new_1/full_adder_2/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1297 4_adder_new_1/full_adder_2/half_adder_1/a_54_31# 4_adder_new_1/B3 VDD 4_adder_new_1/full_adder_2/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1298 4_adder_new_1/full_adder_2/half_adder_1/a_54_31# 4_adder_new_1/full_adder_2/half_adder_1/a_n44_24# 4_adder_new_1/full_adder_2/half_adder_1/nand_2/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1299 4_adder_new_1/full_adder_2/half_adder_1/nand_2/a_n64_n23# 4_adder_new_1/B3 GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1300 VDD 4_adder_new_1/full_adder_2/half_adder_0/a_69_2# 4_adder_new_2/B2 4_adder_new_1/full_adder_2/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1301 4_adder_new_2/B2 4_adder_new_1/full_adder_2/half_adder_0/a_54_31# VDD 4_adder_new_1/full_adder_2/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1302 4_adder_new_2/B2 4_adder_new_1/full_adder_2/half_adder_0/a_69_2# 4_adder_new_1/full_adder_2/half_adder_0/nand_3/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1303 4_adder_new_1/full_adder_2/half_adder_0/nand_3/a_n64_n23# 4_adder_new_1/full_adder_2/half_adder_0/a_54_31# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1304 VDD 4_adder_new_1/full_adder_2/half_adder_0/a_n44_24# 4_adder_new_1/full_adder_2/or_0/A 4_adder_new_1/full_adder_2/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1305 4_adder_new_1/full_adder_2/or_0/A 4_adder_new_1/full_adder_2/half_adder_0/a_n44_24# VDD 4_adder_new_1/full_adder_2/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1306 4_adder_new_1/full_adder_2/or_0/A 4_adder_new_1/full_adder_2/half_adder_0/a_n44_24# 4_adder_new_1/full_adder_2/half_adder_0/nand_4/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1307 4_adder_new_1/full_adder_2/half_adder_0/nand_4/a_n64_n23# 4_adder_new_1/full_adder_2/half_adder_0/a_n44_24# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1308 VDD 4_adder_new_1/full_adder_2/half_adder_0/B 4_adder_new_1/full_adder_2/half_adder_0/a_n44_24# 4_adder_new_1/full_adder_2/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1309 4_adder_new_1/full_adder_2/half_adder_0/a_n44_24# 4_adder_new_1/full_adder_2/C VDD 4_adder_new_1/full_adder_2/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1310 4_adder_new_1/full_adder_2/half_adder_0/a_n44_24# 4_adder_new_1/full_adder_2/half_adder_0/B 4_adder_new_1/full_adder_2/half_adder_0/nand_0/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1311 4_adder_new_1/full_adder_2/half_adder_0/nand_0/a_n64_n23# 4_adder_new_1/full_adder_2/C GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1312 VDD 4_adder_new_1/full_adder_2/half_adder_0/a_n44_24# 4_adder_new_1/full_adder_2/half_adder_0/a_69_2# 4_adder_new_1/full_adder_2/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1313 4_adder_new_1/full_adder_2/half_adder_0/a_69_2# 4_adder_new_1/full_adder_2/half_adder_0/B VDD 4_adder_new_1/full_adder_2/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1314 4_adder_new_1/full_adder_2/half_adder_0/a_69_2# 4_adder_new_1/full_adder_2/half_adder_0/a_n44_24# 4_adder_new_1/full_adder_2/half_adder_0/nand_1/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1315 4_adder_new_1/full_adder_2/half_adder_0/nand_1/a_n64_n23# 4_adder_new_1/full_adder_2/half_adder_0/B GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1316 VDD 4_adder_new_1/full_adder_2/half_adder_0/a_n44_24# 4_adder_new_1/full_adder_2/half_adder_0/a_54_31# 4_adder_new_1/full_adder_2/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1317 4_adder_new_1/full_adder_2/half_adder_0/a_54_31# 4_adder_new_1/full_adder_2/C VDD 4_adder_new_1/full_adder_2/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1318 4_adder_new_1/full_adder_2/half_adder_0/a_54_31# 4_adder_new_1/full_adder_2/half_adder_0/a_n44_24# 4_adder_new_1/full_adder_2/half_adder_0/nand_2/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1319 4_adder_new_1/full_adder_2/half_adder_0/nand_2/a_n64_n23# 4_adder_new_1/full_adder_2/C GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1320 VDD 4_adder_new_1/half_adder_0/a_69_2# o2 4_adder_new_1/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1321 o2 4_adder_new_1/half_adder_0/a_54_31# VDD 4_adder_new_1/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1322 o2 4_adder_new_1/half_adder_0/a_69_2# 4_adder_new_1/half_adder_0/nand_3/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1323 4_adder_new_1/half_adder_0/nand_3/a_n64_n23# 4_adder_new_1/half_adder_0/a_54_31# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1324 VDD 4_adder_new_1/half_adder_0/a_n44_24# 4_adder_new_1/full_adder_0/C 4_adder_new_1/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1325 4_adder_new_1/full_adder_0/C 4_adder_new_1/half_adder_0/a_n44_24# VDD 4_adder_new_1/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1326 4_adder_new_1/full_adder_0/C 4_adder_new_1/half_adder_0/a_n44_24# 4_adder_new_1/half_adder_0/nand_4/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1327 4_adder_new_1/half_adder_0/nand_4/a_n64_n23# 4_adder_new_1/half_adder_0/a_n44_24# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1328 VDD 4_adder_new_1/B0 4_adder_new_1/half_adder_0/a_n44_24# 4_adder_new_1/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1329 4_adder_new_1/half_adder_0/a_n44_24# no3 VDD 4_adder_new_1/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1330 4_adder_new_1/half_adder_0/a_n44_24# 4_adder_new_1/B0 4_adder_new_1/half_adder_0/nand_0/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1331 4_adder_new_1/half_adder_0/nand_0/a_n64_n23# no3 GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1332 VDD 4_adder_new_1/half_adder_0/a_n44_24# 4_adder_new_1/half_adder_0/a_69_2# 4_adder_new_1/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1333 4_adder_new_1/half_adder_0/a_69_2# 4_adder_new_1/B0 VDD 4_adder_new_1/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1334 4_adder_new_1/half_adder_0/a_69_2# 4_adder_new_1/half_adder_0/a_n44_24# 4_adder_new_1/half_adder_0/nand_1/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1335 4_adder_new_1/half_adder_0/nand_1/a_n64_n23# 4_adder_new_1/B0 GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1336 VDD 4_adder_new_1/half_adder_0/a_n44_24# 4_adder_new_1/half_adder_0/a_54_31# 4_adder_new_1/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1337 4_adder_new_1/half_adder_0/a_54_31# no3 VDD 4_adder_new_1/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1338 4_adder_new_1/half_adder_0/a_54_31# 4_adder_new_1/half_adder_0/a_n44_24# 4_adder_new_1/half_adder_0/nand_2/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1339 4_adder_new_1/half_adder_0/nand_2/a_n64_n23# no3 GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1340 4_adder_new_2/full_adder_0/or_0/in 4_adder_new_2/full_adder_0/or_0/B 4_adder_new_2/full_adder_0/or_0/a_n64_n1# 4_adder_new_2/full_adder_0/or_0/w_n77_n7# pfet w=8 l=2
++  ad=40 pd=26 as=48 ps=28
+M1341 4_adder_new_2/c1 4_adder_new_2/full_adder_0/or_0/in GND Gnd nfet w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1342 4_adder_new_2/full_adder_0/or_0/a_n64_n1# 4_adder_new_2/full_adder_0/or_0/A VDD 4_adder_new_2/full_adder_0/or_0/w_n77_n7# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1343 GND 4_adder_new_2/full_adder_0/or_0/B 4_adder_new_2/full_adder_0/or_0/in Gnd nfet w=4 l=2
++  ad=0 pd=0 as=24 ps=20
+M1344 4_adder_new_2/c1 4_adder_new_2/full_adder_0/or_0/in VDD 4_adder_new_2/full_adder_0/or_0/w_n77_n7# pfet w=8 l=2
++  ad=40 pd=26 as=0 ps=0
+M1345 4_adder_new_2/full_adder_0/or_0/in 4_adder_new_2/full_adder_0/or_0/A GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1346 VDD 4_adder_new_2/full_adder_0/half_adder_1/a_69_2# 4_adder_new_2/full_adder_0/half_adder_0/B 4_adder_new_2/full_adder_0/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1347 4_adder_new_2/full_adder_0/half_adder_0/B 4_adder_new_2/full_adder_0/half_adder_1/a_54_31# VDD 4_adder_new_2/full_adder_0/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1348 4_adder_new_2/full_adder_0/half_adder_0/B 4_adder_new_2/full_adder_0/half_adder_1/a_69_2# 4_adder_new_2/full_adder_0/half_adder_1/nand_3/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1349 4_adder_new_2/full_adder_0/half_adder_1/nand_3/a_n64_n23# 4_adder_new_2/full_adder_0/half_adder_1/a_54_31# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1350 VDD 4_adder_new_2/full_adder_0/half_adder_1/a_n44_24# 4_adder_new_2/full_adder_0/or_0/B 4_adder_new_2/full_adder_0/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1351 4_adder_new_2/full_adder_0/or_0/B 4_adder_new_2/full_adder_0/half_adder_1/a_n44_24# VDD 4_adder_new_2/full_adder_0/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1352 4_adder_new_2/full_adder_0/or_0/B 4_adder_new_2/full_adder_0/half_adder_1/a_n44_24# 4_adder_new_2/full_adder_0/half_adder_1/nand_4/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1353 4_adder_new_2/full_adder_0/half_adder_1/nand_4/a_n64_n23# 4_adder_new_2/full_adder_0/half_adder_1/a_n44_24# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1354 VDD 4_adder_new_2/B1 4_adder_new_2/full_adder_0/half_adder_1/a_n44_24# 4_adder_new_2/full_adder_0/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1355 4_adder_new_2/full_adder_0/half_adder_1/a_n44_24# and_layer_3/a1b VDD 4_adder_new_2/full_adder_0/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1356 4_adder_new_2/full_adder_0/half_adder_1/a_n44_24# 4_adder_new_2/B1 4_adder_new_2/full_adder_0/half_adder_1/nand_0/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1357 4_adder_new_2/full_adder_0/half_adder_1/nand_0/a_n64_n23# and_layer_3/a1b GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1358 VDD 4_adder_new_2/full_adder_0/half_adder_1/a_n44_24# 4_adder_new_2/full_adder_0/half_adder_1/a_69_2# 4_adder_new_2/full_adder_0/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1359 4_adder_new_2/full_adder_0/half_adder_1/a_69_2# 4_adder_new_2/B1 VDD 4_adder_new_2/full_adder_0/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1360 4_adder_new_2/full_adder_0/half_adder_1/a_69_2# 4_adder_new_2/full_adder_0/half_adder_1/a_n44_24# 4_adder_new_2/full_adder_0/half_adder_1/nand_1/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1361 4_adder_new_2/full_adder_0/half_adder_1/nand_1/a_n64_n23# 4_adder_new_2/B1 GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1362 VDD 4_adder_new_2/full_adder_0/half_adder_1/a_n44_24# 4_adder_new_2/full_adder_0/half_adder_1/a_54_31# 4_adder_new_2/full_adder_0/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1363 4_adder_new_2/full_adder_0/half_adder_1/a_54_31# and_layer_3/a1b VDD 4_adder_new_2/full_adder_0/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1364 4_adder_new_2/full_adder_0/half_adder_1/a_54_31# 4_adder_new_2/full_adder_0/half_adder_1/a_n44_24# 4_adder_new_2/full_adder_0/half_adder_1/nand_2/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1365 4_adder_new_2/full_adder_0/half_adder_1/nand_2/a_n64_n23# and_layer_3/a1b GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1366 VDD 4_adder_new_2/full_adder_0/half_adder_0/a_69_2# o4 4_adder_new_2/full_adder_0/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1367 o4 4_adder_new_2/full_adder_0/half_adder_0/a_54_31# VDD 4_adder_new_2/full_adder_0/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1368 o4 4_adder_new_2/full_adder_0/half_adder_0/a_69_2# 4_adder_new_2/full_adder_0/half_adder_0/nand_3/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1369 4_adder_new_2/full_adder_0/half_adder_0/nand_3/a_n64_n23# 4_adder_new_2/full_adder_0/half_adder_0/a_54_31# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1370 VDD 4_adder_new_2/full_adder_0/half_adder_0/a_n44_24# 4_adder_new_2/full_adder_0/or_0/A 4_adder_new_2/full_adder_0/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1371 4_adder_new_2/full_adder_0/or_0/A 4_adder_new_2/full_adder_0/half_adder_0/a_n44_24# VDD 4_adder_new_2/full_adder_0/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1372 4_adder_new_2/full_adder_0/or_0/A 4_adder_new_2/full_adder_0/half_adder_0/a_n44_24# 4_adder_new_2/full_adder_0/half_adder_0/nand_4/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1373 4_adder_new_2/full_adder_0/half_adder_0/nand_4/a_n64_n23# 4_adder_new_2/full_adder_0/half_adder_0/a_n44_24# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1374 VDD 4_adder_new_2/full_adder_0/half_adder_0/B 4_adder_new_2/full_adder_0/half_adder_0/a_n44_24# 4_adder_new_2/full_adder_0/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1375 4_adder_new_2/full_adder_0/half_adder_0/a_n44_24# 4_adder_new_2/full_adder_0/C VDD 4_adder_new_2/full_adder_0/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1376 4_adder_new_2/full_adder_0/half_adder_0/a_n44_24# 4_adder_new_2/full_adder_0/half_adder_0/B 4_adder_new_2/full_adder_0/half_adder_0/nand_0/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1377 4_adder_new_2/full_adder_0/half_adder_0/nand_0/a_n64_n23# 4_adder_new_2/full_adder_0/C GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1378 VDD 4_adder_new_2/full_adder_0/half_adder_0/a_n44_24# 4_adder_new_2/full_adder_0/half_adder_0/a_69_2# 4_adder_new_2/full_adder_0/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1379 4_adder_new_2/full_adder_0/half_adder_0/a_69_2# 4_adder_new_2/full_adder_0/half_adder_0/B VDD 4_adder_new_2/full_adder_0/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1380 4_adder_new_2/full_adder_0/half_adder_0/a_69_2# 4_adder_new_2/full_adder_0/half_adder_0/a_n44_24# 4_adder_new_2/full_adder_0/half_adder_0/nand_1/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1381 4_adder_new_2/full_adder_0/half_adder_0/nand_1/a_n64_n23# 4_adder_new_2/full_adder_0/half_adder_0/B GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1382 VDD 4_adder_new_2/full_adder_0/half_adder_0/a_n44_24# 4_adder_new_2/full_adder_0/half_adder_0/a_54_31# 4_adder_new_2/full_adder_0/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1383 4_adder_new_2/full_adder_0/half_adder_0/a_54_31# 4_adder_new_2/full_adder_0/C VDD 4_adder_new_2/full_adder_0/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1384 4_adder_new_2/full_adder_0/half_adder_0/a_54_31# 4_adder_new_2/full_adder_0/half_adder_0/a_n44_24# 4_adder_new_2/full_adder_0/half_adder_0/nand_2/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1385 4_adder_new_2/full_adder_0/half_adder_0/nand_2/a_n64_n23# 4_adder_new_2/full_adder_0/C GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1386 4_adder_new_2/full_adder_1/or_0/in 4_adder_new_2/full_adder_1/or_0/B 4_adder_new_2/full_adder_1/or_0/a_n64_n1# 4_adder_new_2/full_adder_1/or_0/w_n77_n7# pfet w=8 l=2
++  ad=40 pd=26 as=48 ps=28
+M1387 4_adder_new_2/full_adder_2/C 4_adder_new_2/full_adder_1/or_0/in GND Gnd nfet w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1388 4_adder_new_2/full_adder_1/or_0/a_n64_n1# 4_adder_new_2/full_adder_1/or_0/A VDD 4_adder_new_2/full_adder_1/or_0/w_n77_n7# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1389 GND 4_adder_new_2/full_adder_1/or_0/B 4_adder_new_2/full_adder_1/or_0/in Gnd nfet w=4 l=2
++  ad=0 pd=0 as=24 ps=20
+M1390 4_adder_new_2/full_adder_2/C 4_adder_new_2/full_adder_1/or_0/in VDD 4_adder_new_2/full_adder_1/or_0/w_n77_n7# pfet w=8 l=2
++  ad=40 pd=26 as=0 ps=0
+M1391 4_adder_new_2/full_adder_1/or_0/in 4_adder_new_2/full_adder_1/or_0/A GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1392 VDD 4_adder_new_2/full_adder_1/half_adder_1/a_69_2# 4_adder_new_2/full_adder_1/half_adder_0/B 4_adder_new_2/full_adder_1/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1393 4_adder_new_2/full_adder_1/half_adder_0/B 4_adder_new_2/full_adder_1/half_adder_1/a_54_31# VDD 4_adder_new_2/full_adder_1/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1394 4_adder_new_2/full_adder_1/half_adder_0/B 4_adder_new_2/full_adder_1/half_adder_1/a_69_2# 4_adder_new_2/full_adder_1/half_adder_1/nand_3/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1395 4_adder_new_2/full_adder_1/half_adder_1/nand_3/a_n64_n23# 4_adder_new_2/full_adder_1/half_adder_1/a_54_31# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1396 VDD 4_adder_new_2/full_adder_1/half_adder_1/a_n44_24# 4_adder_new_2/full_adder_1/or_0/B 4_adder_new_2/full_adder_1/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1397 4_adder_new_2/full_adder_1/or_0/B 4_adder_new_2/full_adder_1/half_adder_1/a_n44_24# VDD 4_adder_new_2/full_adder_1/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1398 4_adder_new_2/full_adder_1/or_0/B 4_adder_new_2/full_adder_1/half_adder_1/a_n44_24# 4_adder_new_2/full_adder_1/half_adder_1/nand_4/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1399 4_adder_new_2/full_adder_1/half_adder_1/nand_4/a_n64_n23# 4_adder_new_2/full_adder_1/half_adder_1/a_n44_24# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1400 VDD 4_adder_new_2/B2 4_adder_new_2/full_adder_1/half_adder_1/a_n44_24# 4_adder_new_2/full_adder_1/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1401 4_adder_new_2/full_adder_1/half_adder_1/a_n44_24# and_layer_3/a2b VDD 4_adder_new_2/full_adder_1/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1402 4_adder_new_2/full_adder_1/half_adder_1/a_n44_24# 4_adder_new_2/B2 4_adder_new_2/full_adder_1/half_adder_1/nand_0/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1403 4_adder_new_2/full_adder_1/half_adder_1/nand_0/a_n64_n23# and_layer_3/a2b GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1404 VDD 4_adder_new_2/full_adder_1/half_adder_1/a_n44_24# 4_adder_new_2/full_adder_1/half_adder_1/a_69_2# 4_adder_new_2/full_adder_1/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1405 4_adder_new_2/full_adder_1/half_adder_1/a_69_2# 4_adder_new_2/B2 VDD 4_adder_new_2/full_adder_1/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1406 4_adder_new_2/full_adder_1/half_adder_1/a_69_2# 4_adder_new_2/full_adder_1/half_adder_1/a_n44_24# 4_adder_new_2/full_adder_1/half_adder_1/nand_1/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1407 4_adder_new_2/full_adder_1/half_adder_1/nand_1/a_n64_n23# 4_adder_new_2/B2 GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1408 VDD 4_adder_new_2/full_adder_1/half_adder_1/a_n44_24# 4_adder_new_2/full_adder_1/half_adder_1/a_54_31# 4_adder_new_2/full_adder_1/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1409 4_adder_new_2/full_adder_1/half_adder_1/a_54_31# and_layer_3/a2b VDD 4_adder_new_2/full_adder_1/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1410 4_adder_new_2/full_adder_1/half_adder_1/a_54_31# 4_adder_new_2/full_adder_1/half_adder_1/a_n44_24# 4_adder_new_2/full_adder_1/half_adder_1/nand_2/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1411 4_adder_new_2/full_adder_1/half_adder_1/nand_2/a_n64_n23# and_layer_3/a2b GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1412 VDD 4_adder_new_2/full_adder_1/half_adder_0/a_69_2# o5 4_adder_new_2/full_adder_1/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1413 o5 4_adder_new_2/full_adder_1/half_adder_0/a_54_31# VDD 4_adder_new_2/full_adder_1/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1414 o5 4_adder_new_2/full_adder_1/half_adder_0/a_69_2# 4_adder_new_2/full_adder_1/half_adder_0/nand_3/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1415 4_adder_new_2/full_adder_1/half_adder_0/nand_3/a_n64_n23# 4_adder_new_2/full_adder_1/half_adder_0/a_54_31# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1416 VDD 4_adder_new_2/full_adder_1/half_adder_0/a_n44_24# 4_adder_new_2/full_adder_1/or_0/A 4_adder_new_2/full_adder_1/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1417 4_adder_new_2/full_adder_1/or_0/A 4_adder_new_2/full_adder_1/half_adder_0/a_n44_24# VDD 4_adder_new_2/full_adder_1/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1418 4_adder_new_2/full_adder_1/or_0/A 4_adder_new_2/full_adder_1/half_adder_0/a_n44_24# 4_adder_new_2/full_adder_1/half_adder_0/nand_4/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1419 4_adder_new_2/full_adder_1/half_adder_0/nand_4/a_n64_n23# 4_adder_new_2/full_adder_1/half_adder_0/a_n44_24# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1420 VDD 4_adder_new_2/full_adder_1/half_adder_0/B 4_adder_new_2/full_adder_1/half_adder_0/a_n44_24# 4_adder_new_2/full_adder_1/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1421 4_adder_new_2/full_adder_1/half_adder_0/a_n44_24# 4_adder_new_2/c1 VDD 4_adder_new_2/full_adder_1/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1422 4_adder_new_2/full_adder_1/half_adder_0/a_n44_24# 4_adder_new_2/full_adder_1/half_adder_0/B 4_adder_new_2/full_adder_1/half_adder_0/nand_0/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1423 4_adder_new_2/full_adder_1/half_adder_0/nand_0/a_n64_n23# 4_adder_new_2/c1 GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1424 VDD 4_adder_new_2/full_adder_1/half_adder_0/a_n44_24# 4_adder_new_2/full_adder_1/half_adder_0/a_69_2# 4_adder_new_2/full_adder_1/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1425 4_adder_new_2/full_adder_1/half_adder_0/a_69_2# 4_adder_new_2/full_adder_1/half_adder_0/B VDD 4_adder_new_2/full_adder_1/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1426 4_adder_new_2/full_adder_1/half_adder_0/a_69_2# 4_adder_new_2/full_adder_1/half_adder_0/a_n44_24# 4_adder_new_2/full_adder_1/half_adder_0/nand_1/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1427 4_adder_new_2/full_adder_1/half_adder_0/nand_1/a_n64_n23# 4_adder_new_2/full_adder_1/half_adder_0/B GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1428 VDD 4_adder_new_2/full_adder_1/half_adder_0/a_n44_24# 4_adder_new_2/full_adder_1/half_adder_0/a_54_31# 4_adder_new_2/full_adder_1/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1429 4_adder_new_2/full_adder_1/half_adder_0/a_54_31# 4_adder_new_2/c1 VDD 4_adder_new_2/full_adder_1/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1430 4_adder_new_2/full_adder_1/half_adder_0/a_54_31# 4_adder_new_2/full_adder_1/half_adder_0/a_n44_24# 4_adder_new_2/full_adder_1/half_adder_0/nand_2/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1431 4_adder_new_2/full_adder_1/half_adder_0/nand_2/a_n64_n23# 4_adder_new_2/c1 GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1432 4_adder_new_2/full_adder_2/or_0/in 4_adder_new_2/full_adder_2/or_0/B 4_adder_new_2/full_adder_2/or_0/a_n64_n1# 4_adder_new_2/full_adder_2/or_0/w_n77_n7# pfet w=8 l=2
++  ad=40 pd=26 as=48 ps=28
+M1433 o7 4_adder_new_2/full_adder_2/or_0/in GND Gnd nfet w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1434 4_adder_new_2/full_adder_2/or_0/a_n64_n1# 4_adder_new_2/full_adder_2/or_0/A VDD 4_adder_new_2/full_adder_2/or_0/w_n77_n7# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1435 GND 4_adder_new_2/full_adder_2/or_0/B 4_adder_new_2/full_adder_2/or_0/in Gnd nfet w=4 l=2
++  ad=0 pd=0 as=24 ps=20
+M1436 o7 4_adder_new_2/full_adder_2/or_0/in VDD 4_adder_new_2/full_adder_2/or_0/w_n77_n7# pfet w=8 l=2
++  ad=40 pd=26 as=0 ps=0
+M1437 4_adder_new_2/full_adder_2/or_0/in 4_adder_new_2/full_adder_2/or_0/A GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1438 VDD 4_adder_new_2/full_adder_2/half_adder_1/a_69_2# 4_adder_new_2/full_adder_2/half_adder_0/B 4_adder_new_2/full_adder_2/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1439 4_adder_new_2/full_adder_2/half_adder_0/B 4_adder_new_2/full_adder_2/half_adder_1/a_54_31# VDD 4_adder_new_2/full_adder_2/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1440 4_adder_new_2/full_adder_2/half_adder_0/B 4_adder_new_2/full_adder_2/half_adder_1/a_69_2# 4_adder_new_2/full_adder_2/half_adder_1/nand_3/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1441 4_adder_new_2/full_adder_2/half_adder_1/nand_3/a_n64_n23# 4_adder_new_2/full_adder_2/half_adder_1/a_54_31# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1442 VDD 4_adder_new_2/full_adder_2/half_adder_1/a_n44_24# 4_adder_new_2/full_adder_2/or_0/B 4_adder_new_2/full_adder_2/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1443 4_adder_new_2/full_adder_2/or_0/B 4_adder_new_2/full_adder_2/half_adder_1/a_n44_24# VDD 4_adder_new_2/full_adder_2/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1444 4_adder_new_2/full_adder_2/or_0/B 4_adder_new_2/full_adder_2/half_adder_1/a_n44_24# 4_adder_new_2/full_adder_2/half_adder_1/nand_4/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1445 4_adder_new_2/full_adder_2/half_adder_1/nand_4/a_n64_n23# 4_adder_new_2/full_adder_2/half_adder_1/a_n44_24# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1446 VDD and_layer_3/a3b 4_adder_new_2/full_adder_2/half_adder_1/a_n44_24# 4_adder_new_2/full_adder_2/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1447 4_adder_new_2/full_adder_2/half_adder_1/a_n44_24# 4_adder_new_2/B3 VDD 4_adder_new_2/full_adder_2/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1448 4_adder_new_2/full_adder_2/half_adder_1/a_n44_24# and_layer_3/a3b 4_adder_new_2/full_adder_2/half_adder_1/nand_0/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1449 4_adder_new_2/full_adder_2/half_adder_1/nand_0/a_n64_n23# 4_adder_new_2/B3 GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1450 VDD 4_adder_new_2/full_adder_2/half_adder_1/a_n44_24# 4_adder_new_2/full_adder_2/half_adder_1/a_69_2# 4_adder_new_2/full_adder_2/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1451 4_adder_new_2/full_adder_2/half_adder_1/a_69_2# and_layer_3/a3b VDD 4_adder_new_2/full_adder_2/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1452 4_adder_new_2/full_adder_2/half_adder_1/a_69_2# 4_adder_new_2/full_adder_2/half_adder_1/a_n44_24# 4_adder_new_2/full_adder_2/half_adder_1/nand_1/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1453 4_adder_new_2/full_adder_2/half_adder_1/nand_1/a_n64_n23# and_layer_3/a3b GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1454 VDD 4_adder_new_2/full_adder_2/half_adder_1/a_n44_24# 4_adder_new_2/full_adder_2/half_adder_1/a_54_31# 4_adder_new_2/full_adder_2/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1455 4_adder_new_2/full_adder_2/half_adder_1/a_54_31# 4_adder_new_2/B3 VDD 4_adder_new_2/full_adder_2/half_adder_1/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1456 4_adder_new_2/full_adder_2/half_adder_1/a_54_31# 4_adder_new_2/full_adder_2/half_adder_1/a_n44_24# 4_adder_new_2/full_adder_2/half_adder_1/nand_2/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1457 4_adder_new_2/full_adder_2/half_adder_1/nand_2/a_n64_n23# 4_adder_new_2/B3 GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1458 VDD 4_adder_new_2/full_adder_2/half_adder_0/a_69_2# o6 4_adder_new_2/full_adder_2/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1459 o6 4_adder_new_2/full_adder_2/half_adder_0/a_54_31# VDD 4_adder_new_2/full_adder_2/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1460 o6 4_adder_new_2/full_adder_2/half_adder_0/a_69_2# 4_adder_new_2/full_adder_2/half_adder_0/nand_3/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1461 4_adder_new_2/full_adder_2/half_adder_0/nand_3/a_n64_n23# 4_adder_new_2/full_adder_2/half_adder_0/a_54_31# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1462 VDD 4_adder_new_2/full_adder_2/half_adder_0/a_n44_24# 4_adder_new_2/full_adder_2/or_0/A 4_adder_new_2/full_adder_2/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1463 4_adder_new_2/full_adder_2/or_0/A 4_adder_new_2/full_adder_2/half_adder_0/a_n44_24# VDD 4_adder_new_2/full_adder_2/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1464 4_adder_new_2/full_adder_2/or_0/A 4_adder_new_2/full_adder_2/half_adder_0/a_n44_24# 4_adder_new_2/full_adder_2/half_adder_0/nand_4/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1465 4_adder_new_2/full_adder_2/half_adder_0/nand_4/a_n64_n23# 4_adder_new_2/full_adder_2/half_adder_0/a_n44_24# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1466 VDD 4_adder_new_2/full_adder_2/half_adder_0/B 4_adder_new_2/full_adder_2/half_adder_0/a_n44_24# 4_adder_new_2/full_adder_2/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1467 4_adder_new_2/full_adder_2/half_adder_0/a_n44_24# 4_adder_new_2/full_adder_2/C VDD 4_adder_new_2/full_adder_2/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1468 4_adder_new_2/full_adder_2/half_adder_0/a_n44_24# 4_adder_new_2/full_adder_2/half_adder_0/B 4_adder_new_2/full_adder_2/half_adder_0/nand_0/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1469 4_adder_new_2/full_adder_2/half_adder_0/nand_0/a_n64_n23# 4_adder_new_2/full_adder_2/C GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1470 VDD 4_adder_new_2/full_adder_2/half_adder_0/a_n44_24# 4_adder_new_2/full_adder_2/half_adder_0/a_69_2# 4_adder_new_2/full_adder_2/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1471 4_adder_new_2/full_adder_2/half_adder_0/a_69_2# 4_adder_new_2/full_adder_2/half_adder_0/B VDD 4_adder_new_2/full_adder_2/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1472 4_adder_new_2/full_adder_2/half_adder_0/a_69_2# 4_adder_new_2/full_adder_2/half_adder_0/a_n44_24# 4_adder_new_2/full_adder_2/half_adder_0/nand_1/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1473 4_adder_new_2/full_adder_2/half_adder_0/nand_1/a_n64_n23# 4_adder_new_2/full_adder_2/half_adder_0/B GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1474 VDD 4_adder_new_2/full_adder_2/half_adder_0/a_n44_24# 4_adder_new_2/full_adder_2/half_adder_0/a_54_31# 4_adder_new_2/full_adder_2/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1475 4_adder_new_2/full_adder_2/half_adder_0/a_54_31# 4_adder_new_2/full_adder_2/C VDD 4_adder_new_2/full_adder_2/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1476 4_adder_new_2/full_adder_2/half_adder_0/a_54_31# 4_adder_new_2/full_adder_2/half_adder_0/a_n44_24# 4_adder_new_2/full_adder_2/half_adder_0/nand_2/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1477 4_adder_new_2/full_adder_2/half_adder_0/nand_2/a_n64_n23# 4_adder_new_2/full_adder_2/C GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1478 VDD 4_adder_new_2/half_adder_0/a_69_2# o3 4_adder_new_2/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1479 o3 4_adder_new_2/half_adder_0/a_54_31# VDD 4_adder_new_2/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1480 o3 4_adder_new_2/half_adder_0/a_69_2# 4_adder_new_2/half_adder_0/nand_3/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1481 4_adder_new_2/half_adder_0/nand_3/a_n64_n23# 4_adder_new_2/half_adder_0/a_54_31# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1482 VDD 4_adder_new_2/half_adder_0/a_n44_24# 4_adder_new_2/full_adder_0/C 4_adder_new_2/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1483 4_adder_new_2/full_adder_0/C 4_adder_new_2/half_adder_0/a_n44_24# VDD 4_adder_new_2/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1484 4_adder_new_2/full_adder_0/C 4_adder_new_2/half_adder_0/a_n44_24# 4_adder_new_2/half_adder_0/nand_4/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1485 4_adder_new_2/half_adder_0/nand_4/a_n64_n23# 4_adder_new_2/half_adder_0/a_n44_24# GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1486 VDD 4_adder_new_2/B0 4_adder_new_2/half_adder_0/a_n44_24# 4_adder_new_2/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1487 4_adder_new_2/half_adder_0/a_n44_24# and_layer_3/a0b VDD 4_adder_new_2/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1488 4_adder_new_2/half_adder_0/a_n44_24# 4_adder_new_2/B0 4_adder_new_2/half_adder_0/nand_0/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1489 4_adder_new_2/half_adder_0/nand_0/a_n64_n23# and_layer_3/a0b GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1490 VDD 4_adder_new_2/half_adder_0/a_n44_24# 4_adder_new_2/half_adder_0/a_69_2# 4_adder_new_2/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1491 4_adder_new_2/half_adder_0/a_69_2# 4_adder_new_2/B0 VDD 4_adder_new_2/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1492 4_adder_new_2/half_adder_0/a_69_2# 4_adder_new_2/half_adder_0/a_n44_24# 4_adder_new_2/half_adder_0/nand_1/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1493 4_adder_new_2/half_adder_0/nand_1/a_n64_n23# 4_adder_new_2/B0 GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1494 VDD 4_adder_new_2/half_adder_0/a_n44_24# 4_adder_new_2/half_adder_0/a_54_31# 4_adder_new_2/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1495 4_adder_new_2/half_adder_0/a_54_31# and_layer_3/a0b VDD 4_adder_new_2/half_adder_0/w_62_38# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1496 4_adder_new_2/half_adder_0/a_54_31# 4_adder_new_2/half_adder_0/a_n44_24# 4_adder_new_2/half_adder_0/nand_2/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1497 4_adder_new_2/half_adder_0/nand_2/a_n64_n23# and_layer_3/a0b GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1498 VDD B0 and_layer_0/and_0/in and_layer_0/w_n13_19# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1499 and_layer_0/a2b and_layer_0/and_0/in GND Gnd nfet w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1500 and_layer_0/and_0/in A2 VDD and_layer_0/w_n13_19# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1501 and_layer_0/and_0/in B0 and_layer_0/and_0/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1502 and_layer_0/a2b and_layer_0/and_0/in VDD and_layer_0/w_n13_19# pfet w=8 l=2
++  ad=40 pd=26 as=0 ps=0
+M1503 and_layer_0/and_0/a_n64_n23# A2 GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1504 VDD B0 and_layer_0/and_1/in and_layer_0/w_n13_19# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1505 and_layer_0/a3b and_layer_0/and_1/in GND Gnd nfet w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1506 and_layer_0/and_1/in A3 VDD and_layer_0/w_n13_19# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1507 and_layer_0/and_1/in B0 and_layer_0/and_1/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1508 and_layer_0/a3b and_layer_0/and_1/in VDD and_layer_0/w_n13_19# pfet w=8 l=2
++  ad=40 pd=26 as=0 ps=0
+M1509 and_layer_0/and_1/a_n64_n23# A3 GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1510 VDD B0 and_layer_0/and_2/in and_layer_0/w_n7_n40# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1511 and_layer_0/a1b and_layer_0/and_2/in GND Gnd nfet w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1512 and_layer_0/and_2/in A1 VDD and_layer_0/w_n7_n40# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1513 and_layer_0/and_2/in B0 and_layer_0/and_2/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1514 and_layer_0/a1b and_layer_0/and_2/in VDD and_layer_0/w_n7_n40# pfet w=8 l=2
++  ad=40 pd=26 as=0 ps=0
+M1515 and_layer_0/and_2/a_n64_n23# A1 GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1516 VDD B0 and_layer_0/and_3/in and_layer_0/w_n7_n40# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1517 o0 and_layer_0/and_3/in GND Gnd nfet w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1518 and_layer_0/and_3/in A0 VDD and_layer_0/w_n7_n40# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1519 and_layer_0/and_3/in B0 and_layer_0/and_3/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1520 o0 and_layer_0/and_3/in VDD and_layer_0/w_n7_n40# pfet w=8 l=2
++  ad=40 pd=26 as=0 ps=0
+M1521 and_layer_0/and_3/a_n64_n23# A0 GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1522 VDD B1 and_layer_1/and_0/in and_layer_1/w_n13_19# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1523 and_layer_1/a2b and_layer_1/and_0/in GND Gnd nfet w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1524 and_layer_1/and_0/in A2 VDD and_layer_1/w_n13_19# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1525 and_layer_1/and_0/in B1 and_layer_1/and_0/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1526 and_layer_1/a2b and_layer_1/and_0/in VDD and_layer_1/w_n13_19# pfet w=8 l=2
++  ad=40 pd=26 as=0 ps=0
+M1527 and_layer_1/and_0/a_n64_n23# A2 GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1528 VDD B1 and_layer_1/and_1/in and_layer_1/w_n13_19# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1529 and_layer_1/a3b and_layer_1/and_1/in GND Gnd nfet w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1530 and_layer_1/and_1/in A3 VDD and_layer_1/w_n13_19# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1531 and_layer_1/and_1/in B1 and_layer_1/and_1/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1532 and_layer_1/a3b and_layer_1/and_1/in VDD and_layer_1/w_n13_19# pfet w=8 l=2
++  ad=40 pd=26 as=0 ps=0
+M1533 and_layer_1/and_1/a_n64_n23# A3 GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1534 VDD B1 and_layer_1/and_2/in and_layer_1/w_n7_n40# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1535 and_layer_1/a1b and_layer_1/and_2/in GND Gnd nfet w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1536 and_layer_1/and_2/in A1 VDD and_layer_1/w_n7_n40# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1537 and_layer_1/and_2/in B1 and_layer_1/and_2/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1538 and_layer_1/a1b and_layer_1/and_2/in VDD and_layer_1/w_n7_n40# pfet w=8 l=2
++  ad=40 pd=26 as=0 ps=0
+M1539 and_layer_1/and_2/a_n64_n23# A1 GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1540 VDD B1 and_layer_1/and_3/in and_layer_1/w_n7_n40# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1541 and_layer_1/a0b and_layer_1/and_3/in GND Gnd nfet w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1542 and_layer_1/and_3/in A0 VDD and_layer_1/w_n7_n40# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1543 and_layer_1/and_3/in B1 and_layer_1/and_3/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1544 and_layer_1/a0b and_layer_1/and_3/in VDD and_layer_1/w_n7_n40# pfet w=8 l=2
++  ad=40 pd=26 as=0 ps=0
+M1545 and_layer_1/and_3/a_n64_n23# A0 GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1546 VDD B2 and_layer_2/and_0/in and_layer_2/w_n13_19# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1547 no2 and_layer_2/and_0/in GND Gnd nfet w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1548 and_layer_2/and_0/in A2 VDD and_layer_2/w_n13_19# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1549 and_layer_2/and_0/in B2 and_layer_2/and_0/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1550 no2 and_layer_2/and_0/in VDD and_layer_2/w_n13_19# pfet w=8 l=2
++  ad=40 pd=26 as=0 ps=0
+M1551 and_layer_2/and_0/a_n64_n23# A2 GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1552 VDD B2 and_layer_2/and_1/in and_layer_2/w_n13_19# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1553 no1 and_layer_2/and_1/in GND Gnd nfet w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1554 and_layer_2/and_1/in A3 VDD and_layer_2/w_n13_19# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1555 and_layer_2/and_1/in B2 and_layer_2/and_1/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1556 no1 and_layer_2/and_1/in VDD and_layer_2/w_n13_19# pfet w=8 l=2
++  ad=40 pd=26 as=0 ps=0
+M1557 and_layer_2/and_1/a_n64_n23# A3 GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1558 VDD B2 and_layer_2/and_2/in and_layer_2/w_n7_n40# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1559 no4 and_layer_2/and_2/in GND Gnd nfet w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1560 and_layer_2/and_2/in A1 VDD and_layer_2/w_n7_n40# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1561 and_layer_2/and_2/in B2 and_layer_2/and_2/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1562 no4 and_layer_2/and_2/in VDD and_layer_2/w_n7_n40# pfet w=8 l=2
++  ad=40 pd=26 as=0 ps=0
+M1563 and_layer_2/and_2/a_n64_n23# A1 GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1564 VDD B2 and_layer_2/and_3/in and_layer_2/w_n7_n40# pfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1565 no3 and_layer_2/and_3/in GND Gnd nfet w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1566 and_layer_2/and_3/in A0 VDD and_layer_2/w_n7_n40# pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1567 and_layer_2/and_3/in B2 and_layer_2/and_3/a_n64_n23# Gnd nfet w=4 l=2
++  ad=20 pd=18 as=24 ps=20
+M1568 no3 and_layer_2/and_3/in VDD and_layer_2/w_n7_n40# pfet w=8 l=2
++  ad=40 pd=26 as=0 ps=0
+M1569 and_layer_2/and_3/a_n64_n23# A0 GND Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+.tran 0.1n 100n
+.control
+run
+plot  v(o0) v(o1)+2 v(o2)+4 v(o3)+6 v(o4)+8 v(o5)+10 v(o6)+12 v(o7)+14
+* plot v(no1) v(no2)+2 v(no3)+4 v(no4)+6
+
+.endc
+.end

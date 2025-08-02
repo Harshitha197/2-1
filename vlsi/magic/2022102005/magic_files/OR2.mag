@@ -1,0 +1,9 @@
+magic
+tech scmos
+timestamp 1700562273
+<< labels >>
+rlabel metal1 -9 -2 -8 0 1 D0
+rlabel metal1 5 -2 6 0 1 D1
+rlabel metal1 22 -9 28 -7 1 NORout
+rlabel metal1 57 -10 60 -7 7 ORout
+<< end >>

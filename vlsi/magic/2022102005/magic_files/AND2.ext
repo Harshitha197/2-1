@@ -1,0 +1,42 @@
+timestamp 1701545150
+version 8.3
+tech scmos
+style TSMC0.18um(tsmc18)from:t11b
+scale 1000 1 9
+resistclasses 6700 7500 929000 929000 1 7700 7700 80 80 80 70 70 40
+node "a_32_11#" 16 8.016 32 11 ndif 60 34 0 0 0 0 0 0 0 0 0 0 0 0 20 18 0 0 0 0 0 0 0 0 0 0
+node "GND" 47 331.987 16 11 ndif 95 58 0 0 0 0 0 0 0 0 0 0 0 0 436 226 0 0 0 0 0 0 0 0 0 0
+node "ANDout" 28 121.067 83 8 ndif 35 24 35 24 0 0 0 0 0 0 16 16 0 0 164 90 0 0 0 0 0 0 0 0 0 0
+node "NANDout" 148 401.795 32 40 pdif 40 26 60 34 0 0 0 0 0 0 150 102 0 0 368 192 0 0 0 0 0 0 0 0 0 0
+node "VDD" 85 222.68 16 40 pdif 0 0 135 84 0 0 0 0 0 0 0 0 0 0 504 260 0 0 0 0 0 0 0 0 0 0
+node "En1" 93 244.939 38 19 pc 0 0 0 0 0 0 0 0 0 0 192 104 0 0 24 20 0 0 0 0 0 0 0 0 0 0
+node "B3" 93 244.939 22 19 pc 0 0 0 0 0 0 0 0 0 0 192 104 0 0 24 20 0 0 0 0 0 0 0 0 0 0
+node "w_68_30#" 1905 694.04 68 30 nw 0 0 0 0 691 112 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_0_33#" 3031 1183.18 0 33 nw 0 0 0 0 1178 162 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+cap "a_32_11#" "En1" 54.984
+cap "NANDout" "VDD" 23.5646
+cap "w_68_30#" "VDD" 56.6796
+cap "ANDout" "VDD" 57.7332
+cap "B3" "GND" 54.984
+cap "NANDout" "GND" 54.4931
+cap "En1" "w_0_33#" 107.02
+cap "ANDout" "GND" 98.9712
+cap "w_0_33#" "B3" 107.02
+cap "NANDout" "w_0_33#" 26.8812
+cap "En1" "B3" 15.108
+cap "En1" "NANDout" 154.39
+cap "NANDout" "B3" 154.39
+cap "a_32_11#" "GND" 23.5646
+cap "w_68_30#" "NANDout" 85.07
+cap "ANDout" "NANDout" 40.4417
+cap "VDD" "w_0_33#" 96.8484
+cap "w_68_30#" "ANDout" 30.6276
+fet nfet 80 8 81 9 21 20 "Gnd!" "NANDout" 6 0 "GND" 7 0 "ANDout" 7 0
+fet nfet 44 11 45 12 20 18 "Gnd!" "En1" 8 0 "a_32_11#" 5 0 "NANDout" 5 0
+fet nfet 28 11 29 12 20 18 "Gnd!" "B3" 8 0 "GND" 5 0 "a_32_11#" 5 0
+fet pfet 80 36 81 37 21 20 "w_68_30#" "NANDout" 6 0 "VDD" 7 0 "ANDout" 7 0
+fet pfet 44 40 45 41 20 18 "w_0_33#" "En1" 8 0 "NANDout" 5 0 "VDD" 5 0
+fet pfet 28 40 29 41 20 18 "w_0_33#" "B3" 8 0 "VDD" 5 0 "NANDout" 5 0
+subcap "ANDout" -57.7636
+subcap "NANDout" -13.0704
+subcap "w_68_30#" -263.153

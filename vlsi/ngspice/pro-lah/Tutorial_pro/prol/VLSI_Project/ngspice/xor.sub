@@ -1,0 +1,7 @@
+* .include nand.sub
+.subckt xor A B out in gnd
+    x1 A B C in gnd nand
+    x2 A C D in gnd nand
+    x3 B C E in gnd nand
+    x4 D E out in gnd nand
+.ends xor

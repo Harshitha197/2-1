@@ -1,0 +1,3476 @@
+* SPICE3 file created from ALU.ext - technology: scmos
+
+.include TSMC_180nm.txt
+
+.param SUPPLY = 1.8
+.param LAMBDA = 0.18u 
+.param wn1 = {10*LAMBDA}
+.param ln1 = {2*LAMBDA}
+.param wp1 = wn1
+.param lp1 = {LAMBDA}
+.global GND
+
+Vdd VDD GND 'SUPPLY' 
+
+V_S0 S0 GND PULSE(0 1.8 100ns 100ps 100ps 100ns 200ns)
+V_S1 S1 GND PULSE(0 1.8 200ns 100ps 100ps 200ns 400ns)
+
+V_A0 A0 GND PULSE(0 1.8 0ns 100ps 100ps 400ns 400ns)
+V_A1 A1 GND PULSE(0 1.8 0ns 100ps 100ps 400ns 400ns)
+V_A2 A2 GND PULSE(0 1.8 0ns 100ps 100ps 400ns 400ns)
+V_A3 A3 GND PULSE(1.8 0 0ns 100ps 100ps 400ns 400ns)
+
+V_B0 B0 GND PULSE(1.8 0 0ns 100ps 100ps 400ns 400ns)
+V_B1 B1 GND PULSE(0 1.8 0ns 100ps 100ps 400ns 400ns)
+V_B2 B2 GND PULSE(0 1.8 0ns 100ps 100ps 400ns 400ns)
+V_B3 B3 GND PULSE(0 1.8 0ns 100ps 100ps 400ns 400ns)
+
+.option scale=0.09u
+
+M1000 D2 Decoder_0/nandout2 VDD Decoder_0/VDD CMOSP w=4 l=2
++  ad=24 pd=20 as=7726 ps=6048
+M1001 Decoder_0/nandout3 S0 VDD Decoder_0/VDD CMOSP w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1002 Decoder_0/ns1 S1 GND GND CMOSN w=4 l=2
++  ad=20 pd=18 as=5518 ps=4440
+M1003 Decoder_0/nandout1 Decoder_0/ns1 Decoder_0/a_33_n14# GND CMOSN w=4 l=2
++  ad=24 pd=20 as=32 ps=24
+M1004 Decoder_0/nandout1 S0 VDD Decoder_0/VDD CMOSP w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1005 Decoder_0/nandout3 S1 Decoder_0/a_n59_n14# GND CMOSN w=4 l=2
++  ad=24 pd=20 as=32 ps=24
+M1006 Decoder_0/nandout0 Decoder_0/ns0 VDD Decoder_0/VDD CMOSP w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1007 VDD S1 Decoder_0/nandout2 Decoder_0/VDD CMOSP w=4 l=2
++  ad=0 pd=0 as=32 ps=24
+M1008 D0 Decoder_0/nandout0 VDD Decoder_0/VDD CMOSP w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1009 D3 Decoder_0/nandout3 GND GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1010 Decoder_0/ns0 S0 GND GND CMOSN w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1011 Decoder_0/a_n13_n14# Decoder_0/ns0 GND GND CMOSN w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1012 VDD Decoder_0/ns1 Decoder_0/nandout1 Decoder_0/VDD CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1013 VDD Decoder_0/ns1 Decoder_0/nandout0 Decoder_0/VDD CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1014 Decoder_0/nandout0 Decoder_0/ns1 Decoder_0/a_79_n14# GND CMOSN w=4 l=2
++  ad=24 pd=20 as=32 ps=24
+M1015 D0 Decoder_0/nandout0 GND GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1016 Decoder_0/a_33_n14# S0 GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1017 Decoder_0/nandout2 Decoder_0/ns0 VDD Decoder_0/VDD CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1018 Decoder_0/nandout2 S1 Decoder_0/a_n13_n14# GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1019 D2 Decoder_0/nandout2 GND GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1020 Decoder_0/ns1 S1 VDD Decoder_0/w_32_70# CMOSP w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1021 D1 Decoder_0/nandout1 VDD Decoder_0/VDD CMOSP w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1022 D3 Decoder_0/nandout3 VDD Decoder_0/VDD CMOSP w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1023 Decoder_0/a_79_n14# Decoder_0/ns0 GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1024 D1 Decoder_0/nandout1 GND GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1025 VDD S1 Decoder_0/nandout3 Decoder_0/VDD CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1026 Decoder_0/ns0 S0 VDD Decoder_0/w_n8_70# CMOSP w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1027 Decoder_0/a_n59_n14# S0 GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1028 EnComparator_0/OR4_0/a_n13_10# EnComparator_0/g1 EnComparator_0/OR4_0/a_n27_10# EnComparator_0/OR4_0/w_n43_2# CMOSP w=4 l=2
++  ad=48 pd=32 as=48 ps=32
+M1029 EnComparator_0/OR4_0/norout EnComparator_0/g2 GND GND CMOSN w=4 l=2
++  ad=96 pd=64 as=0 ps=0
+M1030 EnComparator_0/OR4_0/norout EnComparator_0/g0 GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1031 EnComparator_0/OR4_0/a_1_10# EnComparator_0/g2 EnComparator_0/OR4_0/a_n13_10# EnComparator_0/OR4_0/w_n43_2# CMOSP w=4 l=2
++  ad=48 pd=32 as=0 ps=0
+M1032 EnComparator_0/OR4_0/norout EnComparator_0/g3 EnComparator_0/OR4_0/a_1_10# EnComparator_0/OR4_0/w_n43_2# CMOSP w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1033 EnComparator_0/OR4_0/a_n27_10# EnComparator_0/g0 VDD EnComparator_0/OR4_0/w_n43_2# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1034 GND EnComparator_0/g1 EnComparator_0/OR4_0/norout GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1035 X3 EnComparator_0/OR4_0/norout VDD EnComparator_0/OR4_0/w_35_2# CMOSP w=6 l=3
++  ad=30 pd=22 as=0 ps=0
+M1036 GND EnComparator_0/g3 EnComparator_0/OR4_0/norout GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1037 X3 EnComparator_0/OR4_0/norout GND GND CMOSN w=6 l=3
++  ad=30 pd=22 as=0 ps=0
+M1038 EnComparator_0/na1 EnComparator_0/Ae1 GND GND CMOSN w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1039 EnComparator_0/na1 EnComparator_0/Ae1 VDD EnComparator_0/NOT_5/w_n12_11# CMOSP w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1040 EnComparator_0/AND3_0/nandout EnComparator_0/nba1 VDD EnComparator_0/AND3_0/w_n29_2# CMOSP w=4 l=2
++  ad=80 pd=56 as=0 ps=0
+M1041 EnComparator_0/AND3_0/a_1_n20# EnComparator_0/eq3 EnComparator_0/AND3_0/a_n13_n20# GND CMOSN w=4 l=2
++  ad=48 pd=32 as=48 ps=32
+M1042 VDD EnComparator_0/eq3 EnComparator_0/AND3_0/nandout EnComparator_0/AND3_0/w_n29_2# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1043 EnComparator_0/AND3_0/nandout EnComparator_0/eq2 VDD EnComparator_0/AND3_0/w_n29_2# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1044 EnComparator_0/AND3_0/a_n13_n20# EnComparator_0/nba1 GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1045 EnComparator_0/g1 EnComparator_0/AND3_0/nandout VDD EnComparator_0/AND3_0/w_35_2# CMOSP w=4 l=3
++  ad=20 pd=18 as=0 ps=0
+M1046 EnComparator_0/AND3_0/nandout EnComparator_0/eq2 EnComparator_0/AND3_0/a_1_n20# GND CMOSN w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1047 EnComparator_0/g1 EnComparator_0/AND3_0/nandout GND GND CMOSN w=4 l=3
++  ad=20 pd=18 as=0 ps=0
+M1048 EnComparator_0/OR4_1/a_n13_10# EnComparator_0/l1 EnComparator_0/OR4_1/a_n27_10# EnComparator_0/OR4_1/w_n43_2# CMOSP w=4 l=2
++  ad=48 pd=32 as=48 ps=32
+M1049 EnComparator_0/OR4_1/norout EnComparator_0/l2 GND GND CMOSN w=4 l=2
++  ad=96 pd=64 as=0 ps=0
+M1050 EnComparator_0/OR4_1/norout EnComparator_0/l0 GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1051 EnComparator_0/OR4_1/a_1_10# EnComparator_0/l2 EnComparator_0/OR4_1/a_n13_10# EnComparator_0/OR4_1/w_n43_2# CMOSP w=4 l=2
++  ad=48 pd=32 as=0 ps=0
+M1052 EnComparator_0/OR4_1/norout EnComparator_0/l3 EnComparator_0/OR4_1/a_1_10# EnComparator_0/OR4_1/w_n43_2# CMOSP w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1053 EnComparator_0/OR4_1/a_n27_10# EnComparator_0/l0 VDD EnComparator_0/OR4_1/w_n43_2# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1054 GND EnComparator_0/l1 EnComparator_0/OR4_1/norout GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1055 X1 EnComparator_0/OR4_1/norout VDD EnComparator_0/OR4_1/w_35_2# CMOSP w=6 l=3
++  ad=30 pd=22 as=0 ps=0
+M1056 GND EnComparator_0/l3 EnComparator_0/OR4_1/norout GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1057 X1 EnComparator_0/OR4_1/norout GND GND CMOSN w=6 l=3
++  ad=30 pd=22 as=0 ps=0
+M1058 EnComparator_0/na2 EnComparator_0/Ae2 GND GND CMOSN w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1059 EnComparator_0/na2 EnComparator_0/Ae2 VDD EnComparator_0/NOT_6/w_n12_11# CMOSP w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1060 EnComparator_0/AND3_1/nandout EnComparator_0/nab1 VDD EnComparator_0/AND3_1/w_n29_2# CMOSP w=4 l=2
++  ad=80 pd=56 as=0 ps=0
+M1061 EnComparator_0/AND3_1/a_1_n20# EnComparator_0/eq3 EnComparator_0/AND3_1/a_n13_n20# GND CMOSN w=4 l=2
++  ad=48 pd=32 as=48 ps=32
+M1062 VDD EnComparator_0/eq3 EnComparator_0/AND3_1/nandout EnComparator_0/AND3_1/w_n29_2# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1063 EnComparator_0/AND3_1/nandout EnComparator_0/eq2 VDD EnComparator_0/AND3_1/w_n29_2# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1064 EnComparator_0/AND3_1/a_n13_n20# EnComparator_0/nab1 GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1065 EnComparator_0/l1 EnComparator_0/AND3_1/nandout VDD EnComparator_0/AND3_1/w_35_2# CMOSP w=4 l=3
++  ad=20 pd=18 as=0 ps=0
+M1066 EnComparator_0/AND3_1/nandout EnComparator_0/eq2 EnComparator_0/AND3_1/a_1_n20# GND CMOSN w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1067 EnComparator_0/l1 EnComparator_0/AND3_1/nandout GND GND CMOSN w=4 l=3
++  ad=20 pd=18 as=0 ps=0
+M1068 EnComparator_0/na3 EnComparator_0/Ae3 GND GND CMOSN w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1069 EnComparator_0/na3 EnComparator_0/Ae3 VDD EnComparator_0/NOT_7/w_n12_11# CMOSP w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1070 EnComparator_0/nba0 EnComparator_0/AND_0/nandout VDD EnComparator_0/AND_0/w_n23_1# CMOSP w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1071 VDD EnComparator_0/nb0 EnComparator_0/AND_0/nandout EnComparator_0/AND_0/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=32 ps=24
+M1072 EnComparator_0/AND_0/a_n13_n14# EnComparator_0/Ae0 GND GND CMOSN w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1073 EnComparator_0/AND_0/nandout EnComparator_0/Ae0 VDD EnComparator_0/AND_0/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1074 EnComparator_0/AND_0/nandout EnComparator_0/nb0 EnComparator_0/AND_0/a_n13_n14# GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1075 EnComparator_0/nba0 EnComparator_0/AND_0/nandout GND GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1076 EnComparator_0/nba1 EnComparator_0/AND_1/nandout VDD EnComparator_0/AND_1/w_n23_1# CMOSP w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1077 VDD EnComparator_0/nb1 EnComparator_0/AND_1/nandout EnComparator_0/AND_1/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=32 ps=24
+M1078 EnComparator_0/AND_1/a_n13_n14# EnComparator_0/Ae1 GND GND CMOSN w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1079 EnComparator_0/AND_1/nandout EnComparator_0/Ae1 VDD EnComparator_0/AND_1/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1080 EnComparator_0/AND_1/nandout EnComparator_0/nb1 EnComparator_0/AND_1/a_n13_n14# GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1081 EnComparator_0/nba1 EnComparator_0/AND_1/nandout GND GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1082 EnComparator_0/nba2 EnComparator_0/AND_2/nandout VDD EnComparator_0/AND_2/w_n23_1# CMOSP w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1083 VDD EnComparator_0/nb2 EnComparator_0/AND_2/nandout EnComparator_0/AND_2/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=32 ps=24
+M1084 EnComparator_0/AND_2/a_n13_n14# EnComparator_0/Ae2 GND GND CMOSN w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1085 EnComparator_0/AND_2/nandout EnComparator_0/Ae2 VDD EnComparator_0/AND_2/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1086 EnComparator_0/AND_2/nandout EnComparator_0/nb2 EnComparator_0/AND_2/a_n13_n14# GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1087 EnComparator_0/nba2 EnComparator_0/AND_2/nandout GND GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1088 EnComparator_0/g3 EnComparator_0/AND_3/nandout VDD EnComparator_0/AND_3/w_n23_1# CMOSP w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1089 VDD EnComparator_0/nb3 EnComparator_0/AND_3/nandout EnComparator_0/AND_3/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=32 ps=24
+M1090 EnComparator_0/AND_3/a_n13_n14# EnComparator_0/Ae3 GND GND CMOSN w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1091 EnComparator_0/AND_3/nandout EnComparator_0/Ae3 VDD EnComparator_0/AND_3/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1092 EnComparator_0/AND_3/nandout EnComparator_0/nb3 EnComparator_0/AND_3/a_n13_n14# GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1093 EnComparator_0/g3 EnComparator_0/AND_3/nandout GND GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1094 EnComparator_0/nab0 EnComparator_0/AND_4/nandout VDD EnComparator_0/AND_4/w_n23_1# CMOSP w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1095 VDD EnComparator_0/na0 EnComparator_0/AND_4/nandout EnComparator_0/AND_4/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=32 ps=24
+M1096 EnComparator_0/AND_4/a_n13_n14# EnComparator_0/Be0 GND GND CMOSN w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1097 EnComparator_0/AND_4/nandout EnComparator_0/Be0 VDD EnComparator_0/AND_4/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1098 EnComparator_0/AND_4/nandout EnComparator_0/na0 EnComparator_0/AND_4/a_n13_n14# GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1099 EnComparator_0/nab0 EnComparator_0/AND_4/nandout GND GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1100 EnComparator_0/nab1 EnComparator_0/AND_5/nandout VDD EnComparator_0/AND_5/w_n23_1# CMOSP w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1101 VDD EnComparator_0/na1 EnComparator_0/AND_5/nandout EnComparator_0/AND_5/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=32 ps=24
+M1102 EnComparator_0/AND_5/a_n13_n14# EnComparator_0/Be1 GND GND CMOSN w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1103 EnComparator_0/AND_5/nandout EnComparator_0/Be1 VDD EnComparator_0/AND_5/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1104 EnComparator_0/AND_5/nandout EnComparator_0/na1 EnComparator_0/AND_5/a_n13_n14# GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1105 EnComparator_0/nab1 EnComparator_0/AND_5/nandout GND GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1106 EnComparator_0/nab2 EnComparator_0/AND_6/nandout VDD EnComparator_0/AND_6/w_n23_1# CMOSP w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1107 VDD EnComparator_0/na2 EnComparator_0/AND_6/nandout EnComparator_0/AND_6/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=32 ps=24
+M1108 EnComparator_0/AND_6/a_n13_n14# EnComparator_0/Be2 GND GND CMOSN w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1109 EnComparator_0/AND_6/nandout EnComparator_0/Be2 VDD EnComparator_0/AND_6/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1110 EnComparator_0/AND_6/nandout EnComparator_0/na2 EnComparator_0/AND_6/a_n13_n14# GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1111 EnComparator_0/nab2 EnComparator_0/AND_6/nandout GND GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1112 EnComparator_0/l3 EnComparator_0/AND_7/nandout VDD EnComparator_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1113 VDD EnComparator_0/na3 EnComparator_0/AND_7/nandout EnComparator_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=32 ps=24
+M1114 EnComparator_0/AND_7/a_n13_n14# EnComparator_0/Be3 GND GND CMOSN w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1115 EnComparator_0/AND_7/nandout EnComparator_0/Be3 VDD EnComparator_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1116 EnComparator_0/AND_7/nandout EnComparator_0/na3 EnComparator_0/AND_7/a_n13_n14# GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1117 EnComparator_0/l3 EnComparator_0/AND_7/nandout GND GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1118 EnComparator_0/g2 EnComparator_0/AND_8/nandout VDD EnComparator_0/AND_8/w_n23_1# CMOSP w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1119 VDD EnComparator_0/eq3 EnComparator_0/AND_8/nandout EnComparator_0/AND_8/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=32 ps=24
+M1120 EnComparator_0/AND_8/a_n13_n14# EnComparator_0/nba2 GND GND CMOSN w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1121 EnComparator_0/AND_8/nandout EnComparator_0/nba2 VDD EnComparator_0/AND_8/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1122 EnComparator_0/AND_8/nandout EnComparator_0/eq3 EnComparator_0/AND_8/a_n13_n14# GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1123 EnComparator_0/g2 EnComparator_0/AND_8/nandout GND GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1124 EnComparator_0/l2 EnComparator_0/AND_9/nandout VDD EnComparator_0/AND_9/w_n23_1# CMOSP w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1125 VDD EnComparator_0/eq3 EnComparator_0/AND_9/nandout EnComparator_0/AND_9/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=32 ps=24
+M1126 EnComparator_0/AND_9/a_n13_n14# EnComparator_0/nab2 GND GND CMOSN w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1127 EnComparator_0/AND_9/nandout EnComparator_0/nab2 VDD EnComparator_0/AND_9/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1128 EnComparator_0/AND_9/nandout EnComparator_0/eq3 EnComparator_0/AND_9/a_n13_n14# GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1129 EnComparator_0/l2 EnComparator_0/AND_9/nandout GND GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1130 VDD EnComparator_0/eq3 EnComparator_0/AND4_0/nandout EnComparator_0/AND4_0/w_n43_2# CMOSP w=4 l=2
++  ad=0 pd=0 as=96 ps=64
+M1131 EnComparator_0/AND4_0/a_1_n20# EnComparator_0/eq2 EnComparator_0/AND4_0/a_n13_n20# GND CMOSN w=4 l=2
++  ad=48 pd=32 as=48 ps=32
+M1132 EnComparator_0/AND4_0/a_n27_n20# EnComparator_0/nba0 GND GND CMOSN w=4 l=2
++  ad=48 pd=32 as=0 ps=0
+M1133 EnComparator_0/AND4_0/nandout EnComparator_0/eq2 VDD EnComparator_0/AND4_0/w_n43_2# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1134 VDD EnComparator_0/eq1 EnComparator_0/AND4_0/nandout EnComparator_0/AND4_0/w_n43_2# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1135 EnComparator_0/AND4_0/nandout EnComparator_0/nba0 VDD EnComparator_0/AND4_0/w_n43_2# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1136 EnComparator_0/AND4_0/a_n13_n20# EnComparator_0/eq3 EnComparator_0/AND4_0/a_n27_n20# GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1137 EnComparator_0/g0 EnComparator_0/AND4_0/nandout VDD EnComparator_0/AND4_0/w_35_2# CMOSP w=4 l=3
++  ad=20 pd=18 as=0 ps=0
+M1138 EnComparator_0/AND4_0/nandout EnComparator_0/eq1 EnComparator_0/AND4_0/a_1_n20# GND CMOSN w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1139 EnComparator_0/g0 EnComparator_0/AND4_0/nandout GND GND CMOSN w=4 l=3
++  ad=20 pd=18 as=0 ps=0
+M1140 VDD EnComparator_0/eq1 EnComparator_0/AND4_1/nandout EnComparator_0/AND4_1/w_n43_2# CMOSP w=4 l=2
++  ad=0 pd=0 as=96 ps=64
+M1141 EnComparator_0/AND4_1/a_1_n20# EnComparator_0/eq2 EnComparator_0/AND4_1/a_n13_n20# GND CMOSN w=4 l=2
++  ad=48 pd=32 as=48 ps=32
+M1142 EnComparator_0/AND4_1/a_n27_n20# EnComparator_0/eq0 GND GND CMOSN w=4 l=2
++  ad=48 pd=32 as=0 ps=0
+M1143 EnComparator_0/AND4_1/nandout EnComparator_0/eq2 VDD EnComparator_0/AND4_1/w_n43_2# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1144 VDD EnComparator_0/eq3 EnComparator_0/AND4_1/nandout EnComparator_0/AND4_1/w_n43_2# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1145 EnComparator_0/AND4_1/nandout EnComparator_0/eq0 VDD EnComparator_0/AND4_1/w_n43_2# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1146 EnComparator_0/AND4_1/a_n13_n20# EnComparator_0/eq1 EnComparator_0/AND4_1/a_n27_n20# GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1147 X2 EnComparator_0/AND4_1/nandout VDD EnComparator_0/AND4_1/w_35_2# CMOSP w=4 l=3
++  ad=20 pd=18 as=0 ps=0
+M1148 EnComparator_0/AND4_1/nandout EnComparator_0/eq3 EnComparator_0/AND4_1/a_1_n20# GND CMOSN w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1149 X2 EnComparator_0/AND4_1/nandout GND GND CMOSN w=4 l=3
++  ad=20 pd=18 as=0 ps=0
+M1150 VDD EnComparator_0/eq3 EnComparator_0/AND4_2/nandout EnComparator_0/AND4_2/w_n43_2# CMOSP w=4 l=2
++  ad=0 pd=0 as=96 ps=64
+M1151 EnComparator_0/AND4_2/a_1_n20# EnComparator_0/eq2 EnComparator_0/AND4_2/a_n13_n20# GND CMOSN w=4 l=2
++  ad=48 pd=32 as=48 ps=32
+M1152 EnComparator_0/AND4_2/a_n27_n20# EnComparator_0/nab0 GND GND CMOSN w=4 l=2
++  ad=48 pd=32 as=0 ps=0
+M1153 EnComparator_0/AND4_2/nandout EnComparator_0/eq2 VDD EnComparator_0/AND4_2/w_n43_2# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1154 VDD EnComparator_0/eq1 EnComparator_0/AND4_2/nandout EnComparator_0/AND4_2/w_n43_2# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1155 EnComparator_0/AND4_2/nandout EnComparator_0/nab0 VDD EnComparator_0/AND4_2/w_n43_2# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1156 EnComparator_0/AND4_2/a_n13_n20# EnComparator_0/eq3 EnComparator_0/AND4_2/a_n27_n20# GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1157 EnComparator_0/l0 EnComparator_0/AND4_2/nandout VDD EnComparator_0/AND4_2/w_35_2# CMOSP w=4 l=3
++  ad=20 pd=18 as=0 ps=0
+M1158 EnComparator_0/AND4_2/nandout EnComparator_0/eq1 EnComparator_0/AND4_2/a_1_n20# GND CMOSN w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1159 EnComparator_0/l0 EnComparator_0/AND4_2/nandout GND GND CMOSN w=4 l=3
++  ad=20 pd=18 as=0 ps=0
+M1160 EnComparator_0/Ae3 EnComparator_0/Enable_0/AND_0/nandout VDD EnComparator_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1161 VDD D2 EnComparator_0/Enable_0/AND_0/nandout EnComparator_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=32 ps=24
+M1162 EnComparator_0/Enable_0/AND_0/a_n13_n14# A3 GND GND CMOSN w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1163 EnComparator_0/Enable_0/AND_0/nandout A3 VDD EnComparator_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1164 EnComparator_0/Enable_0/AND_0/nandout D2 EnComparator_0/Enable_0/AND_0/a_n13_n14# GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1165 EnComparator_0/Ae3 EnComparator_0/Enable_0/AND_0/nandout GND GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1166 EnComparator_0/Ae2 EnComparator_0/Enable_0/AND_1/nandout VDD EnComparator_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1167 VDD D2 EnComparator_0/Enable_0/AND_1/nandout EnComparator_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=32 ps=24
+M1168 EnComparator_0/Enable_0/AND_1/a_n13_n14# A2 GND GND CMOSN w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1169 EnComparator_0/Enable_0/AND_1/nandout A2 VDD EnComparator_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1170 EnComparator_0/Enable_0/AND_1/nandout D2 EnComparator_0/Enable_0/AND_1/a_n13_n14# GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1171 EnComparator_0/Ae2 EnComparator_0/Enable_0/AND_1/nandout GND GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1172 EnComparator_0/Ae1 EnComparator_0/Enable_0/AND_2/nandout VDD EnComparator_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1173 VDD D2 EnComparator_0/Enable_0/AND_2/nandout EnComparator_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=32 ps=24
+M1174 EnComparator_0/Enable_0/AND_2/a_n13_n14# A1 GND GND CMOSN w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1175 EnComparator_0/Enable_0/AND_2/nandout A1 VDD EnComparator_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1176 EnComparator_0/Enable_0/AND_2/nandout D2 EnComparator_0/Enable_0/AND_2/a_n13_n14# GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1177 EnComparator_0/Ae1 EnComparator_0/Enable_0/AND_2/nandout GND GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1178 EnComparator_0/Ae0 EnComparator_0/Enable_0/AND_3/nandout VDD EnComparator_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1179 VDD D2 EnComparator_0/Enable_0/AND_3/nandout EnComparator_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=32 ps=24
+M1180 EnComparator_0/Enable_0/AND_3/a_n13_n14# A0 GND GND CMOSN w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1181 EnComparator_0/Enable_0/AND_3/nandout A0 VDD EnComparator_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1182 EnComparator_0/Enable_0/AND_3/nandout D2 EnComparator_0/Enable_0/AND_3/a_n13_n14# GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1183 EnComparator_0/Ae0 EnComparator_0/Enable_0/AND_3/nandout GND GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1184 EnComparator_0/Be2 EnComparator_0/Enable_0/AND_5/nandout VDD EnComparator_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1185 VDD D2 EnComparator_0/Enable_0/AND_5/nandout EnComparator_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=32 ps=24
+M1186 EnComparator_0/Enable_0/AND_5/a_n13_n14# B2 GND GND CMOSN w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1187 EnComparator_0/Enable_0/AND_5/nandout B2 VDD EnComparator_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1188 EnComparator_0/Enable_0/AND_5/nandout D2 EnComparator_0/Enable_0/AND_5/a_n13_n14# GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1189 EnComparator_0/Be2 EnComparator_0/Enable_0/AND_5/nandout GND GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1190 EnComparator_0/Be3 EnComparator_0/Enable_0/AND_4/nandout VDD EnComparator_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1191 VDD D2 EnComparator_0/Enable_0/AND_4/nandout EnComparator_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=32 ps=24
+M1192 EnComparator_0/Enable_0/AND_4/a_n13_n14# B3 GND GND CMOSN w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1193 EnComparator_0/Enable_0/AND_4/nandout B3 VDD EnComparator_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1194 EnComparator_0/Enable_0/AND_4/nandout D2 EnComparator_0/Enable_0/AND_4/a_n13_n14# GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1195 EnComparator_0/Be3 EnComparator_0/Enable_0/AND_4/nandout GND GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1196 EnComparator_0/Be1 EnComparator_0/Enable_0/AND_6/nandout VDD EnComparator_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1197 VDD D2 EnComparator_0/Enable_0/AND_6/nandout EnComparator_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=32 ps=24
+M1198 EnComparator_0/Enable_0/AND_6/a_n13_n14# B1 GND GND CMOSN w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1199 EnComparator_0/Enable_0/AND_6/nandout B1 VDD EnComparator_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1200 EnComparator_0/Enable_0/AND_6/nandout D2 EnComparator_0/Enable_0/AND_6/a_n13_n14# GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1201 EnComparator_0/Be1 EnComparator_0/Enable_0/AND_6/nandout GND GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1202 EnComparator_0/Be0 EnComparator_0/Enable_0/AND_7/nandout VDD EnComparator_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1203 VDD D2 EnComparator_0/Enable_0/AND_7/nandout EnComparator_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=32 ps=24
+M1204 EnComparator_0/Enable_0/AND_7/a_n13_n14# B0 GND GND CMOSN w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1205 EnComparator_0/Enable_0/AND_7/nandout B0 VDD EnComparator_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1206 EnComparator_0/Enable_0/AND_7/nandout D2 EnComparator_0/Enable_0/AND_7/a_n13_n14# GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1207 EnComparator_0/Be0 EnComparator_0/Enable_0/AND_7/nandout GND GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1208 EnComparator_0/XNOR_0/xorout EnComparator_0/XNOR_0/2 VDD EnComparator_0/XNOR_0/w_32_n14# CMOSP w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1209 EnComparator_0/XNOR_0/2 EnComparator_0/Ae0 EnComparator_0/XNOR_0/a_n5_n13# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1210 EnComparator_0/XNOR_0/xorout EnComparator_0/XNOR_0/3 EnComparator_0/XNOR_0/a_47_n33# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1211 EnComparator_0/eq0 EnComparator_0/XNOR_0/xorout VDD EnComparator_0/XNOR_0/w_78_n14# CMOSP w=4 l=2
++  ad=28 pd=22 as=0 ps=0
+M1212 VDD EnComparator_0/XNOR_0/3 EnComparator_0/XNOR_0/xorout EnComparator_0/XNOR_0/w_32_n14# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1213 EnComparator_0/XNOR_0/a_n5_n29# EnComparator_0/XNOR_0/1 GND GND CMOSN w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1214 VDD EnComparator_0/Be0 EnComparator_0/XNOR_0/3 EnComparator_0/XNOR_0/w_n20_n60# CMOSP w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1215 EnComparator_0/XNOR_0/2 EnComparator_0/XNOR_0/1 VDD EnComparator_0/XNOR_0/w_n20_6# CMOSP w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1216 EnComparator_0/XNOR_0/a_n5_n13# EnComparator_0/XNOR_0/1 GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1217 EnComparator_0/eq0 EnComparator_0/XNOR_0/xorout GND GND CMOSN w=4 l=2
++  ad=28 pd=22 as=0 ps=0
+M1218 EnComparator_0/XNOR_0/3 EnComparator_0/XNOR_0/1 VDD EnComparator_0/XNOR_0/w_n20_n60# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1219 VDD EnComparator_0/Ae0 EnComparator_0/XNOR_0/2 EnComparator_0/XNOR_0/w_n20_6# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1220 EnComparator_0/XNOR_0/1 EnComparator_0/Be0 EnComparator_0/XNOR_0/a_n57_n33# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1221 VDD EnComparator_0/Be0 EnComparator_0/XNOR_0/1 EnComparator_0/XNOR_0/w_n72_n14# CMOSP w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1222 EnComparator_0/XNOR_0/1 EnComparator_0/Ae0 VDD EnComparator_0/XNOR_0/w_n72_n14# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1223 EnComparator_0/XNOR_0/a_n57_n33# EnComparator_0/Ae0 GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1224 EnComparator_0/XNOR_0/a_47_n33# EnComparator_0/XNOR_0/2 GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1225 EnComparator_0/XNOR_0/3 EnComparator_0/Be0 EnComparator_0/XNOR_0/a_n5_n29# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=0 ps=0
+M1226 EnComparator_0/XNOR_1/xorout EnComparator_0/XNOR_1/2 VDD EnComparator_0/XNOR_1/w_32_n14# CMOSP w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1227 EnComparator_0/XNOR_1/2 EnComparator_0/Ae1 EnComparator_0/XNOR_1/a_n5_n13# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1228 EnComparator_0/XNOR_1/xorout EnComparator_0/XNOR_1/3 EnComparator_0/XNOR_1/a_47_n33# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1229 EnComparator_0/eq1 EnComparator_0/XNOR_1/xorout VDD EnComparator_0/XNOR_1/w_78_n14# CMOSP w=4 l=2
++  ad=28 pd=22 as=0 ps=0
+M1230 VDD EnComparator_0/XNOR_1/3 EnComparator_0/XNOR_1/xorout EnComparator_0/XNOR_1/w_32_n14# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1231 EnComparator_0/XNOR_1/a_n5_n29# EnComparator_0/XNOR_1/1 GND GND CMOSN w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1232 VDD EnComparator_0/Be1 EnComparator_0/XNOR_1/3 EnComparator_0/XNOR_1/w_n20_n60# CMOSP w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1233 EnComparator_0/XNOR_1/2 EnComparator_0/XNOR_1/1 VDD EnComparator_0/XNOR_1/w_n20_6# CMOSP w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1234 EnComparator_0/XNOR_1/a_n5_n13# EnComparator_0/XNOR_1/1 GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1235 EnComparator_0/eq1 EnComparator_0/XNOR_1/xorout GND GND CMOSN w=4 l=2
++  ad=28 pd=22 as=0 ps=0
+M1236 EnComparator_0/XNOR_1/3 EnComparator_0/XNOR_1/1 VDD EnComparator_0/XNOR_1/w_n20_n60# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1237 VDD EnComparator_0/Ae1 EnComparator_0/XNOR_1/2 EnComparator_0/XNOR_1/w_n20_6# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1238 EnComparator_0/XNOR_1/1 EnComparator_0/Be1 EnComparator_0/XNOR_1/a_n57_n33# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1239 VDD EnComparator_0/Be1 EnComparator_0/XNOR_1/1 EnComparator_0/XNOR_1/w_n72_n14# CMOSP w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1240 EnComparator_0/XNOR_1/1 EnComparator_0/Ae1 VDD EnComparator_0/XNOR_1/w_n72_n14# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1241 EnComparator_0/XNOR_1/a_n57_n33# EnComparator_0/Ae1 GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1242 EnComparator_0/XNOR_1/a_47_n33# EnComparator_0/XNOR_1/2 GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1243 EnComparator_0/XNOR_1/3 EnComparator_0/Be1 EnComparator_0/XNOR_1/a_n5_n29# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=0 ps=0
+M1244 EnComparator_0/XNOR_2/xorout EnComparator_0/XNOR_2/2 VDD EnComparator_0/XNOR_2/w_32_n14# CMOSP w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1245 EnComparator_0/XNOR_2/2 EnComparator_0/Ae2 EnComparator_0/XNOR_2/a_n5_n13# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1246 EnComparator_0/XNOR_2/xorout EnComparator_0/XNOR_2/3 EnComparator_0/XNOR_2/a_47_n33# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1247 EnComparator_0/eq2 EnComparator_0/XNOR_2/xorout VDD EnComparator_0/XNOR_2/w_78_n14# CMOSP w=4 l=2
++  ad=28 pd=22 as=0 ps=0
+M1248 VDD EnComparator_0/XNOR_2/3 EnComparator_0/XNOR_2/xorout EnComparator_0/XNOR_2/w_32_n14# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1249 EnComparator_0/XNOR_2/a_n5_n29# EnComparator_0/XNOR_2/1 GND GND CMOSN w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1250 VDD EnComparator_0/Be2 EnComparator_0/XNOR_2/3 EnComparator_0/XNOR_2/w_n20_n60# CMOSP w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1251 EnComparator_0/XNOR_2/2 EnComparator_0/XNOR_2/1 VDD EnComparator_0/XNOR_2/w_n20_6# CMOSP w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1252 EnComparator_0/XNOR_2/a_n5_n13# EnComparator_0/XNOR_2/1 GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1253 EnComparator_0/eq2 EnComparator_0/XNOR_2/xorout GND GND CMOSN w=4 l=2
++  ad=28 pd=22 as=0 ps=0
+M1254 EnComparator_0/XNOR_2/3 EnComparator_0/XNOR_2/1 VDD EnComparator_0/XNOR_2/w_n20_n60# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1255 VDD EnComparator_0/Ae2 EnComparator_0/XNOR_2/2 EnComparator_0/XNOR_2/w_n20_6# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1256 EnComparator_0/XNOR_2/1 EnComparator_0/Be2 EnComparator_0/XNOR_2/a_n57_n33# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1257 VDD EnComparator_0/Be2 EnComparator_0/XNOR_2/1 EnComparator_0/XNOR_2/w_n72_n14# CMOSP w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1258 EnComparator_0/XNOR_2/1 EnComparator_0/Ae2 VDD EnComparator_0/XNOR_2/w_n72_n14# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1259 EnComparator_0/XNOR_2/a_n57_n33# EnComparator_0/Ae2 GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1260 EnComparator_0/XNOR_2/a_47_n33# EnComparator_0/XNOR_2/2 GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1261 EnComparator_0/XNOR_2/3 EnComparator_0/Be2 EnComparator_0/XNOR_2/a_n5_n29# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=0 ps=0
+M1262 EnComparator_0/nb1 EnComparator_0/Be1 GND GND CMOSN w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1263 EnComparator_0/nb1 EnComparator_0/Be1 VDD EnComparator_0/NOT_1/w_n12_11# CMOSP w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1264 EnComparator_0/nb0 EnComparator_0/Be0 GND GND CMOSN w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1265 EnComparator_0/nb0 EnComparator_0/Be0 VDD EnComparator_0/NOT_0/w_n12_11# CMOSP w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1266 EnComparator_0/XNOR_3/xorout EnComparator_0/XNOR_3/2 VDD EnComparator_0/XNOR_3/w_32_n14# CMOSP w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1267 EnComparator_0/XNOR_3/2 EnComparator_0/Ae3 EnComparator_0/XNOR_3/a_n5_n13# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1268 EnComparator_0/XNOR_3/xorout EnComparator_0/XNOR_3/3 EnComparator_0/XNOR_3/a_47_n33# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1269 EnComparator_0/eq3 EnComparator_0/XNOR_3/xorout VDD EnComparator_0/XNOR_3/w_78_n14# CMOSP w=4 l=2
++  ad=28 pd=22 as=0 ps=0
+M1270 VDD EnComparator_0/XNOR_3/3 EnComparator_0/XNOR_3/xorout EnComparator_0/XNOR_3/w_32_n14# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1271 EnComparator_0/XNOR_3/a_n5_n29# EnComparator_0/XNOR_3/1 GND GND CMOSN w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1272 VDD EnComparator_0/Be3 EnComparator_0/XNOR_3/3 EnComparator_0/XNOR_3/w_n20_n60# CMOSP w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1273 EnComparator_0/XNOR_3/2 EnComparator_0/XNOR_3/1 VDD EnComparator_0/XNOR_3/w_n20_6# CMOSP w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1274 EnComparator_0/XNOR_3/a_n5_n13# EnComparator_0/XNOR_3/1 GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1275 EnComparator_0/eq3 EnComparator_0/XNOR_3/xorout GND GND CMOSN w=4 l=2
++  ad=28 pd=22 as=0 ps=0
+M1276 EnComparator_0/XNOR_3/3 EnComparator_0/XNOR_3/1 VDD EnComparator_0/XNOR_3/w_n20_n60# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1277 VDD EnComparator_0/Ae3 EnComparator_0/XNOR_3/2 EnComparator_0/XNOR_3/w_n20_6# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1278 EnComparator_0/XNOR_3/1 EnComparator_0/Be3 EnComparator_0/XNOR_3/a_n57_n33# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1279 VDD EnComparator_0/Be3 EnComparator_0/XNOR_3/1 EnComparator_0/XNOR_3/w_n72_n14# CMOSP w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1280 EnComparator_0/XNOR_3/1 EnComparator_0/Ae3 VDD EnComparator_0/XNOR_3/w_n72_n14# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1281 EnComparator_0/XNOR_3/a_n57_n33# EnComparator_0/Ae3 GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1282 EnComparator_0/XNOR_3/a_47_n33# EnComparator_0/XNOR_3/2 GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1283 EnComparator_0/XNOR_3/3 EnComparator_0/Be3 EnComparator_0/XNOR_3/a_n5_n29# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=0 ps=0
+M1284 EnComparator_0/nb2 EnComparator_0/Be2 GND GND CMOSN w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1285 EnComparator_0/nb2 EnComparator_0/Be2 VDD EnComparator_0/NOT_2/w_n12_11# CMOSP w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1286 EnComparator_0/nb3 EnComparator_0/Be3 GND GND CMOSN w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1287 EnComparator_0/nb3 EnComparator_0/Be3 VDD EnComparator_0/NOT_3/w_n12_11# CMOSP w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1288 EnComparator_0/na0 EnComparator_0/Ae0 GND GND CMOSN w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1289 EnComparator_0/na0 EnComparator_0/Ae0 VDD EnComparator_0/NOT_4/w_n12_11# CMOSP w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1290 EnANDing_0/A3 EnANDing_0/Enable_0/AND_0/nandout VDD EnANDing_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1291 VDD D3 EnANDing_0/Enable_0/AND_0/nandout EnANDing_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=32 ps=24
+M1292 EnANDing_0/Enable_0/AND_0/a_n13_n14# A3 GND GND CMOSN w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1293 EnANDing_0/Enable_0/AND_0/nandout A3 VDD EnANDing_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1294 EnANDing_0/Enable_0/AND_0/nandout D3 EnANDing_0/Enable_0/AND_0/a_n13_n14# GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1295 EnANDing_0/A3 EnANDing_0/Enable_0/AND_0/nandout GND GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1296 EnANDing_0/A2 EnANDing_0/Enable_0/AND_1/nandout VDD EnANDing_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1297 VDD D3 EnANDing_0/Enable_0/AND_1/nandout EnANDing_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=32 ps=24
+M1298 EnANDing_0/Enable_0/AND_1/a_n13_n14# A2 GND GND CMOSN w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1299 EnANDing_0/Enable_0/AND_1/nandout A2 VDD EnANDing_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1300 EnANDing_0/Enable_0/AND_1/nandout D3 EnANDing_0/Enable_0/AND_1/a_n13_n14# GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1301 EnANDing_0/A2 EnANDing_0/Enable_0/AND_1/nandout GND GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1302 EnANDing_0/A1 EnANDing_0/Enable_0/AND_2/nandout VDD EnANDing_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1303 VDD D3 EnANDing_0/Enable_0/AND_2/nandout EnANDing_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=32 ps=24
+M1304 EnANDing_0/Enable_0/AND_2/a_n13_n14# A1 GND GND CMOSN w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1305 EnANDing_0/Enable_0/AND_2/nandout A1 VDD EnANDing_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1306 EnANDing_0/Enable_0/AND_2/nandout D3 EnANDing_0/Enable_0/AND_2/a_n13_n14# GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1307 EnANDing_0/A1 EnANDing_0/Enable_0/AND_2/nandout GND GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1308 EnANDing_0/A0 EnANDing_0/Enable_0/AND_3/nandout VDD EnANDing_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1309 VDD D3 EnANDing_0/Enable_0/AND_3/nandout EnANDing_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=32 ps=24
+M1310 EnANDing_0/Enable_0/AND_3/a_n13_n14# A0 GND GND CMOSN w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1311 EnANDing_0/Enable_0/AND_3/nandout A0 VDD EnANDing_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1312 EnANDing_0/Enable_0/AND_3/nandout D3 EnANDing_0/Enable_0/AND_3/a_n13_n14# GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1313 EnANDing_0/A0 EnANDing_0/Enable_0/AND_3/nandout GND GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1314 EnANDing_0/B2 EnANDing_0/Enable_0/AND_5/nandout VDD EnANDing_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1315 VDD D3 EnANDing_0/Enable_0/AND_5/nandout EnANDing_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=32 ps=24
+M1316 EnANDing_0/Enable_0/AND_5/a_n13_n14# B2 GND GND CMOSN w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1317 EnANDing_0/Enable_0/AND_5/nandout B2 VDD EnANDing_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1318 EnANDing_0/Enable_0/AND_5/nandout D3 EnANDing_0/Enable_0/AND_5/a_n13_n14# GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1319 EnANDing_0/B2 EnANDing_0/Enable_0/AND_5/nandout GND GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1320 EnANDing_0/B3 EnANDing_0/Enable_0/AND_4/nandout VDD EnANDing_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1321 VDD D3 EnANDing_0/Enable_0/AND_4/nandout EnANDing_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=32 ps=24
+M1322 EnANDing_0/Enable_0/AND_4/a_n13_n14# B3 GND GND CMOSN w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1323 EnANDing_0/Enable_0/AND_4/nandout B3 VDD EnANDing_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1324 EnANDing_0/Enable_0/AND_4/nandout D3 EnANDing_0/Enable_0/AND_4/a_n13_n14# GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1325 EnANDing_0/B3 EnANDing_0/Enable_0/AND_4/nandout GND GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1326 EnANDing_0/B1 EnANDing_0/Enable_0/AND_6/nandout VDD EnANDing_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1327 VDD D3 EnANDing_0/Enable_0/AND_6/nandout EnANDing_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=32 ps=24
+M1328 EnANDing_0/Enable_0/AND_6/a_n13_n14# B1 GND GND CMOSN w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1329 EnANDing_0/Enable_0/AND_6/nandout B1 VDD EnANDing_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1330 EnANDing_0/Enable_0/AND_6/nandout D3 EnANDing_0/Enable_0/AND_6/a_n13_n14# GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1331 EnANDing_0/B1 EnANDing_0/Enable_0/AND_6/nandout GND GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1332 EnANDing_0/B0 EnANDing_0/Enable_0/AND_7/nandout VDD EnANDing_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1333 VDD D3 EnANDing_0/Enable_0/AND_7/nandout EnANDing_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=32 ps=24
+M1334 EnANDing_0/Enable_0/AND_7/a_n13_n14# B0 GND GND CMOSN w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1335 EnANDing_0/Enable_0/AND_7/nandout B0 VDD EnANDing_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1336 EnANDing_0/Enable_0/AND_7/nandout D3 EnANDing_0/Enable_0/AND_7/a_n13_n14# GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1337 EnANDing_0/B0 EnANDing_0/Enable_0/AND_7/nandout GND GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1338 Z2 EnANDing_0/nandout2 VDD EnANDing_0/VDD CMOSP w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1339 EnANDing_0/nandout3 EnANDing_0/A3 VDD EnANDing_0/VDD CMOSP w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1340 EnANDing_0/nandout1 EnANDing_0/B1 EnANDing_0/a_33_n14# GND CMOSN w=4 l=2
++  ad=24 pd=20 as=32 ps=24
+M1341 EnANDing_0/nandout1 EnANDing_0/A1 VDD EnANDing_0/VDD CMOSP w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1342 EnANDing_0/nandout3 EnANDing_0/B3 EnANDing_0/a_n59_n14# GND CMOSN w=4 l=2
++  ad=24 pd=20 as=32 ps=24
+M1343 EnANDing_0/nandout0 EnANDing_0/A0 VDD EnANDing_0/VDD CMOSP w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1344 VDD EnANDing_0/B2 EnANDing_0/nandout2 EnANDing_0/VDD CMOSP w=4 l=2
++  ad=0 pd=0 as=32 ps=24
+M1345 Z0 EnANDing_0/nandout0 VDD EnANDing_0/VDD CMOSP w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1346 Z3 EnANDing_0/nandout3 GND GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1347 EnANDing_0/a_n13_n14# EnANDing_0/A2 GND GND CMOSN w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1348 VDD EnANDing_0/B1 EnANDing_0/nandout1 EnANDing_0/VDD CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1349 VDD EnANDing_0/B0 EnANDing_0/nandout0 EnANDing_0/VDD CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1350 EnANDing_0/nandout0 EnANDing_0/B0 EnANDing_0/a_79_n14# GND CMOSN w=4 l=2
++  ad=24 pd=20 as=32 ps=24
+M1351 Z0 EnANDing_0/nandout0 GND GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1352 EnANDing_0/a_33_n14# EnANDing_0/A1 GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1353 EnANDing_0/nandout2 EnANDing_0/A2 VDD EnANDing_0/VDD CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1354 EnANDing_0/nandout2 EnANDing_0/B2 EnANDing_0/a_n13_n14# GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1355 Z2 EnANDing_0/nandout2 GND GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1356 Z1 EnANDing_0/nandout1 VDD EnANDing_0/VDD CMOSP w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1357 Z3 EnANDing_0/nandout3 VDD EnANDing_0/VDD CMOSP w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1358 EnANDing_0/a_79_n14# EnANDing_0/A0 GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1359 Z1 EnANDing_0/nandout1 GND GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1360 VDD EnANDing_0/B3 EnANDing_0/nandout3 EnANDing_0/VDD CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1361 EnANDing_0/a_n59_n14# EnANDing_0/A3 GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1362 EnAddersub_0/FA_0/AB EnAddersub_0/FA_0/AND_0/nandout VDD EnAddersub_0/FA_0/AND_0/w_n23_1# CMOSP w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1363 VDD EnAddersub_0/FA_0/B EnAddersub_0/FA_0/AND_0/nandout EnAddersub_0/FA_0/AND_0/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=32 ps=24
+M1364 EnAddersub_0/FA_0/AND_0/a_n13_n14# EnAddersub_0/FA_0/A GND GND CMOSN w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1365 EnAddersub_0/FA_0/AND_0/nandout EnAddersub_0/FA_0/A VDD EnAddersub_0/FA_0/AND_0/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1366 EnAddersub_0/FA_0/AND_0/nandout EnAddersub_0/FA_0/B EnAddersub_0/FA_0/AND_0/a_n13_n14# GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1367 EnAddersub_0/FA_0/AB EnAddersub_0/FA_0/AND_0/nandout GND GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1368 EnAddersub_0/FA_0/AxBandC EnAddersub_0/FA_0/AND_1/nandout VDD EnAddersub_0/FA_0/AND_1/w_n23_1# CMOSP w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1369 VDD D1 EnAddersub_0/FA_0/AND_1/nandout EnAddersub_0/FA_0/AND_1/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=32 ps=24
+M1370 EnAddersub_0/FA_0/AND_1/a_n13_n14# EnAddersub_0/FA_0/AxB GND GND CMOSN w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1371 EnAddersub_0/FA_0/AND_1/nandout EnAddersub_0/FA_0/AxB VDD EnAddersub_0/FA_0/AND_1/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1372 EnAddersub_0/FA_0/AND_1/nandout D1 EnAddersub_0/FA_0/AND_1/a_n13_n14# GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1373 EnAddersub_0/FA_0/AxBandC EnAddersub_0/FA_0/AND_1/nandout GND GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1374 EnAddersub_0/FA_0/AxB EnAddersub_0/FA_0/XOR_0/2 VDD EnAddersub_0/FA_0/XOR_0/w_32_n14# CMOSP w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1375 EnAddersub_0/FA_0/XOR_0/2 EnAddersub_0/FA_0/A EnAddersub_0/FA_0/XOR_0/a_n5_n13# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1376 EnAddersub_0/FA_0/AxB EnAddersub_0/FA_0/XOR_0/3 EnAddersub_0/FA_0/XOR_0/a_47_n33# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1377 VDD EnAddersub_0/FA_0/XOR_0/3 EnAddersub_0/FA_0/AxB EnAddersub_0/FA_0/XOR_0/w_32_n14# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1378 EnAddersub_0/FA_0/XOR_0/a_n5_n29# EnAddersub_0/FA_0/XOR_0/1 GND GND CMOSN w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1379 VDD EnAddersub_0/FA_0/B EnAddersub_0/FA_0/XOR_0/3 EnAddersub_0/FA_0/XOR_0/w_n20_n60# CMOSP w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1380 EnAddersub_0/FA_0/XOR_0/2 EnAddersub_0/FA_0/XOR_0/1 VDD EnAddersub_0/FA_0/XOR_0/w_n20_6# CMOSP w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1381 EnAddersub_0/FA_0/XOR_0/a_n5_n13# EnAddersub_0/FA_0/XOR_0/1 GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1382 EnAddersub_0/FA_0/XOR_0/3 EnAddersub_0/FA_0/XOR_0/1 VDD EnAddersub_0/FA_0/XOR_0/w_n20_n60# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1383 VDD EnAddersub_0/FA_0/A EnAddersub_0/FA_0/XOR_0/2 EnAddersub_0/FA_0/XOR_0/w_n20_6# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1384 EnAddersub_0/FA_0/XOR_0/1 EnAddersub_0/FA_0/B EnAddersub_0/FA_0/XOR_0/a_n57_n33# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1385 VDD EnAddersub_0/FA_0/B EnAddersub_0/FA_0/XOR_0/1 EnAddersub_0/FA_0/XOR_0/w_n72_n14# CMOSP w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1386 EnAddersub_0/FA_0/XOR_0/1 EnAddersub_0/FA_0/A VDD EnAddersub_0/FA_0/XOR_0/w_n72_n14# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1387 EnAddersub_0/FA_0/XOR_0/a_n57_n33# EnAddersub_0/FA_0/A GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1388 EnAddersub_0/FA_0/XOR_0/a_47_n33# EnAddersub_0/FA_0/XOR_0/2 GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1389 EnAddersub_0/FA_0/XOR_0/3 EnAddersub_0/FA_0/B EnAddersub_0/FA_0/XOR_0/a_n5_n29# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=0 ps=0
+M1390 EnAddersub_0/FA_0/OR_0/norout EnAddersub_0/FA_0/AxBandC GND GND CMOSN w=4 l=2
++  ad=48 pd=32 as=0 ps=0
+M1391 EnAddersub_0/FA_0/OR_0/a_1_10# EnAddersub_0/FA_0/AxBandC VDD EnAddersub_0/FA_0/OR_0/w_n15_2# CMOSP w=4 l=2
++  ad=48 pd=32 as=0 ps=0
+M1392 EnAddersub_0/FA_0/OR_0/norout EnAddersub_0/FA_0/AB EnAddersub_0/FA_0/OR_0/a_1_10# EnAddersub_0/FA_0/OR_0/w_n15_2# CMOSP w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1393 EnAddersub_0/C1 EnAddersub_0/FA_0/OR_0/norout VDD EnAddersub_0/FA_0/OR_0/w_35_2# CMOSP w=6 l=3
++  ad=30 pd=22 as=0 ps=0
+M1394 GND EnAddersub_0/FA_0/AB EnAddersub_0/FA_0/OR_0/norout GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1395 EnAddersub_0/C1 EnAddersub_0/FA_0/OR_0/norout GND GND CMOSN w=6 l=3
++  ad=30 pd=22 as=0 ps=0
+M1396 Y0 EnAddersub_0/FA_0/XOR_1/2 VDD EnAddersub_0/FA_0/XOR_1/w_32_n14# CMOSP w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1397 EnAddersub_0/FA_0/XOR_1/2 EnAddersub_0/FA_0/AxB EnAddersub_0/FA_0/XOR_1/a_n5_n13# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1398 Y0 EnAddersub_0/FA_0/XOR_1/3 EnAddersub_0/FA_0/XOR_1/a_47_n33# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1399 VDD EnAddersub_0/FA_0/XOR_1/3 Y0 EnAddersub_0/FA_0/XOR_1/w_32_n14# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1400 EnAddersub_0/FA_0/XOR_1/a_n5_n29# EnAddersub_0/FA_0/XOR_1/1 GND GND CMOSN w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1401 VDD D1 EnAddersub_0/FA_0/XOR_1/3 EnAddersub_0/FA_0/XOR_1/w_n20_n60# CMOSP w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1402 EnAddersub_0/FA_0/XOR_1/2 EnAddersub_0/FA_0/XOR_1/1 VDD EnAddersub_0/FA_0/XOR_1/w_n20_6# CMOSP w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1403 EnAddersub_0/FA_0/XOR_1/a_n5_n13# EnAddersub_0/FA_0/XOR_1/1 GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1404 EnAddersub_0/FA_0/XOR_1/3 EnAddersub_0/FA_0/XOR_1/1 VDD EnAddersub_0/FA_0/XOR_1/w_n20_n60# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1405 VDD EnAddersub_0/FA_0/AxB EnAddersub_0/FA_0/XOR_1/2 EnAddersub_0/FA_0/XOR_1/w_n20_6# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1406 EnAddersub_0/FA_0/XOR_1/1 D1 EnAddersub_0/FA_0/XOR_1/a_n57_n33# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1407 VDD D1 EnAddersub_0/FA_0/XOR_1/1 EnAddersub_0/FA_0/XOR_1/w_n72_n14# CMOSP w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1408 EnAddersub_0/FA_0/XOR_1/1 EnAddersub_0/FA_0/AxB VDD EnAddersub_0/FA_0/XOR_1/w_n72_n14# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1409 EnAddersub_0/FA_0/XOR_1/a_n57_n33# EnAddersub_0/FA_0/AxB GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1410 EnAddersub_0/FA_0/XOR_1/a_47_n33# EnAddersub_0/FA_0/XOR_1/2 GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1411 EnAddersub_0/FA_0/XOR_1/3 D1 EnAddersub_0/FA_0/XOR_1/a_n5_n29# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=0 ps=0
+M1412 EnAddersub_0/FA_1/AB EnAddersub_0/FA_1/AND_0/nandout VDD EnAddersub_0/FA_1/AND_0/w_n23_1# CMOSP w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1413 VDD EnAddersub_0/FA_1/B EnAddersub_0/FA_1/AND_0/nandout EnAddersub_0/FA_1/AND_0/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=32 ps=24
+M1414 EnAddersub_0/FA_1/AND_0/a_n13_n14# EnAddersub_0/FA_1/A GND GND CMOSN w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1415 EnAddersub_0/FA_1/AND_0/nandout EnAddersub_0/FA_1/A VDD EnAddersub_0/FA_1/AND_0/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1416 EnAddersub_0/FA_1/AND_0/nandout EnAddersub_0/FA_1/B EnAddersub_0/FA_1/AND_0/a_n13_n14# GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1417 EnAddersub_0/FA_1/AB EnAddersub_0/FA_1/AND_0/nandout GND GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1418 EnAddersub_0/FA_1/AxBandC EnAddersub_0/FA_1/AND_1/nandout VDD EnAddersub_0/FA_1/AND_1/w_n23_1# CMOSP w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1419 VDD EnAddersub_0/C1 EnAddersub_0/FA_1/AND_1/nandout EnAddersub_0/FA_1/AND_1/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=32 ps=24
+M1420 EnAddersub_0/FA_1/AND_1/a_n13_n14# EnAddersub_0/FA_1/AxB GND GND CMOSN w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1421 EnAddersub_0/FA_1/AND_1/nandout EnAddersub_0/FA_1/AxB VDD EnAddersub_0/FA_1/AND_1/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1422 EnAddersub_0/FA_1/AND_1/nandout EnAddersub_0/C1 EnAddersub_0/FA_1/AND_1/a_n13_n14# GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1423 EnAddersub_0/FA_1/AxBandC EnAddersub_0/FA_1/AND_1/nandout GND GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1424 EnAddersub_0/FA_1/AxB EnAddersub_0/FA_1/XOR_0/2 VDD EnAddersub_0/FA_1/XOR_0/w_32_n14# CMOSP w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1425 EnAddersub_0/FA_1/XOR_0/2 EnAddersub_0/FA_1/A EnAddersub_0/FA_1/XOR_0/a_n5_n13# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1426 EnAddersub_0/FA_1/AxB EnAddersub_0/FA_1/XOR_0/3 EnAddersub_0/FA_1/XOR_0/a_47_n33# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1427 VDD EnAddersub_0/FA_1/XOR_0/3 EnAddersub_0/FA_1/AxB EnAddersub_0/FA_1/XOR_0/w_32_n14# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1428 EnAddersub_0/FA_1/XOR_0/a_n5_n29# EnAddersub_0/FA_1/XOR_0/1 GND GND CMOSN w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1429 VDD EnAddersub_0/FA_1/B EnAddersub_0/FA_1/XOR_0/3 EnAddersub_0/FA_1/XOR_0/w_n20_n60# CMOSP w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1430 EnAddersub_0/FA_1/XOR_0/2 EnAddersub_0/FA_1/XOR_0/1 VDD EnAddersub_0/FA_1/XOR_0/w_n20_6# CMOSP w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1431 EnAddersub_0/FA_1/XOR_0/a_n5_n13# EnAddersub_0/FA_1/XOR_0/1 GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1432 EnAddersub_0/FA_1/XOR_0/3 EnAddersub_0/FA_1/XOR_0/1 VDD EnAddersub_0/FA_1/XOR_0/w_n20_n60# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1433 VDD EnAddersub_0/FA_1/A EnAddersub_0/FA_1/XOR_0/2 EnAddersub_0/FA_1/XOR_0/w_n20_6# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1434 EnAddersub_0/FA_1/XOR_0/1 EnAddersub_0/FA_1/B EnAddersub_0/FA_1/XOR_0/a_n57_n33# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1435 VDD EnAddersub_0/FA_1/B EnAddersub_0/FA_1/XOR_0/1 EnAddersub_0/FA_1/XOR_0/w_n72_n14# CMOSP w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1436 EnAddersub_0/FA_1/XOR_0/1 EnAddersub_0/FA_1/A VDD EnAddersub_0/FA_1/XOR_0/w_n72_n14# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1437 EnAddersub_0/FA_1/XOR_0/a_n57_n33# EnAddersub_0/FA_1/A GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1438 EnAddersub_0/FA_1/XOR_0/a_47_n33# EnAddersub_0/FA_1/XOR_0/2 GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1439 EnAddersub_0/FA_1/XOR_0/3 EnAddersub_0/FA_1/B EnAddersub_0/FA_1/XOR_0/a_n5_n29# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=0 ps=0
+M1440 EnAddersub_0/FA_1/OR_0/norout EnAddersub_0/FA_1/AxBandC GND GND CMOSN w=4 l=2
++  ad=48 pd=32 as=0 ps=0
+M1441 EnAddersub_0/FA_1/OR_0/a_1_10# EnAddersub_0/FA_1/AxBandC VDD EnAddersub_0/FA_1/OR_0/w_n15_2# CMOSP w=4 l=2
++  ad=48 pd=32 as=0 ps=0
+M1442 EnAddersub_0/FA_1/OR_0/norout EnAddersub_0/FA_1/AB EnAddersub_0/FA_1/OR_0/a_1_10# EnAddersub_0/FA_1/OR_0/w_n15_2# CMOSP w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1443 EnAddersub_0/C2 EnAddersub_0/FA_1/OR_0/norout VDD EnAddersub_0/FA_1/OR_0/w_35_2# CMOSP w=6 l=3
++  ad=30 pd=22 as=0 ps=0
+M1444 GND EnAddersub_0/FA_1/AB EnAddersub_0/FA_1/OR_0/norout GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1445 EnAddersub_0/C2 EnAddersub_0/FA_1/OR_0/norout GND GND CMOSN w=6 l=3
++  ad=30 pd=22 as=0 ps=0
+M1446 Y1 EnAddersub_0/FA_1/XOR_1/2 VDD EnAddersub_0/FA_1/XOR_1/w_32_n14# CMOSP w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1447 EnAddersub_0/FA_1/XOR_1/2 EnAddersub_0/FA_1/AxB EnAddersub_0/FA_1/XOR_1/a_n5_n13# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1448 Y1 EnAddersub_0/FA_1/XOR_1/3 EnAddersub_0/FA_1/XOR_1/a_47_n33# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1449 VDD EnAddersub_0/FA_1/XOR_1/3 Y1 EnAddersub_0/FA_1/XOR_1/w_32_n14# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1450 EnAddersub_0/FA_1/XOR_1/a_n5_n29# EnAddersub_0/FA_1/XOR_1/1 GND GND CMOSN w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1451 VDD EnAddersub_0/C1 EnAddersub_0/FA_1/XOR_1/3 EnAddersub_0/FA_1/XOR_1/w_n20_n60# CMOSP w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1452 EnAddersub_0/FA_1/XOR_1/2 EnAddersub_0/FA_1/XOR_1/1 VDD EnAddersub_0/FA_1/XOR_1/w_n20_6# CMOSP w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1453 EnAddersub_0/FA_1/XOR_1/a_n5_n13# EnAddersub_0/FA_1/XOR_1/1 GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1454 EnAddersub_0/FA_1/XOR_1/3 EnAddersub_0/FA_1/XOR_1/1 VDD EnAddersub_0/FA_1/XOR_1/w_n20_n60# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1455 VDD EnAddersub_0/FA_1/AxB EnAddersub_0/FA_1/XOR_1/2 EnAddersub_0/FA_1/XOR_1/w_n20_6# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1456 EnAddersub_0/FA_1/XOR_1/1 EnAddersub_0/C1 EnAddersub_0/FA_1/XOR_1/a_n57_n33# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1457 VDD EnAddersub_0/C1 EnAddersub_0/FA_1/XOR_1/1 EnAddersub_0/FA_1/XOR_1/w_n72_n14# CMOSP w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1458 EnAddersub_0/FA_1/XOR_1/1 EnAddersub_0/FA_1/AxB VDD EnAddersub_0/FA_1/XOR_1/w_n72_n14# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1459 EnAddersub_0/FA_1/XOR_1/a_n57_n33# EnAddersub_0/FA_1/AxB GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1460 EnAddersub_0/FA_1/XOR_1/a_47_n33# EnAddersub_0/FA_1/XOR_1/2 GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1461 EnAddersub_0/FA_1/XOR_1/3 EnAddersub_0/C1 EnAddersub_0/FA_1/XOR_1/a_n5_n29# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=0 ps=0
+M1462 EnAddersub_0/FA_2/AB EnAddersub_0/FA_2/AND_0/nandout VDD EnAddersub_0/FA_2/AND_0/w_n23_1# CMOSP w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1463 VDD EnAddersub_0/FA_2/B EnAddersub_0/FA_2/AND_0/nandout EnAddersub_0/FA_2/AND_0/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=32 ps=24
+M1464 EnAddersub_0/FA_2/AND_0/a_n13_n14# EnAddersub_0/FA_2/A GND GND CMOSN w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1465 EnAddersub_0/FA_2/AND_0/nandout EnAddersub_0/FA_2/A VDD EnAddersub_0/FA_2/AND_0/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1466 EnAddersub_0/FA_2/AND_0/nandout EnAddersub_0/FA_2/B EnAddersub_0/FA_2/AND_0/a_n13_n14# GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1467 EnAddersub_0/FA_2/AB EnAddersub_0/FA_2/AND_0/nandout GND GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1468 EnAddersub_0/FA_2/AxBandC EnAddersub_0/FA_2/AND_1/nandout VDD EnAddersub_0/FA_2/AND_1/w_n23_1# CMOSP w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1469 VDD EnAddersub_0/C2 EnAddersub_0/FA_2/AND_1/nandout EnAddersub_0/FA_2/AND_1/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=32 ps=24
+M1470 EnAddersub_0/FA_2/AND_1/a_n13_n14# EnAddersub_0/FA_2/AxB GND GND CMOSN w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1471 EnAddersub_0/FA_2/AND_1/nandout EnAddersub_0/FA_2/AxB VDD EnAddersub_0/FA_2/AND_1/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1472 EnAddersub_0/FA_2/AND_1/nandout EnAddersub_0/C2 EnAddersub_0/FA_2/AND_1/a_n13_n14# GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1473 EnAddersub_0/FA_2/AxBandC EnAddersub_0/FA_2/AND_1/nandout GND GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1474 EnAddersub_0/FA_2/AxB EnAddersub_0/FA_2/XOR_0/2 VDD EnAddersub_0/FA_2/XOR_0/w_32_n14# CMOSP w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1475 EnAddersub_0/FA_2/XOR_0/2 EnAddersub_0/FA_2/A EnAddersub_0/FA_2/XOR_0/a_n5_n13# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1476 EnAddersub_0/FA_2/AxB EnAddersub_0/FA_2/XOR_0/3 EnAddersub_0/FA_2/XOR_0/a_47_n33# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1477 VDD EnAddersub_0/FA_2/XOR_0/3 EnAddersub_0/FA_2/AxB EnAddersub_0/FA_2/XOR_0/w_32_n14# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1478 EnAddersub_0/FA_2/XOR_0/a_n5_n29# EnAddersub_0/FA_2/XOR_0/1 GND GND CMOSN w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1479 VDD EnAddersub_0/FA_2/B EnAddersub_0/FA_2/XOR_0/3 EnAddersub_0/FA_2/XOR_0/w_n20_n60# CMOSP w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1480 EnAddersub_0/FA_2/XOR_0/2 EnAddersub_0/FA_2/XOR_0/1 VDD EnAddersub_0/FA_2/XOR_0/w_n20_6# CMOSP w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1481 EnAddersub_0/FA_2/XOR_0/a_n5_n13# EnAddersub_0/FA_2/XOR_0/1 GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1482 EnAddersub_0/FA_2/XOR_0/3 EnAddersub_0/FA_2/XOR_0/1 VDD EnAddersub_0/FA_2/XOR_0/w_n20_n60# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1483 VDD EnAddersub_0/FA_2/A EnAddersub_0/FA_2/XOR_0/2 EnAddersub_0/FA_2/XOR_0/w_n20_6# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1484 EnAddersub_0/FA_2/XOR_0/1 EnAddersub_0/FA_2/B EnAddersub_0/FA_2/XOR_0/a_n57_n33# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1485 VDD EnAddersub_0/FA_2/B EnAddersub_0/FA_2/XOR_0/1 EnAddersub_0/FA_2/XOR_0/w_n72_n14# CMOSP w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1486 EnAddersub_0/FA_2/XOR_0/1 EnAddersub_0/FA_2/A VDD EnAddersub_0/FA_2/XOR_0/w_n72_n14# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1487 EnAddersub_0/FA_2/XOR_0/a_n57_n33# EnAddersub_0/FA_2/A GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1488 EnAddersub_0/FA_2/XOR_0/a_47_n33# EnAddersub_0/FA_2/XOR_0/2 GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1489 EnAddersub_0/FA_2/XOR_0/3 EnAddersub_0/FA_2/B EnAddersub_0/FA_2/XOR_0/a_n5_n29# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=0 ps=0
+M1490 EnAddersub_0/FA_2/OR_0/norout EnAddersub_0/FA_2/AxBandC GND GND CMOSN w=4 l=2
++  ad=48 pd=32 as=0 ps=0
+M1491 EnAddersub_0/FA_2/OR_0/a_1_10# EnAddersub_0/FA_2/AxBandC VDD EnAddersub_0/FA_2/OR_0/w_n15_2# CMOSP w=4 l=2
++  ad=48 pd=32 as=0 ps=0
+M1492 EnAddersub_0/FA_2/OR_0/norout EnAddersub_0/FA_2/AB EnAddersub_0/FA_2/OR_0/a_1_10# EnAddersub_0/FA_2/OR_0/w_n15_2# CMOSP w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1493 EnAddersub_0/C3 EnAddersub_0/FA_2/OR_0/norout VDD EnAddersub_0/FA_2/OR_0/w_35_2# CMOSP w=6 l=3
++  ad=30 pd=22 as=0 ps=0
+M1494 GND EnAddersub_0/FA_2/AB EnAddersub_0/FA_2/OR_0/norout GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1495 EnAddersub_0/C3 EnAddersub_0/FA_2/OR_0/norout GND GND CMOSN w=6 l=3
++  ad=30 pd=22 as=0 ps=0
+M1496 Y2 EnAddersub_0/FA_2/XOR_1/2 VDD EnAddersub_0/FA_2/XOR_1/w_32_n14# CMOSP w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1497 EnAddersub_0/FA_2/XOR_1/2 EnAddersub_0/FA_2/AxB EnAddersub_0/FA_2/XOR_1/a_n5_n13# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1498 Y2 EnAddersub_0/FA_2/XOR_1/3 EnAddersub_0/FA_2/XOR_1/a_47_n33# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1499 VDD EnAddersub_0/FA_2/XOR_1/3 Y2 EnAddersub_0/FA_2/XOR_1/w_32_n14# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1500 EnAddersub_0/FA_2/XOR_1/a_n5_n29# EnAddersub_0/FA_2/XOR_1/1 GND GND CMOSN w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1501 VDD EnAddersub_0/C2 EnAddersub_0/FA_2/XOR_1/3 EnAddersub_0/FA_2/XOR_1/w_n20_n60# CMOSP w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1502 EnAddersub_0/FA_2/XOR_1/2 EnAddersub_0/FA_2/XOR_1/1 VDD EnAddersub_0/FA_2/XOR_1/w_n20_6# CMOSP w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1503 EnAddersub_0/FA_2/XOR_1/a_n5_n13# EnAddersub_0/FA_2/XOR_1/1 GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1504 EnAddersub_0/FA_2/XOR_1/3 EnAddersub_0/FA_2/XOR_1/1 VDD EnAddersub_0/FA_2/XOR_1/w_n20_n60# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1505 VDD EnAddersub_0/FA_2/AxB EnAddersub_0/FA_2/XOR_1/2 EnAddersub_0/FA_2/XOR_1/w_n20_6# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1506 EnAddersub_0/FA_2/XOR_1/1 EnAddersub_0/C2 EnAddersub_0/FA_2/XOR_1/a_n57_n33# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1507 VDD EnAddersub_0/C2 EnAddersub_0/FA_2/XOR_1/1 EnAddersub_0/FA_2/XOR_1/w_n72_n14# CMOSP w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1508 EnAddersub_0/FA_2/XOR_1/1 EnAddersub_0/FA_2/AxB VDD EnAddersub_0/FA_2/XOR_1/w_n72_n14# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1509 EnAddersub_0/FA_2/XOR_1/a_n57_n33# EnAddersub_0/FA_2/AxB GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1510 EnAddersub_0/FA_2/XOR_1/a_47_n33# EnAddersub_0/FA_2/XOR_1/2 GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1511 EnAddersub_0/FA_2/XOR_1/3 EnAddersub_0/C2 EnAddersub_0/FA_2/XOR_1/a_n5_n29# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=0 ps=0
+M1512 EnAddersub_0/FA_3/AB EnAddersub_0/FA_3/AND_0/nandout VDD EnAddersub_0/FA_3/AND_0/w_n23_1# CMOSP w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1513 VDD EnAddersub_0/FA_3/B EnAddersub_0/FA_3/AND_0/nandout EnAddersub_0/FA_3/AND_0/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=32 ps=24
+M1514 EnAddersub_0/FA_3/AND_0/a_n13_n14# EnAddersub_0/FA_3/A GND GND CMOSN w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1515 EnAddersub_0/FA_3/AND_0/nandout EnAddersub_0/FA_3/A VDD EnAddersub_0/FA_3/AND_0/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1516 EnAddersub_0/FA_3/AND_0/nandout EnAddersub_0/FA_3/B EnAddersub_0/FA_3/AND_0/a_n13_n14# GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1517 EnAddersub_0/FA_3/AB EnAddersub_0/FA_3/AND_0/nandout GND GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1518 EnAddersub_0/FA_3/AxBandC EnAddersub_0/FA_3/AND_1/nandout VDD EnAddersub_0/FA_3/AND_1/w_n23_1# CMOSP w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1519 VDD EnAddersub_0/C3 EnAddersub_0/FA_3/AND_1/nandout EnAddersub_0/FA_3/AND_1/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=32 ps=24
+M1520 EnAddersub_0/FA_3/AND_1/a_n13_n14# EnAddersub_0/FA_3/AxB GND GND CMOSN w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1521 EnAddersub_0/FA_3/AND_1/nandout EnAddersub_0/FA_3/AxB VDD EnAddersub_0/FA_3/AND_1/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1522 EnAddersub_0/FA_3/AND_1/nandout EnAddersub_0/C3 EnAddersub_0/FA_3/AND_1/a_n13_n14# GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1523 EnAddersub_0/FA_3/AxBandC EnAddersub_0/FA_3/AND_1/nandout GND GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1524 EnAddersub_0/FA_3/AxB EnAddersub_0/FA_3/XOR_0/2 VDD EnAddersub_0/FA_3/XOR_0/w_32_n14# CMOSP w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1525 EnAddersub_0/FA_3/XOR_0/2 EnAddersub_0/FA_3/A EnAddersub_0/FA_3/XOR_0/a_n5_n13# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1526 EnAddersub_0/FA_3/AxB EnAddersub_0/FA_3/XOR_0/3 EnAddersub_0/FA_3/XOR_0/a_47_n33# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1527 VDD EnAddersub_0/FA_3/XOR_0/3 EnAddersub_0/FA_3/AxB EnAddersub_0/FA_3/XOR_0/w_32_n14# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1528 EnAddersub_0/FA_3/XOR_0/a_n5_n29# EnAddersub_0/FA_3/XOR_0/1 GND GND CMOSN w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1529 VDD EnAddersub_0/FA_3/B EnAddersub_0/FA_3/XOR_0/3 EnAddersub_0/FA_3/XOR_0/w_n20_n60# CMOSP w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1530 EnAddersub_0/FA_3/XOR_0/2 EnAddersub_0/FA_3/XOR_0/1 VDD EnAddersub_0/FA_3/XOR_0/w_n20_6# CMOSP w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1531 EnAddersub_0/FA_3/XOR_0/a_n5_n13# EnAddersub_0/FA_3/XOR_0/1 GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1532 EnAddersub_0/FA_3/XOR_0/3 EnAddersub_0/FA_3/XOR_0/1 VDD EnAddersub_0/FA_3/XOR_0/w_n20_n60# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1533 VDD EnAddersub_0/FA_3/A EnAddersub_0/FA_3/XOR_0/2 EnAddersub_0/FA_3/XOR_0/w_n20_6# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1534 EnAddersub_0/FA_3/XOR_0/1 EnAddersub_0/FA_3/B EnAddersub_0/FA_3/XOR_0/a_n57_n33# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1535 VDD EnAddersub_0/FA_3/B EnAddersub_0/FA_3/XOR_0/1 EnAddersub_0/FA_3/XOR_0/w_n72_n14# CMOSP w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1536 EnAddersub_0/FA_3/XOR_0/1 EnAddersub_0/FA_3/A VDD EnAddersub_0/FA_3/XOR_0/w_n72_n14# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1537 EnAddersub_0/FA_3/XOR_0/a_n57_n33# EnAddersub_0/FA_3/A GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1538 EnAddersub_0/FA_3/XOR_0/a_47_n33# EnAddersub_0/FA_3/XOR_0/2 GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1539 EnAddersub_0/FA_3/XOR_0/3 EnAddersub_0/FA_3/B EnAddersub_0/FA_3/XOR_0/a_n5_n29# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=0 ps=0
+M1540 EnAddersub_0/FA_3/OR_0/norout EnAddersub_0/FA_3/AxBandC GND GND CMOSN w=4 l=2
++  ad=48 pd=32 as=0 ps=0
+M1541 EnAddersub_0/FA_3/OR_0/a_1_10# EnAddersub_0/FA_3/AxBandC VDD EnAddersub_0/FA_3/OR_0/w_n15_2# CMOSP w=4 l=2
++  ad=48 pd=32 as=0 ps=0
+M1542 EnAddersub_0/FA_3/OR_0/norout EnAddersub_0/FA_3/AB EnAddersub_0/FA_3/OR_0/a_1_10# EnAddersub_0/FA_3/OR_0/w_n15_2# CMOSP w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1543 C EnAddersub_0/FA_3/OR_0/norout VDD EnAddersub_0/FA_3/OR_0/w_35_2# CMOSP w=6 l=3
++  ad=30 pd=22 as=0 ps=0
+M1544 GND EnAddersub_0/FA_3/AB EnAddersub_0/FA_3/OR_0/norout GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1545 C EnAddersub_0/FA_3/OR_0/norout GND GND CMOSN w=6 l=3
++  ad=30 pd=22 as=0 ps=0
+M1546 Y3 EnAddersub_0/FA_3/XOR_1/2 VDD EnAddersub_0/FA_3/XOR_1/w_32_n14# CMOSP w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1547 EnAddersub_0/FA_3/XOR_1/2 EnAddersub_0/FA_3/AxB EnAddersub_0/FA_3/XOR_1/a_n5_n13# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1548 Y3 EnAddersub_0/FA_3/XOR_1/3 EnAddersub_0/FA_3/XOR_1/a_47_n33# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1549 VDD EnAddersub_0/FA_3/XOR_1/3 Y3 EnAddersub_0/FA_3/XOR_1/w_32_n14# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1550 EnAddersub_0/FA_3/XOR_1/a_n5_n29# EnAddersub_0/FA_3/XOR_1/1 GND GND CMOSN w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1551 VDD EnAddersub_0/C3 EnAddersub_0/FA_3/XOR_1/3 EnAddersub_0/FA_3/XOR_1/w_n20_n60# CMOSP w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1552 EnAddersub_0/FA_3/XOR_1/2 EnAddersub_0/FA_3/XOR_1/1 VDD EnAddersub_0/FA_3/XOR_1/w_n20_6# CMOSP w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1553 EnAddersub_0/FA_3/XOR_1/a_n5_n13# EnAddersub_0/FA_3/XOR_1/1 GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1554 EnAddersub_0/FA_3/XOR_1/3 EnAddersub_0/FA_3/XOR_1/1 VDD EnAddersub_0/FA_3/XOR_1/w_n20_n60# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1555 VDD EnAddersub_0/FA_3/AxB EnAddersub_0/FA_3/XOR_1/2 EnAddersub_0/FA_3/XOR_1/w_n20_6# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1556 EnAddersub_0/FA_3/XOR_1/1 EnAddersub_0/C3 EnAddersub_0/FA_3/XOR_1/a_n57_n33# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1557 VDD EnAddersub_0/C3 EnAddersub_0/FA_3/XOR_1/1 EnAddersub_0/FA_3/XOR_1/w_n72_n14# CMOSP w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1558 EnAddersub_0/FA_3/XOR_1/1 EnAddersub_0/FA_3/AxB VDD EnAddersub_0/FA_3/XOR_1/w_n72_n14# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1559 EnAddersub_0/FA_3/XOR_1/a_n57_n33# EnAddersub_0/FA_3/AxB GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1560 EnAddersub_0/FA_3/XOR_1/a_47_n33# EnAddersub_0/FA_3/XOR_1/2 GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1561 EnAddersub_0/FA_3/XOR_1/3 EnAddersub_0/C3 EnAddersub_0/FA_3/XOR_1/a_n5_n29# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=0 ps=0
+M1562 EnAddersub_0/FA_3/A EnAddersub_0/Enable_0/AND_0/nandout VDD EnAddersub_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1563 VDD EnAddersub_0/OR_0/Y EnAddersub_0/Enable_0/AND_0/nandout EnAddersub_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=32 ps=24
+M1564 EnAddersub_0/Enable_0/AND_0/a_n13_n14# A3 GND GND CMOSN w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1565 EnAddersub_0/Enable_0/AND_0/nandout A3 VDD EnAddersub_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1566 EnAddersub_0/Enable_0/AND_0/nandout EnAddersub_0/OR_0/Y EnAddersub_0/Enable_0/AND_0/a_n13_n14# GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1567 EnAddersub_0/FA_3/A EnAddersub_0/Enable_0/AND_0/nandout GND GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1568 EnAddersub_0/FA_2/A EnAddersub_0/Enable_0/AND_1/nandout VDD EnAddersub_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1569 VDD EnAddersub_0/OR_0/Y EnAddersub_0/Enable_0/AND_1/nandout EnAddersub_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=32 ps=24
+M1570 EnAddersub_0/Enable_0/AND_1/a_n13_n14# A2 GND GND CMOSN w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1571 EnAddersub_0/Enable_0/AND_1/nandout A2 VDD EnAddersub_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1572 EnAddersub_0/Enable_0/AND_1/nandout EnAddersub_0/OR_0/Y EnAddersub_0/Enable_0/AND_1/a_n13_n14# GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1573 EnAddersub_0/FA_2/A EnAddersub_0/Enable_0/AND_1/nandout GND GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1574 EnAddersub_0/FA_1/A EnAddersub_0/Enable_0/AND_2/nandout VDD EnAddersub_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1575 VDD EnAddersub_0/OR_0/Y EnAddersub_0/Enable_0/AND_2/nandout EnAddersub_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=32 ps=24
+M1576 EnAddersub_0/Enable_0/AND_2/a_n13_n14# A1 GND GND CMOSN w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1577 EnAddersub_0/Enable_0/AND_2/nandout A1 VDD EnAddersub_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1578 EnAddersub_0/Enable_0/AND_2/nandout EnAddersub_0/OR_0/Y EnAddersub_0/Enable_0/AND_2/a_n13_n14# GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1579 EnAddersub_0/FA_1/A EnAddersub_0/Enable_0/AND_2/nandout GND GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1580 EnAddersub_0/FA_0/A EnAddersub_0/Enable_0/AND_3/nandout VDD EnAddersub_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1581 VDD EnAddersub_0/OR_0/Y EnAddersub_0/Enable_0/AND_3/nandout EnAddersub_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=32 ps=24
+M1582 EnAddersub_0/Enable_0/AND_3/a_n13_n14# A0 GND GND CMOSN w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1583 EnAddersub_0/Enable_0/AND_3/nandout A0 VDD EnAddersub_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1584 EnAddersub_0/Enable_0/AND_3/nandout EnAddersub_0/OR_0/Y EnAddersub_0/Enable_0/AND_3/a_n13_n14# GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1585 EnAddersub_0/FA_0/A EnAddersub_0/Enable_0/AND_3/nandout GND GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1586 EnAddersub_0/XOR_2/B EnAddersub_0/Enable_0/AND_5/nandout VDD EnAddersub_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1587 VDD EnAddersub_0/OR_0/Y EnAddersub_0/Enable_0/AND_5/nandout EnAddersub_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=32 ps=24
+M1588 EnAddersub_0/Enable_0/AND_5/a_n13_n14# B2 GND GND CMOSN w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1589 EnAddersub_0/Enable_0/AND_5/nandout B2 VDD EnAddersub_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1590 EnAddersub_0/Enable_0/AND_5/nandout EnAddersub_0/OR_0/Y EnAddersub_0/Enable_0/AND_5/a_n13_n14# GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1591 EnAddersub_0/XOR_2/B EnAddersub_0/Enable_0/AND_5/nandout GND GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1592 EnAddersub_0/XOR_3/B EnAddersub_0/Enable_0/AND_4/nandout VDD EnAddersub_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1593 VDD EnAddersub_0/OR_0/Y EnAddersub_0/Enable_0/AND_4/nandout EnAddersub_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=32 ps=24
+M1594 EnAddersub_0/Enable_0/AND_4/a_n13_n14# B3 GND GND CMOSN w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1595 EnAddersub_0/Enable_0/AND_4/nandout B3 VDD EnAddersub_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1596 EnAddersub_0/Enable_0/AND_4/nandout EnAddersub_0/OR_0/Y EnAddersub_0/Enable_0/AND_4/a_n13_n14# GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1597 EnAddersub_0/XOR_3/B EnAddersub_0/Enable_0/AND_4/nandout GND GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1598 EnAddersub_0/XOR_1/B EnAddersub_0/Enable_0/AND_6/nandout VDD EnAddersub_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1599 VDD EnAddersub_0/OR_0/Y EnAddersub_0/Enable_0/AND_6/nandout EnAddersub_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=32 ps=24
+M1600 EnAddersub_0/Enable_0/AND_6/a_n13_n14# B1 GND GND CMOSN w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1601 EnAddersub_0/Enable_0/AND_6/nandout B1 VDD EnAddersub_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1602 EnAddersub_0/Enable_0/AND_6/nandout EnAddersub_0/OR_0/Y EnAddersub_0/Enable_0/AND_6/a_n13_n14# GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1603 EnAddersub_0/XOR_1/B EnAddersub_0/Enable_0/AND_6/nandout GND GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1604 EnAddersub_0/XOR_0/B EnAddersub_0/Enable_0/AND_7/nandout VDD EnAddersub_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1605 VDD EnAddersub_0/OR_0/Y EnAddersub_0/Enable_0/AND_7/nandout EnAddersub_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=32 ps=24
+M1606 EnAddersub_0/Enable_0/AND_7/a_n13_n14# B0 GND GND CMOSN w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1607 EnAddersub_0/Enable_0/AND_7/nandout B0 VDD EnAddersub_0/Enable_0/AND_7/w_n23_1# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1608 EnAddersub_0/Enable_0/AND_7/nandout EnAddersub_0/OR_0/Y EnAddersub_0/Enable_0/AND_7/a_n13_n14# GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1609 EnAddersub_0/XOR_0/B EnAddersub_0/Enable_0/AND_7/nandout GND GND CMOSN w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1610 EnAddersub_0/OR_0/norout D0 GND GND CMOSN w=4 l=2
++  ad=48 pd=32 as=0 ps=0
+M1611 EnAddersub_0/OR_0/a_1_10# D0 VDD EnAddersub_0/OR_0/w_n15_2# CMOSP w=4 l=2
++  ad=48 pd=32 as=0 ps=0
+M1612 EnAddersub_0/OR_0/norout D1 EnAddersub_0/OR_0/a_1_10# EnAddersub_0/OR_0/w_n15_2# CMOSP w=4 l=2
++  ad=32 pd=24 as=0 ps=0
+M1613 EnAddersub_0/OR_0/Y EnAddersub_0/OR_0/norout VDD EnAddersub_0/OR_0/w_35_2# CMOSP w=6 l=3
++  ad=30 pd=22 as=0 ps=0
+M1614 GND D1 EnAddersub_0/OR_0/norout GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1615 EnAddersub_0/OR_0/Y EnAddersub_0/OR_0/norout GND GND CMOSN w=6 l=3
++  ad=30 pd=22 as=0 ps=0
+M1616 EnAddersub_0/FA_0/B EnAddersub_0/XOR_0/2 VDD EnAddersub_0/XOR_0/w_32_n14# CMOSP w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1617 EnAddersub_0/XOR_0/2 D1 EnAddersub_0/XOR_0/a_n5_n13# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1618 EnAddersub_0/FA_0/B EnAddersub_0/XOR_0/3 EnAddersub_0/XOR_0/a_47_n33# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1619 VDD EnAddersub_0/XOR_0/3 EnAddersub_0/FA_0/B EnAddersub_0/XOR_0/w_32_n14# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1620 EnAddersub_0/XOR_0/a_n5_n29# EnAddersub_0/XOR_0/1 GND GND CMOSN w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1621 VDD EnAddersub_0/XOR_0/B EnAddersub_0/XOR_0/3 EnAddersub_0/XOR_0/w_n20_n60# CMOSP w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1622 EnAddersub_0/XOR_0/2 EnAddersub_0/XOR_0/1 VDD EnAddersub_0/XOR_0/w_n20_6# CMOSP w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1623 EnAddersub_0/XOR_0/a_n5_n13# EnAddersub_0/XOR_0/1 GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1624 EnAddersub_0/XOR_0/3 EnAddersub_0/XOR_0/1 VDD EnAddersub_0/XOR_0/w_n20_n60# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1625 VDD D1 EnAddersub_0/XOR_0/2 EnAddersub_0/XOR_0/w_n20_6# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1626 EnAddersub_0/XOR_0/1 EnAddersub_0/XOR_0/B EnAddersub_0/XOR_0/a_n57_n33# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1627 VDD EnAddersub_0/XOR_0/B EnAddersub_0/XOR_0/1 EnAddersub_0/XOR_0/w_n72_n14# CMOSP w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1628 EnAddersub_0/XOR_0/1 D1 VDD EnAddersub_0/XOR_0/w_n72_n14# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1629 EnAddersub_0/XOR_0/a_n57_n33# D1 GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1630 EnAddersub_0/XOR_0/a_47_n33# EnAddersub_0/XOR_0/2 GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1631 EnAddersub_0/XOR_0/3 EnAddersub_0/XOR_0/B EnAddersub_0/XOR_0/a_n5_n29# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=0 ps=0
+M1632 EnAddersub_0/FA_1/B EnAddersub_0/XOR_1/2 VDD EnAddersub_0/XOR_1/w_32_n14# CMOSP w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1633 EnAddersub_0/XOR_1/2 D1 EnAddersub_0/XOR_1/a_n5_n13# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1634 EnAddersub_0/FA_1/B EnAddersub_0/XOR_1/3 EnAddersub_0/XOR_1/a_47_n33# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1635 VDD EnAddersub_0/XOR_1/3 EnAddersub_0/FA_1/B EnAddersub_0/XOR_1/w_32_n14# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1636 EnAddersub_0/XOR_1/a_n5_n29# EnAddersub_0/XOR_1/1 GND GND CMOSN w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1637 VDD EnAddersub_0/XOR_1/B EnAddersub_0/XOR_1/3 EnAddersub_0/XOR_1/w_n20_n60# CMOSP w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1638 EnAddersub_0/XOR_1/2 EnAddersub_0/XOR_1/1 VDD EnAddersub_0/XOR_1/w_n20_6# CMOSP w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1639 EnAddersub_0/XOR_1/a_n5_n13# EnAddersub_0/XOR_1/1 GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1640 EnAddersub_0/XOR_1/3 EnAddersub_0/XOR_1/1 VDD EnAddersub_0/XOR_1/w_n20_n60# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1641 VDD D1 EnAddersub_0/XOR_1/2 EnAddersub_0/XOR_1/w_n20_6# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1642 EnAddersub_0/XOR_1/1 EnAddersub_0/XOR_1/B EnAddersub_0/XOR_1/a_n57_n33# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1643 VDD EnAddersub_0/XOR_1/B EnAddersub_0/XOR_1/1 EnAddersub_0/XOR_1/w_n72_n14# CMOSP w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1644 EnAddersub_0/XOR_1/1 D1 VDD EnAddersub_0/XOR_1/w_n72_n14# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1645 EnAddersub_0/XOR_1/a_n57_n33# D1 GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1646 EnAddersub_0/XOR_1/a_47_n33# EnAddersub_0/XOR_1/2 GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1647 EnAddersub_0/XOR_1/3 EnAddersub_0/XOR_1/B EnAddersub_0/XOR_1/a_n5_n29# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=0 ps=0
+M1648 EnAddersub_0/FA_2/B EnAddersub_0/XOR_2/2 VDD EnAddersub_0/XOR_2/w_32_n14# CMOSP w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1649 EnAddersub_0/XOR_2/2 D1 EnAddersub_0/XOR_2/a_n5_n13# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1650 EnAddersub_0/FA_2/B EnAddersub_0/XOR_2/3 EnAddersub_0/XOR_2/a_47_n33# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1651 VDD EnAddersub_0/XOR_2/3 EnAddersub_0/FA_2/B EnAddersub_0/XOR_2/w_32_n14# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1652 EnAddersub_0/XOR_2/a_n5_n29# EnAddersub_0/XOR_2/1 GND GND CMOSN w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1653 VDD EnAddersub_0/XOR_2/B EnAddersub_0/XOR_2/3 EnAddersub_0/XOR_2/w_n20_n60# CMOSP w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1654 EnAddersub_0/XOR_2/2 EnAddersub_0/XOR_2/1 VDD EnAddersub_0/XOR_2/w_n20_6# CMOSP w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1655 EnAddersub_0/XOR_2/a_n5_n13# EnAddersub_0/XOR_2/1 GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1656 EnAddersub_0/XOR_2/3 EnAddersub_0/XOR_2/1 VDD EnAddersub_0/XOR_2/w_n20_n60# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1657 VDD D1 EnAddersub_0/XOR_2/2 EnAddersub_0/XOR_2/w_n20_6# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1658 EnAddersub_0/XOR_2/1 EnAddersub_0/XOR_2/B EnAddersub_0/XOR_2/a_n57_n33# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1659 VDD EnAddersub_0/XOR_2/B EnAddersub_0/XOR_2/1 EnAddersub_0/XOR_2/w_n72_n14# CMOSP w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1660 EnAddersub_0/XOR_2/1 D1 VDD EnAddersub_0/XOR_2/w_n72_n14# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1661 EnAddersub_0/XOR_2/a_n57_n33# D1 GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1662 EnAddersub_0/XOR_2/a_47_n33# EnAddersub_0/XOR_2/2 GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1663 EnAddersub_0/XOR_2/3 EnAddersub_0/XOR_2/B EnAddersub_0/XOR_2/a_n5_n29# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=0 ps=0
+M1664 EnAddersub_0/FA_3/B EnAddersub_0/XOR_3/2 VDD EnAddersub_0/XOR_3/w_32_n14# CMOSP w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1665 EnAddersub_0/XOR_3/2 D1 EnAddersub_0/XOR_3/a_n5_n13# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1666 EnAddersub_0/FA_3/B EnAddersub_0/XOR_3/3 EnAddersub_0/XOR_3/a_47_n33# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1667 VDD EnAddersub_0/XOR_3/3 EnAddersub_0/FA_3/B EnAddersub_0/XOR_3/w_32_n14# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1668 EnAddersub_0/XOR_3/a_n5_n29# EnAddersub_0/XOR_3/1 GND GND CMOSN w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1669 VDD EnAddersub_0/XOR_3/B EnAddersub_0/XOR_3/3 EnAddersub_0/XOR_3/w_n20_n60# CMOSP w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1670 EnAddersub_0/XOR_3/2 EnAddersub_0/XOR_3/1 VDD EnAddersub_0/XOR_3/w_n20_6# CMOSP w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1671 EnAddersub_0/XOR_3/a_n5_n13# EnAddersub_0/XOR_3/1 GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1672 EnAddersub_0/XOR_3/3 EnAddersub_0/XOR_3/1 VDD EnAddersub_0/XOR_3/w_n20_n60# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1673 VDD D1 EnAddersub_0/XOR_3/2 EnAddersub_0/XOR_3/w_n20_6# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1674 EnAddersub_0/XOR_3/1 EnAddersub_0/XOR_3/B EnAddersub_0/XOR_3/a_n57_n33# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=40 ps=28
+M1675 VDD EnAddersub_0/XOR_3/B EnAddersub_0/XOR_3/1 EnAddersub_0/XOR_3/w_n72_n14# CMOSP w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1676 EnAddersub_0/XOR_3/1 D1 VDD EnAddersub_0/XOR_3/w_n72_n14# CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1677 EnAddersub_0/XOR_3/a_n57_n33# D1 GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1678 EnAddersub_0/XOR_3/a_47_n33# EnAddersub_0/XOR_3/2 GND GND CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1679 EnAddersub_0/XOR_3/3 EnAddersub_0/XOR_3/B EnAddersub_0/XOR_3/a_n5_n29# GND CMOSN w=4 l=2
++  ad=28 pd=22 as=0 ps=0
+C0 EnAddersub_0/FA_2/XOR_0/3 GND 0.15fF
+C1 Y1 GND 0.04fF
+C2 EnComparator_0/XNOR_1/a_n5_n29# GND 0.04fF
+C3 EnAddersub_0/FA_0/AxB EnAddersub_0/FA_0/XOR_1/w_n72_n14# 0.08fF
+C4 Z1 GND 0.20fF
+C5 EnComparator_0/g0 GND 0.07fF
+C6 VDD EnAddersub_0/XOR_2/1 0.43fF
+C7 EnComparator_0/NOT_3/w_n12_11# EnComparator_0/nb3 0.03fF
+C8 EnAddersub_0/FA_3/A EnAddersub_0/Enable_0/AND_7/w_n23_1# 0.04fF
+C9 EnComparator_0/AND_8/w_n23_1# VDD 0.13fF
+C10 EnAddersub_0/XOR_1/w_n20_6# D1 0.08fF
+C11 EnComparator_0/AND_3/a_n13_n14# GND 0.08fF
+C12 EnComparator_0/AND_2/nandout EnComparator_0/nb2 0.14fF
+C13 EnAddersub_0/FA_2/A EnAddersub_0/XOR_2/B 0.01fF
+C14 EnAddersub_0/FA_2/AxB EnAddersub_0/FA_2/XOR_1/w_n20_6# 0.08fF
+C15 D2 EnComparator_0/Enable_0/AND_2/nandout 0.14fF
+C16 EnComparator_0/AND_4/w_n23_1# EnComparator_0/Be0 0.06fF
+C17 EnAddersub_0/FA_3/AND_0/nandout GND 0.13fF
+C18 S0 S1 0.82fF
+C19 EnAddersub_0/Enable_0/AND_4/nandout GND 0.13fF
+C20 VDD EnAddersub_0/FA_3/AxB 1.08fF
+C21 EnComparator_0/Be2 EnComparator_0/Ae1 0.16fF
+C22 EnComparator_0/Be3 EnComparator_0/Ae2 0.16fF
+C23 EnComparator_0/Be1 EnComparator_0/Ae0 0.16fF
+C24 EnAddersub_0/FA_2/AxB EnAddersub_0/FA_2/XOR_1/2 0.08fF
+C25 D1 GND 1.69fF
+C26 EnAddersub_0/FA_3/AB GND 0.24fF
+C27 EnAddersub_0/FA_1/AB EnAddersub_0/FA_1/OR_0/norout 0.21fF
+C28 Z0 VDD 0.08fF
+C29 EnComparator_0/AND_9/nandout EnComparator_0/AND_9/a_n13_n14# 0.03fF
+C30 EnAddersub_0/OR_0/w_n15_2# EnAddersub_0/OR_0/norout 0.03fF
+C31 EnANDing_0/Enable_0/AND_7/w_n23_1# EnANDing_0/B0 0.04fF
+C32 EnComparator_0/AND_2/w_n23_1# EnComparator_0/nba2 0.03fF
+C33 EnComparator_0/AND_3/nandout EnComparator_0/nb3 0.14fF
+C34 EnAddersub_0/Enable_0/AND_7/w_n23_1# B1 0.08fF
+C35 EnAddersub_0/FA_0/XOR_0/1 EnAddersub_0/FA_0/XOR_0/w_n72_n14# 0.02fF
+C36 EnANDing_0/VDD EnANDing_0/B0 0.08fF
+C37 D2 A0 0.31fF
+C38 EnAddersub_0/XOR_1/w_32_n14# EnAddersub_0/XOR_1/2 0.08fF
+C39 EnAddersub_0/OR_0/norout EnAddersub_0/OR_0/w_35_2# 0.10fF
+C40 EnComparator_0/AND_8/a_n13_n14# GND 0.08fF
+C41 EnANDing_0/nandout2 GND 0.13fF
+C42 D2 EnComparator_0/Enable_0/AND_7/nandout 0.14fF
+C43 EnAddersub_0/FA_1/A EnAddersub_0/Enable_0/AND_7/w_n23_1# 0.04fF
+C44 EnComparator_0/Enable_0/AND_3/nandout VDD 0.16fF
+C45 EnComparator_0/AND4_0/w_n43_2# EnComparator_0/AND4_0/nandout 0.06fF
+C46 EnComparator_0/Be2 VDD 0.68fF
+C47 EnAddersub_0/FA_1/AxB EnAddersub_0/FA_1/XOR_1/w_n20_6# 0.08fF
+C48 EnComparator_0/AND4_2/nandout GND 0.06fF
+C49 X1 VDD 0.18fF
+C50 EnComparator_0/AND_4/nandout EnComparator_0/na0 0.14fF
+C51 EnAddersub_0/FA_1/AxB VDD 1.08fF
+C52 EnAddersub_0/FA_0/XOR_0/w_32_n14# EnAddersub_0/FA_0/XOR_0/3 0.07fF
+C53 EnAddersub_0/FA_1/AxB EnAddersub_0/FA_1/XOR_1/2 0.08fF
+C54 EnComparator_0/XNOR_0/a_47_n33# GND 0.04fF
+C55 EnANDing_0/Enable_0/AND_7/w_n23_1# D3 0.67fF
+C56 EnComparator_0/nba2 VDD 0.19fF
+C57 EnAddersub_0/Enable_0/AND_6/a_n13_n14# GND 0.08fF
+C58 EnComparator_0/l1 EnComparator_0/l0 0.04fF
+C59 Decoder_0/nandout2 VDD 0.16fF
+C60 EnAddersub_0/XOR_0/w_32_n14# EnAddersub_0/XOR_0/3 0.07fF
+C61 EnAddersub_0/FA_2/AB EnAddersub_0/C3 0.01fF
+C62 VDD B2 0.39fF
+C63 EnAddersub_0/FA_0/XOR_1/w_n72_n14# D1 0.08fF
+C64 EnAddersub_0/Enable_0/AND_7/nandout EnAddersub_0/Enable_0/AND_7/a_n13_n14# 0.03fF
+C65 EnComparator_0/XNOR_2/w_n20_6# VDD 0.09fF
+C66 EnComparator_0/Be1 EnComparator_0/Be2 0.17fF
+C67 EnComparator_0/Be0 EnComparator_0/Be3 0.15fF
+C68 EnAddersub_0/Enable_0/AND_7/w_n23_1# EnAddersub_0/XOR_0/B 0.04fF
+C69 EnANDing_0/VDD Z3 0.04fF
+C70 EnAddersub_0/FA_1/XOR_0/w_n20_6# EnAddersub_0/FA_1/A 0.08fF
+C71 VDD EnAddersub_0/FA_3/XOR_0/w_n20_6# 0.09fF
+C72 EnComparator_0/Enable_0/AND_7/w_n23_1# A2 0.08fF
+C73 EnComparator_0/AND_2/w_n23_1# EnComparator_0/AND_2/nandout 0.11fF
+C74 EnComparator_0/AND_7/w_n23_1# EnComparator_0/l3 0.03fF
+C75 EnAddersub_0/XOR_2/w_n20_6# EnAddersub_0/XOR_2/1 0.07fF
+C76 EnComparator_0/l3 VDD 0.08fF
+C77 EnANDing_0/nandout0 GND 0.13fF
+C78 EnComparator_0/XNOR_3/w_n20_6# VDD 0.09fF
+C79 EnAddersub_0/FA_3/B GND 1.40fF
+C80 EnAddersub_0/XOR_2/w_n20_n60# EnAddersub_0/XOR_2/3 0.02fF
+C81 EnAddersub_0/FA_2/XOR_1/3 GND 0.15fF
+C82 EnComparator_0/Be3 EnComparator_0/XNOR_3/1 0.08fF
+C83 EnANDing_0/Enable_0/AND_7/w_n23_1# B1 0.08fF
+C84 EnComparator_0/Ae3 EnComparator_0/XNOR_3/w_n72_n14# 0.08fF
+C85 EnComparator_0/Be0 EnComparator_0/NOT_0/w_n12_11# 0.07fF
+C86 EnComparator_0/AND_9/w_n23_1# EnComparator_0/eq3 0.08fF
+C87 EnAddersub_0/XOR_2/B EnAddersub_0/XOR_2/1 0.08fF
+C88 EnComparator_0/na2 EnComparator_0/Be2 0.02fF
+C89 EnAddersub_0/FA_3/XOR_0/a_47_n33# GND 0.04fF
+C90 EnAddersub_0/FA_3/XOR_1/3 EnAddersub_0/C3 0.08fF
+C91 VDD EnAddersub_0/FA_3/XOR_1/w_n20_n60# 0.09fF
+C92 EnAddersub_0/FA_0/AxB VDD 1.08fF
+C93 EnAddersub_0/FA_3/AND_1/a_n13_n14# GND 0.08fF
+C94 EnAddersub_0/FA_0/OR_0/w_35_2# VDD 0.05fF
+C95 VDD EnAddersub_0/XOR_3/B 0.57fF
+C96 EnComparator_0/NOT_4/w_n12_11# VDD 0.06fF
+C97 D3 B1 0.05fF
+C98 EnComparator_0/Ae3 EnComparator_0/XNOR_3/2 0.08fF
+C99 EnAddersub_0/XOR_0/w_n20_n60# EnAddersub_0/XOR_0/B 0.08fF
+C100 EnComparator_0/AND4_1/a_n27_n20# GND 0.03fF
+C101 EnComparator_0/AND_2/nandout VDD 0.16fF
+C102 VDD Y3 0.08fF
+C103 EnComparator_0/Enable_0/AND_3/nandout EnComparator_0/Enable_0/AND_3/a_n13_n14# 0.03fF
+C104 A0 B2 0.22fF
+C105 EnAddersub_0/FA_1/B GND 1.40fF
+C106 VDD A3 0.39fF
+C107 Decoder_0/w_n8_70# S0 0.07fF
+C108 EnAddersub_0/FA_3/AND_0/a_n13_n14# GND 0.08fF
+C109 EnComparator_0/eq0 EnComparator_0/eq1 0.11fF
+C110 EnAddersub_0/FA_0/XOR_1/3 GND 0.15fF
+C111 EnAddersub_0/Enable_0/AND_7/w_n23_1# EnAddersub_0/Enable_0/AND_7/nandout 0.11fF
+C112 EnAddersub_0/XOR_3/B EnAddersub_0/XOR_3/w_n72_n14# 0.07fF
+C113 VDD EnAddersub_0/OR_0/Y 0.63fF
+C114 EnAddersub_0/FA_1/XOR_0/a_47_n33# GND 0.04fF
+C115 S0 VDD 1.10fF
+C116 EnAddersub_0/FA_2/XOR_1/3 EnAddersub_0/C2 0.08fF
+C117 EnAddersub_0/FA_1/XOR_1/w_n20_n60# VDD 0.09fF
+C118 EnComparator_0/AND_7/w_n23_1# EnComparator_0/AND_7/nandout 0.11fF
+C119 EnAddersub_0/FA_1/AND_1/a_n13_n14# GND 0.08fF
+C120 EnComparator_0/AND_7/nandout VDD 0.16fF
+C121 VDD EnAddersub_0/XOR_1/w_n20_n60# 0.09fF
+C122 EnAddersub_0/XOR_1/3 GND 0.15fF
+C123 EnAddersub_0/Enable_0/AND_7/w_n23_1# A2 0.08fF
+C124 EnAddersub_0/FA_3/AND_1/w_n23_1# EnAddersub_0/FA_3/AxB 0.08fF
+C125 VDD EnAddersub_0/FA_2/XOR_0/3 0.05fF
+C126 EnComparator_0/l1 GND 0.14fF
+C127 EnANDing_0/A1 EnANDing_0/B3 0.01fF
+C128 EnANDing_0/Enable_0/AND_7/w_n23_1# EnANDing_0/Enable_0/AND_6/nandout 0.11fF
+C129 EnAddersub_0/FA_2/XOR_0/w_n20_n60# EnAddersub_0/FA_2/XOR_0/1 0.07fF
+C130 Y1 VDD 0.05fF
+C131 EnComparator_0/g3 EnComparator_0/eq3 0.08fF
+C132 EnComparator_0/g0 VDD 0.03fF
+C133 B3 B0 0.22fF
+C134 Z1 VDD 0.08fF
+C135 EnComparator_0/AND3_0/w_35_2# EnComparator_0/AND3_0/nandout 0.11fF
+C136 A1 B3 0.22fF
+C137 EnANDing_0/A1 GND 0.22fF
+C138 Decoder_0/ns1 Decoder_0/nandout1 0.14fF
+C139 EnComparator_0/Ae3 A2 0.03fF
+C140 EnAddersub_0/FA_3/AND_0/nandout VDD 0.16fF
+C141 EnANDing_0/Enable_0/AND_6/nandout D3 0.14fF
+C142 EnAddersub_0/FA_1/AND_0/a_n13_n14# GND 0.08fF
+C143 EnComparator_0/OR4_0/w_n43_2# EnComparator_0/OR4_0/a_n27_10# 0.01fF
+C144 VDD EnAddersub_0/Enable_0/AND_4/nandout 0.16fF
+C145 EnAddersub_0/FA_0/XOR_0/a_n57_n33# GND 0.04fF
+C146 EnComparator_0/OR4_1/w_n43_2# EnComparator_0/OR4_1/a_1_10# 0.01fF
+C147 EnAddersub_0/FA_3/AB VDD 0.09fF
+C148 EnComparator_0/AND_0/w_n23_1# EnComparator_0/nb0 0.08fF
+C149 VDD D1 4.42fF
+C150 EnAddersub_0/FA_3/XOR_0/w_n20_6# EnAddersub_0/FA_3/XOR_0/1 0.07fF
+C151 EnAddersub_0/FA_1/XOR_1/3 EnAddersub_0/C1 0.08fF
+C152 EnComparator_0/Enable_0/AND_7/w_n23_1# EnComparator_0/Ae2 0.04fF
+C153 EnComparator_0/OR4_1/norout X1 0.03fF
+C154 A3 A0 0.22fF
+C155 EnAddersub_0/FA_2/AND_1/w_n23_1# EnAddersub_0/FA_2/AxB 0.08fF
+C156 EnAddersub_0/FA_0/A EnAddersub_0/Enable_0/AND_3/nandout 0.07fF
+C157 EnComparator_0/g3 EnComparator_0/eq2 0.08fF
+C158 EnComparator_0/AND4_2/w_n43_2# VDD 0.16fF
+C159 EnAddersub_0/FA_0/XOR_0/a_n5_n29# GND 0.04fF
+C160 EnANDing_0/Enable_0/AND_7/w_n23_1# EnANDing_0/A2 0.04fF
+C161 EnComparator_0/eq1 EnComparator_0/eq3 0.15fF
+C162 EnComparator_0/AND4_0/a_n13_n20# EnComparator_0/eq2 0.05fF
+C163 EnANDing_0/nandout2 VDD 0.16fF
+C164 EnComparator_0/AND_4/nandout EnComparator_0/nab0 0.04fF
+C165 EnAddersub_0/OR_0/Y A0 0.13fF
+C166 EnAddersub_0/XOR_3/w_n20_6# EnAddersub_0/XOR_3/1 0.07fF
+C167 EnAddersub_0/XOR_3/w_n72_n14# D1 0.08fF
+C168 EnANDing_0/VDD EnANDing_0/A2 0.08fF
+C169 EnAddersub_0/XOR_1/B B0 0.03fF
+C170 EnANDing_0/Enable_0/AND_0/a_n13_n14# GND 0.08fF
+C171 EnComparator_0/XNOR_1/xorout GND 0.04fF
+C172 EnComparator_0/Ae3 EnComparator_0/nb3 0.02fF
+C173 EnAddersub_0/FA_3/XOR_1/a_47_n33# GND 0.04fF
+C174 EnAddersub_0/FA_0/A GND 0.46fF
+C175 EnAddersub_0/XOR_3/w_n20_n60# EnAddersub_0/XOR_3/3 0.02fF
+C176 EnAddersub_0/FA_2/XOR_0/w_n20_6# EnAddersub_0/FA_2/XOR_0/1 0.07fF
+C177 EnANDing_0/Enable_0/AND_7/w_n23_1# EnANDing_0/Enable_0/AND_1/nandout 0.11fF
+C178 EnComparator_0/AND4_0/a_1_n20# EnComparator_0/eq1 0.05fF
+C179 EnANDing_0/A2 Z3 0.03fF
+C180 EnAddersub_0/FA_3/OR_0/w_35_2# C 0.03fF
+C181 EnComparator_0/g2 EnComparator_0/eq2 0.09fF
+C182 EnComparator_0/g0 EnComparator_0/AND4_0/w_35_2# 0.03fF
+C183 EnAddersub_0/C3 GND 1.71fF
+C184 Decoder_0/nandout0 Decoder_0/a_79_n14# 0.03fF
+C185 EnANDing_0/Enable_0/AND_7/w_n23_1# A2 0.08fF
+C186 EnComparator_0/OR4_1/norout EnComparator_0/l3 0.21fF
+C187 EnAddersub_0/FA_1/AND_1/w_n23_1# EnAddersub_0/FA_1/AxB 0.08fF
+C188 EnANDing_0/Enable_0/AND_1/a_n13_n14# GND 0.08fF
+C189 EnComparator_0/Enable_0/AND_5/nandout GND 0.13fF
+C190 EnComparator_0/eq1 EnComparator_0/eq2 0.27fF
+C191 EnComparator_0/Be3 GND 1.73fF
+C192 EnANDing_0/Enable_0/AND_1/nandout D3 0.14fF
+C193 EnAddersub_0/FA_1/XOR_0/w_n20_n60# EnAddersub_0/FA_1/XOR_0/3 0.02fF
+C194 EnAddersub_0/FA_0/XOR_0/1 EnAddersub_0/FA_0/B 0.08fF
+C195 EnComparator_0/AND3_1/nandout EnComparator_0/l1 0.03fF
+C196 EnAddersub_0/FA_2/XOR_0/2 GND 0.04fF
+C197 EnComparator_0/na3 EnComparator_0/AND_7/nandout 0.14fF
+C198 EnANDing_0/Enable_0/AND_5/a_n13_n14# GND 0.08fF
+C199 D3 A2 0.13fF
+C200 EnComparator_0/XNOR_1/1 GND 0.26fF
+C201 VDD EnAddersub_0/XOR_2/w_n20_n60# 0.09fF
+C202 EnComparator_0/NOT_7/w_n12_11# EnComparator_0/Ae3 0.07fF
+C203 EnAddersub_0/FA_2/XOR_0/a_n57_n33# GND 0.04fF
+C204 EnComparator_0/Enable_0/AND_0/a_n13_n14# GND 0.08fF
+C205 EnComparator_0/g3 GND 0.16fF
+C206 VDD EnAddersub_0/FA_2/XOR_1/w_32_n14# 0.09fF
+C207 EnComparator_0/Be0 EnComparator_0/Enable_0/AND_7/w_n23_1# 0.04fF
+C208 EnAddersub_0/FA_1/XOR_1/a_47_n33# GND 0.04fF
+C209 EnANDing_0/nandout0 VDD 0.16fF
+C210 EnComparator_0/Enable_0/AND_7/w_n23_1# EnComparator_0/Enable_0/AND_1/nandout 0.11fF
+C211 EnComparator_0/AND_8/nandout EnComparator_0/eq3 0.14fF
+C212 EnAddersub_0/FA_0/XOR_0/3 GND 0.15fF
+C213 EnComparator_0/AND4_0/a_n13_n20# GND 0.03fF
+C214 EnAddersub_0/FA_0/AB EnAddersub_0/FA_0/OR_0/w_n15_2# 0.08fF
+C215 EnANDing_0/Enable_0/AND_7/w_n23_1# EnANDing_0/Enable_0/AND_4/nandout 0.11fF
+C216 Decoder_0/w_32_70# S1 0.10fF
+C217 EnAddersub_0/FA_3/A A2 0.03fF
+C218 VDD EnAddersub_0/FA_3/B 0.69fF
+C219 B3 GND 0.07fF
+C220 VDD EnAddersub_0/FA_2/XOR_1/3 0.05fF
+C221 EnAddersub_0/XOR_3/w_32_n14# GND 0.04fF
+C222 EnAddersub_0/C1 GND 2.48fF
+C223 EnANDing_0/B2 EnANDing_0/B3 0.24fF
+C224 EnComparator_0/AND_9/nandout EnComparator_0/l2 0.04fF
+C225 EnComparator_0/XNOR_0/a_n5_n13# GND 0.04fF
+C226 EnAddersub_0/XOR_2/w_n20_6# D1 0.08fF
+C227 EnANDing_0/Enable_0/AND_4/nandout D3 0.14fF
+C228 EnComparator_0/AND4_1/w_35_2# EnComparator_0/AND4_1/nandout 0.11fF
+C229 EnANDing_0/B2 GND 0.25fF
+C230 EnComparator_0/OR4_1/w_n43_2# EnComparator_0/l0 0.08fF
+C231 EnAddersub_0/C2 EnAddersub_0/C3 0.19fF
+C232 EnAddersub_0/XOR_3/3 GND 0.15fF
+C233 EnAddersub_0/Enable_0/AND_0/nandout EnAddersub_0/Enable_0/AND_7/w_n23_1# 0.11fF
+C234 EnComparator_0/Ae3 EnComparator_0/Ae2 1.53fF
+C235 EnComparator_0/AND_2/nandout EnComparator_0/AND_2/a_n13_n14# 0.03fF
+C236 C GND 0.08fF
+C237 EnAddersub_0/XOR_2/2 D1 0.08fF
+C238 EnComparator_0/Enable_0/AND_4/a_n13_n14# GND 0.08fF
+C239 EnComparator_0/g2 GND 0.16fF
+C240 EnComparator_0/Enable_0/AND_7/w_n23_1# EnComparator_0/Enable_0/AND_6/nandout 0.11fF
+C241 VDD EnAddersub_0/FA_3/XOR_0/w_n72_n14# 0.08fF
+C242 EnComparator_0/AND3_0/a_n13_n20# EnComparator_0/eq3 0.05fF
+C243 A2 B1 0.22fF
+C244 EnAddersub_0/XOR_2/B D1 0.08fF
+C245 EnAddersub_0/FA_0/XOR_1/w_32_n14# VDD 0.09fF
+C246 EnComparator_0/eq1 GND 0.35fF
+C247 EnAddersub_0/FA_1/B VDD 0.69fF
+C248 EnComparator_0/XNOR_1/w_32_n14# VDD 0.09fF
+C249 EnComparator_0/Be0 EnComparator_0/na0 0.02fF
+C250 EnComparator_0/AND3_1/w_35_2# EnComparator_0/l1 0.03fF
+C251 EnAddersub_0/FA_0/XOR_1/3 VDD 0.05fF
+C252 EnANDing_0/nandout1 GND 0.13fF
+C253 EnAddersub_0/XOR_1/B GND 1.55fF
+C254 EnAddersub_0/FA_1/AND_0/nandout EnAddersub_0/FA_1/B 0.14fF
+C255 EnComparator_0/XNOR_1/xorout EnComparator_0/XNOR_1/w_78_n14# 0.06fF
+C256 EnComparator_0/Enable_0/AND_7/w_n23_1# B0 0.08fF
+C257 EnComparator_0/AND_3/nandout GND 0.13fF
+C258 Decoder_0/ns0 S0 0.08fF
+C259 EnAddersub_0/C1 EnAddersub_0/C2 0.25fF
+C260 EnAddersub_0/OR_0/Y EnAddersub_0/Enable_0/AND_5/nandout 0.14fF
+C261 EnAddersub_0/FA_0/AND_1/nandout GND 0.13fF
+C262 EnComparator_0/Enable_0/AND_7/w_n23_1# A1 0.08fF
+C263 EnAddersub_0/Enable_0/AND_7/nandout EnAddersub_0/XOR_0/B 0.07fF
+C264 VDD EnAddersub_0/XOR_1/3 0.05fF
+C265 EnComparator_0/l1 VDD 0.03fF
+C266 EnAddersub_0/FA_3/XOR_1/w_n20_n60# EnAddersub_0/FA_3/XOR_1/1 0.07fF
+C267 Z2 EnANDing_0/nandout2 0.07fF
+C268 EnAddersub_0/FA_1/XOR_0/w_n72_n14# VDD 0.08fF
+C269 EnComparator_0/XNOR_0/xorout EnComparator_0/XNOR_0/3 0.08fF
+C270 EnAddersub_0/Enable_0/AND_2/nandout EnAddersub_0/OR_0/Y 0.14fF
+C271 VDD EnAddersub_0/FA_2/OR_0/w_35_2# 0.05fF
+C272 EnANDing_0/Enable_0/AND_7/w_n23_1# EnANDing_0/Enable_0/AND_2/nandout 0.11fF
+C273 EnComparator_0/AND_4/w_n23_1# VDD 0.12fF
+C274 EnAddersub_0/FA_0/AND_0/nandout GND 0.13fF
+C275 EnANDing_0/A1 VDD 0.16fF
+C276 EnComparator_0/AND4_1/w_35_2# VDD 0.06fF
+C277 VDD EnAddersub_0/OR_0/w_n15_2# 0.07fF
+C278 EnAddersub_0/FA_3/XOR_0/w_n20_n60# EnAddersub_0/FA_3/XOR_0/3 0.02fF
+C279 EnComparator_0/Be0 EnComparator_0/Ae3 0.16fF
+C280 D3 EnANDing_0/Enable_0/AND_2/nandout 0.14fF
+C281 EnComparator_0/XNOR_3/w_78_n14# EnComparator_0/eq3 0.03fF
+C282 EnComparator_0/AND_8/nandout GND 0.13fF
+C283 EnComparator_0/AND_7/nandout EnComparator_0/AND_7/a_n13_n14# 0.03fF
+C284 VDD EnAddersub_0/OR_0/w_35_2# 0.05fF
+C285 EnAddersub_0/Enable_0/AND_1/nandout EnAddersub_0/Enable_0/AND_1/a_n13_n14# 0.03fF
+C286 EnAddersub_0/FA_0/OR_0/w_n15_2# EnAddersub_0/FA_0/OR_0/a_1_10# 0.01fF
+C287 EnComparator_0/AND_0/w_n23_1# EnComparator_0/nba0 0.03fF
+C288 EnAddersub_0/FA_2/XOR_1/2 GND 0.04fF
+C289 EnAddersub_0/FA_1/AND_0/nandout EnAddersub_0/FA_1/AND_0/a_n13_n14# 0.03fF
+C290 EnComparator_0/Be3 EnComparator_0/XNOR_3/w_n20_n60# 0.08fF
+C291 Decoder_0/ns0 D1 0.03fF
+C292 EnAddersub_0/XOR_2/a_47_n33# GND 0.04fF
+C293 EnAddersub_0/XOR_2/B EnAddersub_0/XOR_2/w_n20_n60# 0.08fF
+C294 EnComparator_0/AND3_1/w_n29_2# EnComparator_0/nab1 0.08fF
+C295 EnAddersub_0/FA_3/XOR_0/a_n5_n29# GND 0.04fF
+C296 VDD EnAddersub_0/FA_3/XOR_1/w_n72_n14# 0.08fF
+C297 EnAddersub_0/FA_2/XOR_1/a_n57_n33# GND 0.04fF
+C298 EnComparator_0/XNOR_2/w_78_n14# EnComparator_0/eq2 0.03fF
+C299 EnAddersub_0/FA_2/XOR_1/w_n20_n60# EnAddersub_0/FA_2/XOR_1/1 0.07fF
+C300 EnComparator_0/AND_9/w_n23_1# VDD 0.13fF
+C301 EnComparator_0/AND_4/a_n13_n14# GND 0.08fF
+C302 EnAddersub_0/FA_2/A EnAddersub_0/XOR_3/B 0.01fF
+C303 D2 EnComparator_0/Enable_0/AND_3/nandout 0.14fF
+C304 EnAddersub_0/FA_3/XOR_0/1 EnAddersub_0/FA_3/B 0.08fF
+C305 X2 GND 0.07fF
+C306 EnComparator_0/eq0 EnComparator_0/XNOR_0/xorout 0.03fF
+C307 VDD EnAddersub_0/XOR_0/w_32_n14# 0.09fF
+C308 Z1 EnANDing_0/A0 0.03fF
+C309 EnAddersub_0/Enable_0/AND_6/nandout GND 0.13fF
+C310 EnAddersub_0/FA_0/AB GND 0.24fF
+C311 EnComparator_0/Be2 EnComparator_0/Ae0 0.16fF
+C312 EnComparator_0/Be3 EnComparator_0/Ae1 0.16fF
+C313 EnComparator_0/Enable_0/AND_3/nandout EnComparator_0/Ae0 0.07fF
+C314 EnComparator_0/XNOR_1/xorout VDD 0.07fF
+C315 EnComparator_0/AND3_1/w_n29_2# EnComparator_0/eq3 0.10fF
+C316 EnANDing_0/A2 EnANDing_0/Enable_0/AND_1/nandout 0.07fF
+C317 EnComparator_0/AND3_0/a_n13_n20# GND 0.03fF
+C318 EnAddersub_0/Enable_0/AND_0/nandout EnAddersub_0/FA_3/A 0.07fF
+C319 EnANDing_0/B1 EnANDing_0/A1 0.02fF
+C320 EnAddersub_0/FA_3/AxBandC GND 0.08fF
+C321 EnAddersub_0/FA_0/A VDD 2.20fF
+C322 EnAddersub_0/FA_3/AND_1/nandout EnAddersub_0/FA_3/AND_1/a_n13_n14# 0.03fF
+C323 EnComparator_0/AND4_1/w_n43_2# EnComparator_0/eq1 0.08fF
+C324 Decoder_0/nandout2 D2 0.07fF
+C325 EnAddersub_0/Enable_0/AND_7/w_n23_1# B0 0.08fF
+C326 EnAddersub_0/FA_0/XOR_1/2 GND 0.04fF
+C327 EnAddersub_0/XOR_0/w_n20_n60# EnAddersub_0/XOR_0/3 0.02fF
+C328 EnAddersub_0/Enable_0/AND_2/a_n13_n14# GND 0.08fF
+C329 EnANDing_0/nandout3 EnANDing_0/VDD 0.11fF
+C330 EnComparator_0/eq1 EnComparator_0/XNOR_1/w_78_n14# 0.03fF
+C331 D2 B2 0.22fF
+C332 EnAddersub_0/XOR_1/w_n20_6# EnAddersub_0/XOR_1/2 0.02fF
+C333 EnANDing_0/A1 A0 0.03fF
+C334 A1 EnAddersub_0/Enable_0/AND_7/w_n23_1# 0.08fF
+C335 EnAddersub_0/FA_3/XOR_0/w_n72_n14# EnAddersub_0/FA_3/XOR_0/1 0.02fF
+C336 VDD EnAddersub_0/C3 0.79fF
+C337 EnAddersub_0/FA_1/XOR_0/a_n5_n29# GND 0.04fF
+C338 EnComparator_0/AND_9/a_n13_n14# GND 0.08fF
+C339 Decoder_0/w_32_70# VDD 0.05fF
+C340 EnAddersub_0/FA_1/XOR_1/w_n72_n14# VDD 0.08fF
+C341 EnComparator_0/AND4_1/nandout EnComparator_0/eq1 0.17fF
+C342 EnComparator_0/AND_7/w_n23_1# EnComparator_0/Be3 0.06fF
+C343 EnAddersub_0/Enable_0/AND_4/nandout EnAddersub_0/Enable_0/AND_4/a_n13_n14# 0.03fF
+C344 EnAddersub_0/FA_0/XOR_1/a_n57_n33# GND 0.04fF
+C345 EnAddersub_0/FA_1/XOR_1/w_n20_n60# EnAddersub_0/FA_1/XOR_1/1 0.07fF
+C346 EnAddersub_0/FA_0/A EnAddersub_0/FA_0/XOR_0/2 0.08fF
+C347 Decoder_0/nandout3 D3 0.07fF
+C348 EnComparator_0/Enable_0/AND_5/nandout VDD 0.16fF
+C349 EnComparator_0/Be3 VDD 0.68fF
+C350 EnAddersub_0/FA_0/OR_0/w_n15_2# EnAddersub_0/FA_0/OR_0/norout 0.03fF
+C351 VDD EnAddersub_0/FA_2/XOR_0/2 0.28fF
+C352 EnAddersub_0/FA_2/XOR_0/1 EnAddersub_0/FA_2/B 0.08fF
+C353 EnANDing_0/nandout3 Z3 0.07fF
+C354 EnAddersub_0/XOR_1/2 GND 0.12fF
+C355 EnAddersub_0/FA_2/XOR_0/w_32_n14# VDD 0.09fF
+C356 EnComparator_0/XNOR_1/1 VDD 0.43fF
+C357 EnComparator_0/AND_0/w_n23_1# EnComparator_0/AND_0/nandout 0.11fF
+C358 EnComparator_0/OR4_0/w_n43_2# VDD 0.10fF
+C359 EnComparator_0/nba0 EnComparator_0/AND4_0/w_n43_2# 0.08fF
+C360 EnComparator_0/nba2 EnComparator_0/AND_8/w_n23_1# 0.06fF
+C361 EnComparator_0/AND_5/w_n23_1# EnComparator_0/nab1 0.03fF
+C362 EnComparator_0/AND3_1/w_n29_2# EnComparator_0/eq2 0.10fF
+C363 EnANDing_0/Enable_0/AND_5/nandout EnANDing_0/Enable_0/AND_5/a_n13_n14# 0.03fF
+C364 EnAddersub_0/XOR_1/a_n57_n33# GND 0.04fF
+C365 EnComparator_0/g3 VDD 0.17fF
+C366 EnAddersub_0/Enable_0/AND_7/a_n13_n14# GND 0.08fF
+C367 EnAddersub_0/FA_1/AxBandC GND 0.08fF
+C368 EnAddersub_0/FA_0/XOR_0/3 VDD 0.05fF
+C369 EnAddersub_0/FA_2/AND_1/nandout EnAddersub_0/FA_2/AND_1/a_n13_n14# 0.03fF
+C370 EnComparator_0/OR4_0/w_n43_2# EnComparator_0/OR4_0/norout 0.03fF
+C371 EnAddersub_0/FA_0/A EnAddersub_0/FA_0/XOR_0/w_n72_n14# 0.08fF
+C372 EnComparator_0/XNOR_2/3 GND 0.15fF
+C373 VDD B3 0.39fF
+C374 EnComparator_0/OR4_1/w_n43_2# EnComparator_0/OR4_1/a_n27_10# 0.01fF
+C375 EnComparator_0/NOT_0/w_n12_11# VDD 0.06fF
+C376 EnAddersub_0/FA_2/A D1 0.07fF
+C377 VDD EnAddersub_0/XOR_3/w_32_n14# 0.09fF
+C378 EnAddersub_0/FA_2/XOR_0/w_n72_n14# EnAddersub_0/FA_2/XOR_0/1 0.02fF
+C379 EnAddersub_0/C1 VDD 0.79fF
+C380 EnComparator_0/OR4_0/norout EnComparator_0/g3 0.21fF
+C381 VDD EnAddersub_0/FA_3/OR_0/w_n15_2# 0.07fF
+C382 EnComparator_0/Be1 EnComparator_0/Be3 0.15fF
+C383 EnAddersub_0/FA_0/XOR_1/w_n20_n60# EnAddersub_0/FA_0/XOR_1/1 0.07fF
+C384 EnANDing_0/B2 VDD 0.26fF
+C385 EnComparator_0/XNOR_2/a_47_n33# GND 0.04fF
+C386 VDD EnAddersub_0/XOR_3/3 0.05fF
+C387 EnAddersub_0/FA_1/XOR_0/1 EnAddersub_0/FA_1/B 0.08fF
+C388 EnComparator_0/Ae2 EnComparator_0/XNOR_2/w_n72_n14# 0.08fF
+C389 EnANDing_0/B2 EnANDing_0/Enable_0/AND_5/nandout 0.07fF
+C390 EnComparator_0/Be1 EnComparator_0/XNOR_1/1 0.08fF
+C391 EnComparator_0/nab2 EnComparator_0/AND_9/w_n23_1# 0.06fF
+C392 VDD C 0.07fF
+C393 EnComparator_0/Ae0 EnComparator_0/NOT_4/w_n12_11# 0.07fF
+C394 EnComparator_0/XNOR_3/3 GND 0.15fF
+C395 EnComparator_0/g2 VDD 0.08fF
+C396 EnComparator_0/NOT_3/w_n12_11# VDD 0.06fF
+C397 EnComparator_0/Enable_0/AND_1/nandout EnComparator_0/Enable_0/AND_1/a_n13_n14# 0.03fF
+C398 Z2 EnANDing_0/A1 0.03fF
+C399 EnAddersub_0/Enable_0/AND_1/nandout GND 0.13fF
+C400 EnComparator_0/Ae2 EnComparator_0/XNOR_2/2 0.08fF
+C401 EnComparator_0/eq1 VDD 0.26fF
+C402 EnComparator_0/XNOR_0/xorout EnComparator_0/XNOR_0/w_78_n14# 0.06fF
+C403 D2 A3 0.31fF
+C404 EnComparator_0/na0 GND 0.16fF
+C405 EnComparator_0/XNOR_3/a_47_n33# GND 0.04fF
+C406 EnAddersub_0/FA_1/AND_1/nandout EnAddersub_0/FA_1/AND_1/a_n13_n14# 0.03fF
+C407 EnANDing_0/Enable_0/AND_7/w_n23_1# B0 0.08fF
+C408 EnComparator_0/OR4_1/norout EnComparator_0/l1 0.19fF
+C409 EnComparator_0/AND4_0/w_n43_2# EnComparator_0/eq3 0.08fF
+C410 EnComparator_0/OR4_0/norout EnComparator_0/g2 0.19fF
+C411 VDD EnAddersub_0/XOR_0/w_n72_n14# 0.09fF
+C412 EnAddersub_0/Enable_0/AND_7/w_n23_1# EnAddersub_0/Enable_0/AND_3/nandout 0.11fF
+C413 EnAddersub_0/FA_3/XOR_1/a_n5_n29# GND 0.04fF
+C414 EnANDing_0/Enable_0/AND_7/w_n23_1# A1 0.08fF
+C415 S0 D2 0.03fF
+C416 EnAddersub_0/FA_1/XOR_0/w_n72_n14# EnAddersub_0/FA_1/XOR_0/1 0.02fF
+C417 EnANDing_0/nandout1 VDD 0.16fF
+C418 EnAddersub_0/FA_1/OR_0/w_n15_2# VDD 0.07fF
+C419 EnComparator_0/AND4_1/nandout X2 0.03fF
+C420 EnAddersub_0/FA_3/AB EnAddersub_0/FA_3/OR_0/norout 0.21fF
+C421 EnComparator_0/AND_5/w_n23_1# EnComparator_0/AND_5/nandout 0.11fF
+C422 EnAddersub_0/FA_1/AB EnAddersub_0/C1 0.17fF
+C423 VDD EnAddersub_0/XOR_1/B 0.58fF
+C424 EnAddersub_0/FA_3/OR_0/w_n15_2# EnAddersub_0/FA_3/OR_0/a_1_10# 0.01fF
+C425 D3 B0 0.13fF
+C426 EnAddersub_0/XOR_0/a_n57_n33# GND 0.04fF
+C427 EnComparator_0/AND4_0/nandout EnComparator_0/eq3 0.17fF
+C428 Decoder_0/nandout1 Decoder_0/a_33_n14# 0.03fF
+C429 EnComparator_0/AND_3/nandout VDD 0.16fF
+C430 EnAddersub_0/FA_0/AND_1/nandout VDD 0.16fF
+C431 D3 A1 0.13fF
+C432 Decoder_0/VDD D3 0.04fF
+C433 A0 B3 0.22fF
+C434 EnAddersub_0/FA_2/XOR_0/1 GND 0.18fF
+C435 EnComparator_0/AND4_2/a_1_n20# GND 0.03fF
+C436 EnANDing_0/B2 EnANDing_0/B1 0.01fF
+C437 EnComparator_0/na3 EnComparator_0/Be3 0.02fF
+C438 EnAddersub_0/FA_0/A EnAddersub_0/XOR_2/B 0.00fF
+C439 EnAddersub_0/FA_2/AND_1/nandout GND 0.13fF
+C440 VDD EnAddersub_0/XOR_2/w_n72_n14# 0.09fF
+C441 EnAddersub_0/FA_0/AND_0/nandout VDD 0.16fF
+C442 EnComparator_0/XNOR_1/w_n72_n14# GND 0.09fF
+C443 EnAddersub_0/FA_0/AND_0/nandout EnAddersub_0/FA_0/AND_0/a_n13_n14# 0.03fF
+C444 EnComparator_0/AND4_0/w_n43_2# EnComparator_0/eq2 0.08fF
+C445 Decoder_0/ns1 Decoder_0/VDD 0.17fF
+C446 EnAddersub_0/FA_2/XOR_0/a_n5_n13# GND 0.04fF
+C447 EnComparator_0/Ae3 GND 1.12fF
+C448 EnAddersub_0/FA_3/AND_1/nandout EnAddersub_0/C3 0.14fF
+C449 VDD EnAddersub_0/FA_2/XOR_1/w_n20_6# 0.09fF
+C450 EnAddersub_0/FA_1/XOR_1/a_n5_n29# GND 0.04fF
+C451 EnComparator_0/XNOR_2/w_n72_n14# EnComparator_0/XNOR_2/1 0.02fF
+C452 EnAddersub_0/FA_0/AxBandC EnAddersub_0/FA_0/AND_1/nandout 0.04fF
+C453 EnAddersub_0/FA_2/AB EnAddersub_0/FA_2/OR_0/norout 0.21fF
+C454 EnComparator_0/AND4_0/nandout EnComparator_0/eq2 0.17fF
+C455 EnComparator_0/AND_8/nandout VDD 0.16fF
+C456 VDD EnAddersub_0/FA_2/XOR_1/2 0.28fF
+C457 EnAddersub_0/FA_2/OR_0/w_n15_2# EnAddersub_0/FA_2/OR_0/a_1_10# 0.01fF
+C458 VDD EnAddersub_0/XOR_1/w_n72_n14# 0.09fF
+C459 EnAddersub_0/FA_1/AB EnAddersub_0/FA_1/OR_0/w_n15_2# 0.08fF
+C460 EnAddersub_0/FA_0/OR_0/norout GND 0.11fF
+C461 EnComparator_0/Enable_0/AND_6/nandout EnComparator_0/Enable_0/AND_6/a_n13_n14# 0.03fF
+C462 EnComparator_0/XNOR_2/w_n20_n60# EnComparator_0/XNOR_2/3 0.02fF
+C463 EnComparator_0/XNOR_2/w_78_n14# EnComparator_0/XNOR_2/xorout 0.06fF
+C464 B1 B0 0.22fF
+C465 EnComparator_0/nab0 EnComparator_0/eq3 0.04fF
+C466 EnANDing_0/nandout1 EnANDing_0/B1 0.14fF
+C467 EnANDing_0/Enable_0/AND_7/w_n23_1# EnANDing_0/Enable_0/AND_3/nandout 0.11fF
+C468 EnComparator_0/XNOR_0/xorout GND 0.04fF
+C469 EnComparator_0/AND3_0/w_n29_2# EnComparator_0/eq3 0.10fF
+C470 A1 B1 0.22fF
+C471 EnAddersub_0/XOR_3/2 GND 0.12fF
+C472 EnAddersub_0/XOR_0/B EnAddersub_0/XOR_0/3 0.08fF
+C473 EnComparator_0/AND_2/nandout EnComparator_0/nba2 0.04fF
+C474 EnComparator_0/XNOR_2/3 EnComparator_0/XNOR_2/xorout 0.08fF
+C475 X2 VDD 0.03fF
+C476 EnComparator_0/OR4_1/w_n43_2# VDD 0.10fF
+C477 B2 EnAddersub_0/XOR_3/B 0.03fF
+C478 EnAddersub_0/XOR_3/a_n57_n33# GND 0.04fF
+C479 VDD EnAddersub_0/Enable_0/AND_6/nandout 0.16fF
+C480 EnAddersub_0/FA_3/AND_1/w_n23_1# EnAddersub_0/C3 0.08fF
+C481 VDD EnAddersub_0/FA_3/AND_0/w_n23_1# 0.12fF
+C482 EnAddersub_0/FA_0/AB VDD 0.09fF
+C483 EnANDing_0/Enable_0/AND_3/nandout D3 0.14fF
+C484 EnAddersub_0/FA_2/AND_1/nandout EnAddersub_0/C2 0.14fF
+C485 EnAddersub_0/FA_0/XOR_1/w_n20_6# VDD 0.09fF
+C486 EnANDing_0/B0 GND 0.21fF
+C487 VDD EnAddersub_0/FA_3/AxBandC 0.08fF
+C488 EnComparator_0/XNOR_3/w_n72_n14# EnComparator_0/XNOR_3/1 0.02fF
+C489 EnComparator_0/AND3_1/w_n29_2# EnComparator_0/AND3_1/nandout 0.06fF
+C490 EnAddersub_0/FA_1/OR_0/w_n15_2# EnAddersub_0/FA_1/OR_0/a_1_10# 0.01fF
+C491 EnAddersub_0/FA_0/XOR_1/2 VDD 0.28fF
+C492 EnComparator_0/Enable_0/AND_7/w_n23_1# EnComparator_0/Ae1 0.04fF
+C493 A3 B2 0.22fF
+C494 EnAddersub_0/FA_0/AND_1/a_n13_n14# GND 0.08fF
+C495 EnANDing_0/Enable_0/AND_7/w_n23_1# EnANDing_0/B3 0.04fF
+C496 EnComparator_0/AND3_0/w_n29_2# EnComparator_0/eq2 0.10fF
+C497 EnComparator_0/XNOR_3/w_n20_n60# EnComparator_0/XNOR_3/3 0.02fF
+C498 EnComparator_0/XNOR_3/w_78_n14# EnComparator_0/XNOR_3/xorout 0.06fF
+C499 Decoder_0/nandout1 Decoder_0/VDD 0.11fF
+C500 EnANDing_0/VDD EnANDing_0/B3 0.08fF
+C501 EnComparator_0/Enable_0/AND_0/nandout GND 0.13fF
+C502 EnAddersub_0/OR_0/Y B2 0.13fF
+C503 EnAddersub_0/FA_0/AxBandC EnAddersub_0/FA_0/AB 0.04fF
+C504 EnComparator_0/AND4_0/nandout GND 0.06fF
+C505 VDD EnAddersub_0/XOR_1/2 0.28fF
+C506 EnANDing_0/Enable_0/AND_6/a_n13_n14# EnANDing_0/Enable_0/AND_6/nandout 0.03fF
+C507 EnComparator_0/XNOR_1/3 GND 0.15fF
+C508 EnAddersub_0/FA_3/XOR_1/w_n72_n14# EnAddersub_0/FA_3/XOR_1/1 0.02fF
+C509 EnComparator_0/XNOR_3/3 EnComparator_0/XNOR_3/xorout 0.08fF
+C510 EnAddersub_0/FA_2/AND_1/w_n23_1# EnAddersub_0/C2 0.08fF
+C511 EnAddersub_0/FA_1/AND_0/w_n23_1# VDD 0.12fF
+C512 D3 GND 0.47fF
+C513 EnAddersub_0/FA_1/AND_1/nandout EnAddersub_0/C1 0.14fF
+C514 EnComparator_0/Enable_0/AND_7/w_n23_1# VDD 0.93fF
+C515 EnComparator_0/XNOR_2/w_78_n14# VDD 0.05fF
+C516 EnComparator_0/NOT_6/w_n12_11# EnComparator_0/Ae2 0.07fF
+C517 EnAddersub_0/FA_1/AND_0/nandout EnAddersub_0/FA_1/AND_0/w_n23_1# 0.11fF
+C518 EnAddersub_0/FA_1/XOR_0/w_n20_6# EnAddersub_0/FA_1/XOR_0/2 0.02fF
+C519 EnAddersub_0/FA_1/AxBandC VDD 0.08fF
+C520 Decoder_0/VDD D0 0.04fF
+C521 Z3 GND 0.20fF
+C522 EnANDing_0/Enable_0/AND_3/a_n13_n14# EnANDing_0/Enable_0/AND_3/nandout 0.03fF
+C523 EnComparator_0/XNOR_2/3 VDD 0.05fF
+C524 EnAddersub_0/FA_3/A GND 0.46fF
+C525 EnAddersub_0/FA_1/XOR_0/w_n20_n60# VDD 0.09fF
+C526 EnComparator_0/AND_7/nandout EnComparator_0/l3 0.04fF
+C527 Decoder_0/ns1 GND 0.12fF
+C528 EnAddersub_0/XOR_2/w_n20_n60# EnAddersub_0/XOR_2/1 0.07fF
+C529 EnComparator_0/Enable_0/AND_4/nandout GND 0.13fF
+C530 EnAddersub_0/XOR_0/a_n5_n13# GND 0.04fF
+C531 EnAddersub_0/FA_2/XOR_1/1 GND 0.18fF
+C532 EnComparator_0/XNOR_3/w_78_n14# VDD 0.05fF
+C533 EnAddersub_0/XOR_2/a_n5_n29# GND 0.04fF
+C534 EnAddersub_0/XOR_2/B EnAddersub_0/XOR_2/w_n72_n14# 0.07fF
+C535 EnComparator_0/Be0 EnComparator_0/XNOR_0/w_n72_n14# 0.07fF
+C536 EnAddersub_0/FA_3/XOR_1/1 EnAddersub_0/C3 0.08fF
+C537 EnComparator_0/AND_0/nandout EnComparator_0/AND_0/a_n13_n14# 0.03fF
+C538 EnAddersub_0/FA_2/XOR_1/a_n5_n13# GND 0.04fF
+C539 EnComparator_0/AND3_1/a_1_n20# EnComparator_0/eq2 0.05fF
+C540 EnAddersub_0/FA_2/XOR_1/w_n72_n14# EnAddersub_0/FA_2/XOR_1/1 0.02fF
+C541 EnComparator_0/Enable_0/AND_1/a_n13_n14# GND 0.08fF
+C542 EnComparator_0/nab0 GND 0.21fF
+C543 EnAddersub_0/FA_1/AND_1/w_n23_1# EnAddersub_0/C1 0.08fF
+C544 EnComparator_0/XNOR_3/3 VDD 0.05fF
+C545 EnComparator_0/Be1 EnComparator_0/Enable_0/AND_7/w_n23_1# 0.04fF
+C546 EnComparator_0/Enable_0/AND_7/w_n23_1# EnComparator_0/Enable_0/AND_2/nandout 0.11fF
+C547 EnComparator_0/AND_9/nandout EnComparator_0/eq3 0.14fF
+C548 EnAddersub_0/FA_3/A EnAddersub_0/FA_3/XOR_0/2 0.08fF
+C549 EnAddersub_0/FA_1/AB EnAddersub_0/FA_1/AND_0/w_n23_1# 0.03fF
+C550 VDD EnAddersub_0/Enable_0/AND_1/nandout 0.16fF
+C551 B1 GND 0.07fF
+C552 EnAddersub_0/FA_0/B EnAddersub_0/XOR_0/w_32_n14# 0.03fF
+C553 EnANDing_0/A2 A1 0.03fF
+C554 EnComparator_0/na0 VDD 0.35fF
+C555 Z0 EnANDing_0/nandout0 0.07fF
+C556 EnComparator_0/NOT_1/w_n12_11# EnComparator_0/nb1 0.03fF
+C557 EnComparator_0/g1 GND 0.14fF
+C558 EnAddersub_0/FA_1/AB EnAddersub_0/FA_1/AxBandC 0.04fF
+C559 EnANDing_0/Enable_0/AND_3/a_n13_n14# GND 0.08fF
+C560 A3 EnAddersub_0/OR_0/Y 0.13fF
+C561 EnAddersub_0/FA_1/A GND 0.46fF
+C562 EnComparator_0/Ae1 EnComparator_0/XNOR_1/w_n72_n14# 0.08fF
+C563 EnComparator_0/AND3_1/w_n29_2# VDD 0.12fF
+C564 EnAddersub_0/FA_0/XOR_1/1 GND 0.18fF
+C565 EnAddersub_0/FA_0/XOR_0/w_n20_6# VDD 0.09fF
+C566 EnANDing_0/A0 B3 0.03fF
+C567 EnAddersub_0/FA_0/A EnAddersub_0/FA_0/B 0.58fF
+C568 EnANDing_0/Enable_0/AND_0/nandout EnANDing_0/Enable_0/AND_0/a_n13_n14# 0.03fF
+C569 EnComparator_0/Ae3 EnComparator_0/Ae1 0.17fF
+C570 EnComparator_0/Enable_0/AND_7/w_n23_1# A0 0.08fF
+C571 EnAddersub_0/XOR_1/w_n20_6# EnAddersub_0/XOR_1/1 0.07fF
+C572 EnANDing_0/a_33_n14# GND 0.08fF
+C573 EnComparator_0/l2 GND 0.16fF
+C574 EnComparator_0/Enable_0/AND_6/a_n13_n14# GND 0.08fF
+C575 EnAddersub_0/FA_2/XOR_1/1 EnAddersub_0/C2 0.08fF
+C576 EnAddersub_0/FA_0/AxB D1 0.46fF
+C577 EnComparator_0/Enable_0/AND_7/w_n23_1# EnComparator_0/Enable_0/AND_7/nandout 0.11fF
+C578 EnAddersub_0/Enable_0/AND_4/nandout EnAddersub_0/XOR_3/B 0.07fF
+C579 EnAddersub_0/FA_0/XOR_1/a_n5_n13# GND 0.04fF
+C580 EnANDing_0/B2 EnANDing_0/A0 0.01fF
+C581 EnComparator_0/AND4_2/a_n27_n20# EnComparator_0/eq3 0.05fF
+C582 A2 B0 0.22fF
+C583 EnAddersub_0/FA_1/XOR_1/w_n72_n14# EnAddersub_0/FA_1/XOR_1/1 0.02fF
+C584 EnAddersub_0/XOR_3/B D1 0.01fF
+C585 EnAddersub_0/FA_0/XOR_0/w_n20_6# EnAddersub_0/FA_0/XOR_0/2 0.02fF
+C586 EnAddersub_0/FA_2/A EnAddersub_0/FA_2/XOR_0/2 0.08fF
+C587 EnAddersub_0/FA_2/XOR_0/1 VDD 0.43fF
+C588 A1 A2 0.22fF
+C589 EnAddersub_0/XOR_1/1 GND 0.18fF
+C590 VDD EnAddersub_0/Enable_0/AND_7/w_n23_1# 0.93fF
+C591 EnAddersub_0/FA_2/AND_1/nandout VDD 0.16fF
+C592 EnComparator_0/AND_0/w_n23_1# VDD 0.13fF
+C593 Decoder_0/nandout1 GND 0.13fF
+C594 EnAddersub_0/FA_3/AND_1/nandout EnAddersub_0/FA_3/AxBandC 0.04fF
+C595 EnComparator_0/XNOR_1/w_n72_n14# VDD 0.08fF
+C596 EnComparator_0/XNOR_2/w_n72_n14# GND 0.09fF
+C597 EnComparator_0/Ae3 VDD 1.10fF
+C598 EnAddersub_0/XOR_1/a_n5_n13# GND 0.04fF
+C599 EnComparator_0/AND3_1/a_1_n20# GND 0.03fF
+C600 Decoder_0/a_n13_n14# GND 0.08fF
+C601 EnAddersub_0/XOR_0/w_n72_n14# EnAddersub_0/XOR_0/1 0.02fF
+C602 EnAddersub_0/XOR_0/B GND 1.51fF
+C603 EnAddersub_0/FA_2/XOR_0/w_n20_n60# EnAddersub_0/FA_2/B 0.08fF
+C604 EnComparator_0/NOT_2/w_n12_11# EnComparator_0/nb2 0.03fF
+C605 EnComparator_0/AND_5/nandout EnComparator_0/AND_5/a_n13_n14# 0.03fF
+C606 EnAddersub_0/FA_2/OR_0/norout GND 0.11fF
+C607 EnComparator_0/AND_4/nandout GND 0.13fF
+C608 EnAddersub_0/FA_0/B EnAddersub_0/FA_0/XOR_0/3 0.08fF
+C609 EnComparator_0/XNOR_2/2 GND 0.04fF
+C610 EnAddersub_0/OR_0/Y EnAddersub_0/Enable_0/AND_4/nandout 0.14fF
+C611 EnComparator_0/OR4_1/w_n43_2# EnComparator_0/OR4_1/norout 0.03fF
+C612 EnANDing_0/Enable_0/AND_6/nandout GND 0.13fF
+C613 VDD EnAddersub_0/XOR_3/w_n20_6# 0.09fF
+C614 D0 GND 0.13fF
+C615 EnAddersub_0/FA_1/XOR_1/1 EnAddersub_0/C1 0.08fF
+C616 EnComparator_0/XNOR_3/w_n72_n14# GND 0.09fF
+C617 EnAddersub_0/FA_0/XOR_1/w_n72_n14# EnAddersub_0/FA_0/XOR_1/1 0.02fF
+C618 EnComparator_0/XNOR_2/a_n5_n29# GND 0.04fF
+C619 EnComparator_0/XNOR_1/1 EnComparator_0/XNOR_1/w_n20_6# 0.07fF
+C620 EnComparator_0/XNOR_0/xorout VDD 0.07fF
+C621 EnComparator_0/AND_5/w_n23_1# VDD 0.12fF
+C622 EnComparator_0/AND_0/a_n13_n14# GND 0.08fF
+C623 VDD EnAddersub_0/XOR_3/2 0.28fF
+C624 EnAddersub_0/FA_1/A EnAddersub_0/FA_1/XOR_0/2 0.08fF
+C625 EnAddersub_0/FA_3/AND_1/w_n23_1# EnAddersub_0/FA_3/AxBandC 0.03fF
+C626 EnAddersub_0/FA_2/AND_1/w_n23_1# VDD 0.12fF
+C627 EnAddersub_0/FA_1/XOR_0/w_n20_6# VDD 0.09fF
+C628 EnComparator_0/AND_0/nandout EnComparator_0/nb0 0.14fF
+C629 VDD EnAddersub_0/XOR_0/w_n20_n60# 0.09fF
+C630 EnComparator_0/Be1 EnComparator_0/XNOR_1/w_n72_n14# 0.07fF
+C631 EnComparator_0/AND4_2/w_35_2# EnComparator_0/l0 0.03fF
+C632 EnAddersub_0/FA_2/AND_1/nandout EnAddersub_0/FA_2/AxBandC 0.04fF
+C633 EnComparator_0/XNOR_3/2 GND 0.04fF
+C634 EnComparator_0/XNOR_0/w_n20_6# EnComparator_0/XNOR_0/1 0.07fF
+C635 EnComparator_0/Be0 EnComparator_0/Ae2 0.16fF
+C636 EnComparator_0/Be1 EnComparator_0/Ae3 0.16fF
+C637 EnComparator_0/Enable_0/AND_1/nandout EnComparator_0/Ae2 0.07fF
+C638 EnComparator_0/XNOR_1/w_n20_n60# EnComparator_0/XNOR_1/1 0.07fF
+C639 EnANDing_0/B0 VDD 0.26fF
+C640 EnAddersub_0/FA_3/AND_0/nandout EnAddersub_0/FA_3/AB 0.04fF
+C641 EnComparator_0/XNOR_0/xorout EnComparator_0/XNOR_0/w_32_n14# 0.02fF
+C642 EnComparator_0/AND_9/nandout GND 0.13fF
+C643 EnAddersub_0/XOR_1/w_32_n14# GND 0.00fF
+C644 EnComparator_0/XNOR_3/a_n5_n29# GND 0.04fF
+C645 EnComparator_0/XNOR_0/w_n72_n14# EnComparator_0/XNOR_0/1 0.02fF
+C646 EnANDing_0/A2 EnANDing_0/B3 0.01fF
+C647 EnAddersub_0/Enable_0/AND_7/w_n23_1# A0 0.08fF
+C648 EnAddersub_0/XOR_3/w_n20_n60# EnAddersub_0/XOR_3/1 0.07fF
+C649 EnAddersub_0/XOR_0/2 EnAddersub_0/XOR_0/w_n20_6# 0.02fF
+C650 EnANDing_0/A2 GND 0.22fF
+C651 EnComparator_0/AND4_0/w_n43_2# VDD 0.16fF
+C652 EnAddersub_0/FA_2/OR_0/norout EnAddersub_0/C2 0.07fF
+C653 EnComparator_0/AND_5/a_n13_n14# GND 0.08fF
+C654 EnComparator_0/Be0 EnComparator_0/XNOR_0/3 0.08fF
+C655 D2 EnComparator_0/Enable_0/AND_5/nandout 0.14fF
+C656 EnComparator_0/AND_5/w_n23_1# EnComparator_0/Be1 0.06fF
+C657 EnAddersub_0/Enable_0/AND_3/nandout EnAddersub_0/Enable_0/AND_3/a_n13_n14# 0.03fF
+C658 EnAddersub_0/FA_3/AxB EnAddersub_0/FA_3/XOR_1/w_n72_n14# 0.08fF
+C659 EnAddersub_0/FA_3/OR_0/w_n15_2# EnAddersub_0/FA_3/OR_0/norout 0.03fF
+C660 EnANDing_0/Enable_0/AND_7/w_n23_1# VDD 0.93fF
+C661 EnComparator_0/Enable_0/AND_0/nandout VDD 0.16fF
+C662 EnAddersub_0/FA_2/AND_1/w_n23_1# EnAddersub_0/FA_2/AxBandC 0.03fF
+C663 EnAddersub_0/Enable_0/AND_7/nandout GND 0.13fF
+C664 EnAddersub_0/FA_3/XOR_0/w_n20_n60# VDD 0.09fF
+C665 EnANDing_0/Enable_0/AND_7/w_n23_1# EnANDing_0/Enable_0/AND_5/nandout 0.11fF
+C666 EnComparator_0/Be3 EnComparator_0/Ae0 0.16fF
+C667 EnAddersub_0/FA_1/AND_1/nandout EnAddersub_0/FA_1/AxBandC 0.04fF
+C668 EnAddersub_0/FA_3/OR_0/norout C 0.03fF
+C669 EnAddersub_0/Enable_0/AND_2/nandout EnAddersub_0/Enable_0/AND_2/a_n13_n14# 0.03fF
+C670 EnAddersub_0/FA_1/XOR_0/w_n20_n60# EnAddersub_0/FA_1/XOR_0/1 0.07fF
+C671 EnANDing_0/VDD VDD 0.47fF
+C672 EnComparator_0/XNOR_1/3 VDD 0.05fF
+C673 EnComparator_0/AND4_2/a_n27_n20# GND 0.03fF
+C674 EnComparator_0/AND_3/w_n23_1# EnComparator_0/g3 0.03fF
+C675 D3 VDD 0.72fF
+C676 EnANDing_0/Enable_0/AND_1/nandout GND 0.13fF
+C677 EnAddersub_0/FA_2/AND_0/nandout EnAddersub_0/FA_2/AB 0.04fF
+C678 EnANDing_0/Enable_0/AND_5/nandout D3 0.14fF
+C679 EnAddersub_0/Enable_0/AND_3/a_n13_n14# GND 0.08fF
+C680 EnAddersub_0/FA_0/AND_0/nandout EnAddersub_0/FA_0/B 0.14fF
+C681 EnAddersub_0/FA_2/AxB GND 0.21fF
+C682 D2 B3 0.22fF
+C683 A2 GND 0.07fF
+C684 EnComparator_0/XNOR_1/a_n57_n33# GND 0.04fF
+C685 Z3 VDD 0.08fF
+C686 EnANDing_0/nandout3 EnANDing_0/a_n59_n14# 0.03fF
+C687 EnANDing_0/a_79_n14# EnANDing_0/nandout0 0.03fF
+C688 EnANDing_0/B0 EnANDing_0/B1 0.22fF
+C689 EnComparator_0/AND4_2/w_n43_2# EnComparator_0/AND4_2/nandout 0.06fF
+C690 Decoder_0/ns1 VDD 0.40fF
+C691 EnAddersub_0/FA_3/AxB EnAddersub_0/C3 0.47fF
+C692 VDD EnAddersub_0/FA_3/A 0.95fF
+C693 EnComparator_0/Ae0 B3 0.03fF
+C694 EnComparator_0/Enable_0/AND_4/nandout VDD 0.16fF
+C695 EnAddersub_0/Enable_0/AND_7/w_n23_1# EnAddersub_0/XOR_2/B 0.04fF
+C696 VDD EnAddersub_0/FA_2/XOR_1/1 0.43fF
+C697 EnAddersub_0/FA_2/AxB EnAddersub_0/FA_2/XOR_1/w_n72_n14# 0.08fF
+C698 EnAddersub_0/FA_2/OR_0/w_n15_2# EnAddersub_0/FA_2/OR_0/norout 0.03fF
+C699 EnAddersub_0/FA_0/AND_1/w_n23_1# VDD 0.12fF
+C700 EnComparator_0/NOT_1/w_n12_11# VDD 0.06fF
+C701 EnComparator_0/Ae2 A1 0.03fF
+C702 EnComparator_0/XNOR_0/w_n72_n14# GND 0.09fF
+C703 EnAddersub_0/FA_1/AND_1/w_n23_1# EnAddersub_0/FA_1/AxBandC 0.03fF
+C704 EnComparator_0/XNOR_2/w_32_n14# EnComparator_0/XNOR_2/3 0.07fF
+C705 EnANDing_0/Enable_0/AND_4/nandout EnANDing_0/B3 0.07fF
+C706 EnComparator_0/Be1 EnComparator_0/XNOR_1/3 0.08fF
+C707 EnComparator_0/XNOR_0/a_n57_n33# GND 0.04fF
+C708 EnComparator_0/nb0 GND 0.09fF
+C709 EnAddersub_0/XOR_3/1 GND 0.18fF
+C710 EnComparator_0/nab0 VDD 0.08fF
+C711 EnANDing_0/Enable_0/AND_4/nandout GND 0.13fF
+C712 EnAddersub_0/XOR_0/2 GND 0.04fF
+C713 EnANDing_0/Enable_0/AND_7/w_n23_1# EnANDing_0/B1 0.04fF
+C714 EnANDing_0/Enable_0/AND_2/a_n13_n14# EnANDing_0/Enable_0/AND_2/nandout 0.03fF
+C715 EnComparator_0/AND3_0/w_n29_2# VDD 0.11fF
+C716 EnAddersub_0/Enable_0/AND_0/nandout EnAddersub_0/Enable_0/AND_0/a_n13_n14# 0.03fF
+C717 EnAddersub_0/FA_3/AND_0/nandout EnAddersub_0/FA_3/B 0.14fF
+C718 VDD B1 0.39fF
+C719 EnAddersub_0/XOR_3/a_n5_n13# GND 0.04fF
+C720 EnANDing_0/VDD EnANDing_0/B1 0.08fF
+C721 EnComparator_0/NOT_2/w_n12_11# VDD 0.06fF
+C722 EnANDing_0/Enable_0/AND_7/w_n23_1# A0 0.08fF
+C723 EnAddersub_0/FA_0/AxBandC EnAddersub_0/FA_0/AND_1/w_n23_1# 0.03fF
+C724 EnComparator_0/g1 VDD 0.03fF
+C725 EnComparator_0/Be2 EnComparator_0/Be3 0.17fF
+C726 EnComparator_0/nb3 GND 0.17fF
+C727 EnComparator_0/Be2 EnComparator_0/Enable_0/AND_5/nandout 0.07fF
+C728 EnAddersub_0/FA_2/AxB EnAddersub_0/C2 0.46fF
+C729 EnAddersub_0/FA_1/A VDD 1.01fF
+C730 EnComparator_0/Be1 EnComparator_0/NOT_1/w_n12_11# 0.07fF
+C731 EnComparator_0/AND4_0/w_35_2# EnComparator_0/AND4_0/nandout 0.11fF
+C732 EnAddersub_0/FA_1/AxB EnAddersub_0/FA_1/XOR_1/w_n72_n14# 0.08fF
+C733 EnAddersub_0/FA_1/OR_0/w_n15_2# EnAddersub_0/FA_1/OR_0/norout 0.03fF
+C734 EnAddersub_0/FA_0/XOR_1/1 VDD 0.43fF
+C735 EnANDing_0/Enable_0/AND_7/w_n23_1# EnANDing_0/A3 0.04fF
+C736 EnComparator_0/AND_3/w_n23_1# EnComparator_0/AND_3/nandout 0.11fF
+C737 D3 A0 0.13fF
+C738 EnComparator_0/AND_8/w_n23_1# EnComparator_0/g2 0.03fF
+C739 EnComparator_0/l2 VDD 0.08fF
+C740 EnComparator_0/g1 EnComparator_0/OR4_0/norout 0.19fF
+C741 Decoder_0/nandout3 Decoder_0/VDD 0.11fF
+C742 EnANDing_0/A3 EnANDing_0/VDD 0.08fF
+C743 EnComparator_0/XNOR_3/w_32_n14# EnComparator_0/XNOR_3/3 0.07fF
+C744 VDD EnAddersub_0/XOR_1/1 0.43fF
+C745 EnComparator_0/AND4_1/a_n13_n20# EnComparator_0/eq2 0.05fF
+C746 Decoder_0/nandout1 VDD 0.16fF
+C747 EnComparator_0/XNOR_0/a_n5_n29# GND 0.04fF
+C748 EnComparator_0/Be3 B2 0.03fF
+C749 EnAddersub_0/FA_3/AND_0/nandout EnAddersub_0/FA_3/AND_0/a_n13_n14# 0.03fF
+C750 EnAddersub_0/FA_2/AND_0/nandout EnAddersub_0/FA_2/B 0.14fF
+C751 EnAddersub_0/Enable_0/AND_7/w_n23_1# EnAddersub_0/Enable_0/AND_5/nandout 0.11fF
+C752 EnComparator_0/XNOR_2/w_n72_n14# VDD 0.08fF
+C753 EnAddersub_0/XOR_1/w_n20_n60# EnAddersub_0/XOR_1/3 0.02fF
+C754 EnComparator_0/AND3_0/w_n29_2# EnComparator_0/nba1 0.08fF
+C755 VDD EnAddersub_0/XOR_0/B 0.58fF
+C756 EnAddersub_0/FA_3/XOR_1/w_32_n14# EnAddersub_0/FA_3/XOR_1/3 0.07fF
+C757 EnAddersub_0/FA_1/AxB EnAddersub_0/C1 0.47fF
+C758 EnComparator_0/eq0 EnComparator_0/eq3 0.08fF
+C759 EnAddersub_0/FA_1/XOR_0/w_n20_6# EnAddersub_0/FA_1/XOR_0/1 0.07fF
+C760 EnAddersub_0/FA_0/XOR_1/3 D1 0.08fF
+C761 EnAddersub_0/Enable_0/AND_2/nandout EnAddersub_0/Enable_0/AND_7/w_n23_1# 0.11fF
+C762 EnAddersub_0/FA_3/XOR_0/w_n20_n60# EnAddersub_0/FA_3/XOR_0/1 0.07fF
+C763 EnComparator_0/AND_4/nandout VDD 0.16fF
+C764 EnComparator_0/XNOR_2/2 VDD 0.28fF
+C765 EnANDing_0/Enable_0/AND_6/nandout VDD 0.16fF
+C766 EnComparator_0/AND3_0/nandout EnComparator_0/eq1 0.09fF
+C767 EnComparator_0/Enable_0/AND_5/nandout EnComparator_0/Enable_0/AND_5/a_n13_n14# 0.03fF
+C768 EnAddersub_0/XOR_2/w_n72_n14# EnAddersub_0/XOR_2/1 0.02fF
+C769 EnAddersub_0/OR_0/Y EnAddersub_0/OR_0/w_35_2# 0.03fF
+C770 VDD D0 0.16fF
+C771 A0 B1 0.22fF
+C772 B2 B3 0.22fF
+C773 EnAddersub_0/FA_0/AND_0/w_n23_1# VDD 0.12fF
+C774 EnComparator_0/nba0 EnComparator_0/eq3 0.04fF
+C775 EnANDing_0/Enable_0/AND_2/nandout GND 0.13fF
+C776 EnComparator_0/XNOR_3/w_n72_n14# VDD 0.08fF
+C777 EnAddersub_0/FA_0/A EnAddersub_0/XOR_3/B 0.00fF
+C778 EnAddersub_0/FA_3/XOR_0/3 GND 0.15fF
+C779 EnAddersub_0/FA_3/XOR_1/w_n20_n60# EnAddersub_0/C3 0.08fF
+C780 EnComparator_0/AND_0/nandout EnComparator_0/nba0 0.04fF
+C781 EnAddersub_0/FA_1/A A0 0.03fF
+C782 Y2 GND 0.04fF
+C783 Z2 EnANDing_0/VDD 0.04fF
+C784 EnComparator_0/eq0 EnComparator_0/XNOR_0/w_78_n14# 0.03fF
+C785 EnComparator_0/Ae2 GND 1.12fF
+C786 EnAddersub_0/FA_2/AND_0/nandout EnAddersub_0/FA_2/AND_0/a_n13_n14# 0.03fF
+C787 EnComparator_0/XNOR_3/2 VDD 0.28fF
+C788 EnComparator_0/Be0 EnComparator_0/XNOR_0/1 0.08fF
+C789 EnComparator_0/AND_8/w_n23_1# EnComparator_0/AND_8/nandout 0.11fF
+C790 Y3 EnAddersub_0/C3 0.09fF
+C791 EnAddersub_0/FA_2/A EnAddersub_0/Enable_0/AND_1/nandout 0.07fF
+C792 EnAddersub_0/Enable_0/AND_0/nandout GND 0.13fF
+C793 EnComparator_0/AND_9/nandout VDD 0.16fF
+C794 EnAddersub_0/OR_0/w_n15_2# D1 0.10fF
+C795 EnAddersub_0/FA_2/XOR_1/w_32_n14# EnAddersub_0/FA_2/XOR_1/3 0.07fF
+C796 EnComparator_0/eq0 EnComparator_0/eq2 0.08fF
+C797 VDD EnAddersub_0/XOR_1/w_32_n14# 0.09fF
+C798 EnComparator_0/AND4_1/a_n13_n20# GND 0.03fF
+C799 EnComparator_0/AND_1/w_n23_1# EnComparator_0/nb1 0.08fF
+C800 EnAddersub_0/FA_3/XOR_0/w_32_n14# EnAddersub_0/FA_3/XOR_0/3 0.07fF
+C801 EnComparator_0/nab1 EnComparator_0/eq3 0.04fF
+C802 EnAddersub_0/FA_0/A EnAddersub_0/OR_0/Y 0.12fF
+C803 EnAddersub_0/FA_0/AxB EnAddersub_0/FA_0/XOR_0/3 0.08fF
+C804 EnANDing_0/A2 VDD 0.16fF
+C805 EnComparator_0/XNOR_0/3 GND 0.15fF
+C806 A1 B0 0.22fF
+C807 EnANDing_0/nandout3 EnANDing_0/B3 0.14fF
+C808 EnAddersub_0/FA_1/XOR_0/3 GND 0.15fF
+C809 EnAddersub_0/FA_2/XOR_1/w_n20_n60# EnAddersub_0/C2 0.08fF
+C810 EnANDing_0/Enable_0/AND_7/nandout EnANDing_0/B0 0.07fF
+C811 EnANDing_0/Enable_0/AND_6/nandout EnANDing_0/B1 0.07fF
+C812 EnAddersub_0/XOR_2/B B1 0.03fF
+C813 Y0 GND 0.04fF
+C814 VDD EnAddersub_0/Enable_0/AND_7/nandout 0.16fF
+C815 EnAddersub_0/FA_0/OR_0/w_35_2# EnAddersub_0/C1 0.03fF
+C816 EnAddersub_0/XOR_0/w_n20_n60# EnAddersub_0/XOR_0/1 0.07fF
+C817 EnANDing_0/nandout3 GND 0.13fF
+C818 D2 EnComparator_0/Enable_0/AND_7/w_n23_1# 0.67fF
+C819 EnAddersub_0/FA_2/A EnAddersub_0/Enable_0/AND_7/w_n23_1# 0.04fF
+C820 EnAddersub_0/FA_3/XOR_0/w_n72_n14# EnAddersub_0/FA_3/B 0.08fF
+C821 EnComparator_0/na1 EnComparator_0/AND_5/w_n23_1# 0.06fF
+C822 Decoder_0/a_33_n14# GND 0.08fF
+C823 Decoder_0/nandout3 GND 0.13fF
+C824 EnAddersub_0/FA_1/A EnAddersub_0/XOR_2/B 0.00fF
+C825 Y2 EnAddersub_0/C2 0.09fF
+C826 EnAddersub_0/FA_2/AND_0/nandout GND 0.13fF
+C827 EnANDing_0/Enable_0/AND_1/nandout VDD 0.16fF
+C828 EnAddersub_0/FA_1/XOR_1/w_32_n14# EnAddersub_0/FA_1/XOR_1/3 0.07fF
+C829 EnComparator_0/Enable_0/AND_7/w_n23_1# EnComparator_0/Ae0 0.04fF
+C830 EnComparator_0/Ae2 EnComparator_0/nb2 0.02fF
+C831 Decoder_0/ns0 D3 0.03fF
+C832 EnAddersub_0/XOR_3/B EnAddersub_0/XOR_3/3 0.08fF
+C833 A3 B3 0.22fF
+C834 EnANDing_0/B0 EnANDing_0/A0 0.02fF
+C835 VDD EnAddersub_0/FA_2/AxB 1.08fF
+C836 EnComparator_0/XNOR_0/2 EnComparator_0/XNOR_0/w_n20_6# 0.02fF
+C837 VDD A2 0.39fF
+C838 EnANDing_0/Enable_0/AND_7/w_n23_1# EnANDing_0/Enable_0/AND_7/nandout 0.11fF
+C839 EnAddersub_0/FA_0/A D1 0.07fF
+C840 EnAddersub_0/FA_2/XOR_0/w_32_n14# EnAddersub_0/FA_2/XOR_0/3 0.07fF
+C841 EnAddersub_0/FA_2/XOR_0/w_n20_n60# VDD 0.09fF
+C842 EnAddersub_0/FA_2/AB GND 0.24fF
+C843 EnComparator_0/XNOR_0/w_n20_6# VDD 0.09fF
+C844 EnComparator_0/AND3_0/w_35_2# EnComparator_0/g1 0.03fF
+C845 EnComparator_0/AND_5/nandout EnComparator_0/nab1 0.04fF
+C846 EnComparator_0/Be0 GND 1.68fF
+C847 EnComparator_0/Enable_0/AND_1/nandout GND 0.13fF
+C848 EnComparator_0/OR4_0/w_n43_2# EnComparator_0/g0 0.08fF
+C849 EnAddersub_0/OR_0/Y B3 0.13fF
+C850 EnComparator_0/XNOR_2/1 GND 0.26fF
+C851 Decoder_0/ns1 Decoder_0/nandout0 0.14fF
+C852 EnComparator_0/eq0 GND 0.10fF
+C853 Decoder_0/ns0 Decoder_0/ns1 0.03fF
+C854 EnAddersub_0/FA_3/AB EnAddersub_0/C3 0.15fF
+C855 EnAddersub_0/OR_0/norout GND 0.11fF
+C856 EnANDing_0/Enable_0/AND_7/nandout D3 0.14fF
+C857 EnComparator_0/XNOR_0/w_n72_n14# VDD 0.08fF
+C858 EnAddersub_0/FA_1/XOR_1/w_n20_n60# EnAddersub_0/C1 0.08fF
+C859 EnComparator_0/XNOR_1/2 GND 0.04fF
+C860 Decoder_0/nandout3 S1 0.14fF
+C861 EnANDing_0/Enable_0/AND_7/w_n23_1# EnANDing_0/A0 0.04fF
+C862 EnComparator_0/eq3 EnComparator_0/eq2 0.34fF
+C863 EnComparator_0/OR4_0/w_n43_2# EnComparator_0/OR4_0/a_n13_10# 0.01fF
+C864 EnANDing_0/a_n59_n14# GND 0.08fF
+C865 EnComparator_0/nb0 VDD 0.12fF
+C866 EnComparator_0/nba0 GND 0.14fF
+C867 VDD EnAddersub_0/XOR_3/1 0.43fF
+C868 EnAddersub_0/FA_2/XOR_0/w_n72_n14# EnAddersub_0/FA_2/B 0.08fF
+C869 EnAddersub_0/XOR_0/3 GND 0.15fF
+C870 EnANDing_0/Enable_0/AND_4/nandout VDD 0.16fF
+C871 Y1 EnAddersub_0/C1 0.07fF
+C872 VDD EnAddersub_0/XOR_0/2 0.28fF
+C873 EnANDing_0/VDD EnANDing_0/A0 0.08fF
+C874 EnComparator_0/XNOR_3/1 GND 0.26fF
+C875 EnAddersub_0/FA_0/XOR_1/w_32_n14# EnAddersub_0/FA_0/XOR_1/3 0.07fF
+C876 EnComparator_0/OR4_1/norout EnComparator_0/l2 0.19fF
+C877 EnAddersub_0/FA_0/XOR_0/w_n20_n60# VDD 0.09fF
+C878 EnComparator_0/Enable_0/AND_6/nandout GND 0.13fF
+C879 EnComparator_0/AND4_2/w_35_2# VDD 0.06fF
+C880 EnAddersub_0/FA_1/XOR_0/w_32_n14# EnAddersub_0/FA_1/XOR_0/3 0.07fF
+C881 EnAddersub_0/XOR_0/a_n5_n29# GND 0.04fF
+C882 EnANDing_0/a_n13_n14# GND 0.08fF
+C883 EnComparator_0/nb3 VDD 0.12fF
+C884 EnANDing_0/Enable_0/AND_7/a_n13_n14# GND 0.08fF
+C885 EnAddersub_0/FA_3/XOR_1/3 GND 0.15fF
+C886 EnAddersub_0/XOR_3/w_n72_n14# EnAddersub_0/XOR_3/1 0.02fF
+C887 EnAddersub_0/FA_2/AB EnAddersub_0/C2 0.03fF
+C888 EnComparator_0/NOT_6/w_n12_11# VDD 0.06fF
+C889 EnAddersub_0/FA_3/AB EnAddersub_0/FA_3/OR_0/w_n15_2# 0.08fF
+C890 EnComparator_0/nab1 GND 0.21fF
+C891 EnComparator_0/Be2 EnComparator_0/Enable_0/AND_7/w_n23_1# 0.04fF
+C892 EnComparator_0/Enable_0/AND_2/a_n13_n14# GND 0.08fF
+C893 EnAddersub_0/FA_0/XOR_0/1 EnAddersub_0/FA_0/XOR_0/w_n20_6# 0.07fF
+C894 EnComparator_0/Enable_0/AND_7/w_n23_1# EnComparator_0/Enable_0/AND_3/nandout 0.11fF
+C895 A2 A0 0.22fF
+C896 EnAddersub_0/FA_1/B EnAddersub_0/XOR_1/3 0.08fF
+C897 EnAddersub_0/Enable_0/AND_1/a_n13_n14# GND 0.08fF
+C898 EnANDing_0/Enable_0/AND_6/a_n13_n14# GND 0.08fF
+C899 EnComparator_0/OR4_1/w_n43_2# EnComparator_0/l3 0.08fF
+C900 EnAddersub_0/FA_1/XOR_0/w_n72_n14# EnAddersub_0/FA_1/B 0.08fF
+C901 B0 GND 0.07fF
+C902 EnAddersub_0/FA_1/A EnAddersub_0/Enable_0/AND_2/nandout 0.07fF
+C903 EnAddersub_0/FA_2/XOR_0/w_n20_6# VDD 0.09fF
+C904 EnAddersub_0/XOR_1/w_n20_n60# EnAddersub_0/XOR_1/B 0.08fF
+C905 EnANDing_0/nandout1 Z1 0.07fF
+C906 EnComparator_0/Be2 EnComparator_0/XNOR_2/3 0.08fF
+C907 A1 GND 0.07fF
+C908 EnComparator_0/l0 GND 0.13fF
+C909 EnANDing_0/A3 A2 0.03fF
+C910 EnComparator_0/AND_3/w_n23_1# EnComparator_0/Ae3 0.06fF
+C911 EnComparator_0/AND_2/w_n23_1# EnComparator_0/Ae2 0.06fF
+C912 EnComparator_0/AND_1/w_n23_1# EnComparator_0/Ae1 0.06fF
+C913 EnComparator_0/AND_0/w_n23_1# EnComparator_0/Ae0 0.06fF
+C914 EnComparator_0/eq3 GND 0.60fF
+C915 EnANDing_0/Enable_0/AND_0/nandout EnANDing_0/Enable_0/AND_7/w_n23_1# 0.11fF
+C916 EnComparator_0/NOT_7/w_n12_11# VDD 0.06fF
+C917 EnANDing_0/B2 EnANDing_0/nandout2 0.14fF
+C918 EnAddersub_0/FA_2/B GND 1.40fF
+C919 EnComparator_0/Ae3 EnComparator_0/Ae0 0.18fF
+C920 EnComparator_0/Ae2 EnComparator_0/Ae1 1.03fF
+C921 EnAddersub_0/Enable_0/AND_0/a_n13_n14# GND 0.08fF
+C922 EnComparator_0/Enable_0/AND_7/w_n23_1# B2 0.08fF
+C923 EnComparator_0/AND_3/nandout EnComparator_0/AND_3/a_n13_n14# 0.03fF
+C924 EnAddersub_0/XOR_0/w_n72_n14# D1 0.08fF
+C925 EnAddersub_0/FA_1/XOR_1/3 GND 0.15fF
+C926 EnComparator_0/XNOR_1/a_n5_n13# GND 0.04fF
+C927 EnComparator_0/AND_0/nandout GND 0.13fF
+C928 EnAddersub_0/FA_0/AxB EnAddersub_0/FA_0/XOR_1/w_n20_6# 0.08fF
+C929 EnComparator_0/Enable_0/AND_7/a_n13_n14# GND 0.08fF
+C930 EnAddersub_0/FA_2/B EnAddersub_0/XOR_2/w_32_n14# 0.02fF
+C931 EnComparator_0/AND4_2/w_n43_2# EnComparator_0/eq1 0.10fF
+C932 EnANDing_0/Enable_0/AND_0/nandout D3 0.14fF
+C933 EnAddersub_0/FA_2/AB EnAddersub_0/FA_2/OR_0/w_n15_2# 0.08fF
+C934 EnAddersub_0/XOR_1/B D1 0.08fF
+C935 EnAddersub_0/FA_2/XOR_0/a_47_n33# GND 0.04fF
+C936 VDD EnAddersub_0/FA_2/XOR_1/w_n20_n60# 0.09fF
+C937 EnAddersub_0/FA_2/AND_1/a_n13_n14# GND 0.08fF
+C938 EnANDing_0/Enable_0/AND_2/nandout VDD 0.16fF
+C939 Decoder_0/nandout0 D0 0.07fF
+C940 EnAddersub_0/FA_0/AxB EnAddersub_0/FA_0/XOR_1/2 0.08fF
+C941 EnANDing_0/Enable_0/AND_2/a_n13_n14# GND 0.08fF
+C942 EnComparator_0/AND4_0/a_1_n20# GND 0.03fF
+C943 EnComparator_0/AND_1/w_n23_1# VDD 0.13fF
+C944 EnAddersub_0/FA_2/B EnAddersub_0/XOR_2/3 0.08fF
+C945 EnAddersub_0/FA_0/AND_1/nandout D1 0.14fF
+C946 EnComparator_0/XNOR_2/w_n20_n60# EnComparator_0/XNOR_2/1 0.07fF
+C947 EnComparator_0/XNOR_2/w_32_n14# EnComparator_0/XNOR_2/2 0.08fF
+C948 EnComparator_0/eq1 EnComparator_0/AND4_2/nandout 0.20fF
+C949 Decoder_0/VDD S1 0.17fF
+C950 VDD EnAddersub_0/FA_3/XOR_0/3 0.05fF
+C951 EnComparator_0/AND4_1/w_n43_2# EnComparator_0/eq0 0.08fF
+C952 VDD Y2 0.05fF
+C953 EnComparator_0/Ae2 VDD 1.10fF
+C954 EnComparator_0/eq2 GND 0.42fF
+C955 EnComparator_0/XNOR_0/1 GND 0.26fF
+C956 EnAddersub_0/XOR_2/w_n72_n14# D1 0.08fF
+C957 EnComparator_0/XNOR_1/xorout EnComparator_0/XNOR_1/w_32_n14# 0.02fF
+C958 EnComparator_0/XNOR_1/3 EnComparator_0/XNOR_1/w_n20_n60# 0.02fF
+C959 EnComparator_0/AND_5/nandout GND 0.14fF
+C960 EnComparator_0/NOT_6/w_n12_11# EnComparator_0/na2 0.03fF
+C961 EnAddersub_0/OR_0/Y EnAddersub_0/Enable_0/AND_6/nandout 0.14fF
+C962 VDD EnAddersub_0/Enable_0/AND_0/nandout 0.16fF
+C963 EnAddersub_0/FA_2/AND_0/a_n13_n14# GND 0.08fF
+C964 EnAddersub_0/XOR_0/B EnAddersub_0/XOR_0/1 0.08fF
+C965 EnAddersub_0/FA_0/XOR_0/w_32_n14# VDD 0.09fF
+C966 EnANDing_0/Enable_0/AND_3/nandout GND 0.13fF
+C967 EnAddersub_0/FA_3/B EnAddersub_0/XOR_3/w_32_n14# 0.02fF
+C968 EnComparator_0/XNOR_0/3 VDD 0.05fF
+C969 EnComparator_0/AND_6/w_n23_1# VDD 0.12fF
+C970 EnAddersub_0/XOR_1/w_n72_n14# D1 0.08fF
+C971 EnAddersub_0/FA_0/XOR_1/w_n20_n60# VDD 0.09fF
+C972 EnComparator_0/AND_1/a_n13_n14# GND 0.08fF
+C973 D2 EnComparator_0/Enable_0/AND_0/nandout 0.14fF
+C974 EnAddersub_0/FA_3/B EnAddersub_0/XOR_3/3 0.08fF
+C975 EnAddersub_0/FA_1/XOR_0/3 VDD 0.05fF
+C976 EnAddersub_0/Enable_0/AND_3/nandout GND 0.13fF
+C977 EnAddersub_0/FA_0/XOR_0/w_32_n14# EnAddersub_0/FA_0/XOR_0/2 0.08fF
+C978 EnComparator_0/Be1 EnComparator_0/Ae2 0.08fF
+C979 EnComparator_0/Be0 EnComparator_0/Ae1 0.01fF
+C980 EnComparator_0/Be2 EnComparator_0/Ae3 0.08fF
+C981 EnComparator_0/XNOR_3/w_n20_n60# EnComparator_0/XNOR_3/1 0.07fF
+C982 EnComparator_0/XNOR_3/w_32_n14# EnComparator_0/XNOR_3/2 0.08fF
+C983 EnAddersub_0/FA_3/AND_0/nandout EnAddersub_0/FA_3/AND_0/w_n23_1# 0.11fF
+C984 Y0 VDD 0.05fF
+C985 EnANDing_0/nandout3 VDD 0.16fF
+C986 EnComparator_0/XNOR_0/3 EnComparator_0/XNOR_0/w_32_n14# 0.07fF
+C987 EnComparator_0/Enable_0/AND_7/w_n23_1# A3 0.08fF
+C988 EnComparator_0/AND_8/nandout EnComparator_0/AND_8/a_n13_n14# 0.03fF
+C989 EnComparator_0/AND_1/w_n23_1# EnComparator_0/nba1 0.03fF
+C990 EnComparator_0/Ae1 EnComparator_0/XNOR_1/2 0.08fF
+C991 Decoder_0/nandout3 VDD 0.16fF
+C992 EnAddersub_0/FA_2/AND_0/nandout VDD 0.16fF
+C993 EnAddersub_0/FA_3/AB EnAddersub_0/FA_3/AND_0/w_n23_1# 0.03fF
+C994 EnComparator_0/AND3_1/nandout EnComparator_0/eq3 0.17fF
+C995 EnAddersub_0/Enable_0/AND_7/w_n23_1# B2 0.08fF
+C996 EnANDing_0/B3 GND 0.33fF
+C997 EnAddersub_0/FA_2/OR_0/w_35_2# EnAddersub_0/C3 0.03fF
+C998 EnComparator_0/AND_6/a_n13_n14# GND 0.08fF
+C999 EnComparator_0/AND3_0/a_1_n20# EnComparator_0/eq2 0.05fF
+C1000 EnAddersub_0/FA_3/XOR_1/w_32_n14# EnAddersub_0/FA_3/XOR_1/2 0.08fF
+C1001 EnComparator_0/NOT_7/w_n12_11# EnComparator_0/na3 0.03fF
+C1002 EnAddersub_0/FA_2/AB VDD 0.09fF
+C1003 D2 EnComparator_0/Enable_0/AND_4/nandout 0.14fF
+C1004 EnAddersub_0/FA_3/AB EnAddersub_0/FA_3/AxBandC 0.04fF
+C1005 EnComparator_0/AND4_1/w_n43_2# EnComparator_0/eq3 0.08fF
+C1006 EnComparator_0/Enable_0/AND_1/nandout VDD 0.16fF
+C1007 EnComparator_0/Be0 VDD 0.68fF
+C1008 EnAddersub_0/XOR_2/w_32_n14# GND 0.00fF
+C1009 EnComparator_0/XNOR_2/1 VDD 0.43fF
+C1010 EnComparator_0/NOT_4/w_n12_11# EnComparator_0/na0 0.03fF
+C1011 EnComparator_0/NOT_5/w_n12_11# EnComparator_0/Ae1 0.07fF
+C1012 EnComparator_0/eq0 VDD 0.03fF
+C1013 EnComparator_0/AND4_1/a_n27_n20# EnComparator_0/eq1 0.05fF
+C1014 EnComparator_0/XNOR_1/2 VDD 0.28fF
+C1015 EnComparator_0/AND4_1/nandout EnComparator_0/eq3 0.20fF
+C1016 EnAddersub_0/XOR_2/3 GND 0.15fF
+C1017 EnAddersub_0/FA_2/AND_0/nandout EnAddersub_0/FA_2/AND_0/w_n23_1# 0.11fF
+C1018 EnAddersub_0/FA_0/AND_0/w_n23_1# EnAddersub_0/FA_0/B 0.08fF
+C1019 EnComparator_0/nba0 VDD 0.17fF
+C1020 EnAddersub_0/FA_3/XOR_0/2 GND 0.04fF
+C1021 EnAddersub_0/XOR_2/w_32_n14# EnAddersub_0/XOR_2/3 0.07fF
+C1022 EnAddersub_0/XOR_1/2 D1 0.08fF
+C1023 VDD EnAddersub_0/XOR_0/3 0.05fF
+C1024 EnAddersub_0/FA_3/XOR_1/w_n72_n14# EnAddersub_0/C3 0.08fF
+C1025 EnAddersub_0/Enable_0/AND_5/a_n13_n14# GND 0.08fF
+C1026 EnANDing_0/VDD Z0 0.04fF
+C1027 EnComparator_0/AND3_1/nandout EnComparator_0/eq2 0.20fF
+C1028 D2 B1 0.22fF
+C1029 EnComparator_0/nb1 GND 0.17fF
+C1030 EnAddersub_0/FA_2/AB EnAddersub_0/FA_2/AND_0/w_n23_1# 0.03fF
+C1031 EnComparator_0/Ae3 EnComparator_0/XNOR_3/w_n20_6# 0.08fF
+C1032 EnComparator_0/XNOR_3/1 VDD 0.43fF
+C1033 S1 GND 0.48fF
+C1034 EnAddersub_0/FA_1/OR_0/w_35_2# EnAddersub_0/C2 0.03fF
+C1035 EnComparator_0/na2 EnComparator_0/AND_6/w_n23_1# 0.06fF
+C1036 EnAddersub_0/FA_3/XOR_0/a_n57_n33# GND 0.04fF
+C1037 EnAddersub_0/Enable_0/AND_6/nandout EnAddersub_0/Enable_0/AND_6/a_n13_n14# 0.03fF
+C1038 VDD EnAddersub_0/FA_3/XOR_1/w_32_n14# 0.09fF
+C1039 EnComparator_0/XNOR_3/xorout EnComparator_0/eq3 0.03fF
+C1040 EnComparator_0/NOT_5/w_n12_11# VDD 0.06fF
+C1041 EnAddersub_0/Enable_0/AND_1/nandout EnAddersub_0/OR_0/Y 0.14fF
+C1042 EnAddersub_0/FA_2/XOR_1/a_47_n33# GND 0.04fF
+C1043 EnAddersub_0/FA_2/XOR_1/w_32_n14# EnAddersub_0/FA_2/XOR_1/2 0.08fF
+C1044 EnComparator_0/Enable_0/AND_6/nandout VDD 0.16fF
+C1045 EnComparator_0/AND4_1/w_n43_2# EnComparator_0/eq2 0.08fF
+C1046 EnAddersub_0/FA_2/AB EnAddersub_0/FA_2/AxBandC 0.04fF
+C1047 EnComparator_0/Be0 EnComparator_0/Be1 0.17fF
+C1048 EnAddersub_0/Enable_0/AND_7/w_n23_1# EnAddersub_0/XOR_3/B 0.04fF
+C1049 EnANDing_0/B2 EnANDing_0/A1 0.01fF
+C1050 VDD EnAddersub_0/FA_3/XOR_1/3 0.05fF
+C1051 EnAddersub_0/FA_3/XOR_0/w_32_n14# EnAddersub_0/FA_3/XOR_0/2 0.08fF
+C1052 EnComparator_0/XNOR_2/xorout EnComparator_0/eq2 0.03fF
+C1053 EnComparator_0/AND_1/w_n23_1# EnComparator_0/AND_1/nandout 0.11fF
+C1054 EnAddersub_0/C2 GND 2.69fF
+C1055 EnComparator_0/AND_6/w_n23_1# EnComparator_0/nab2 0.03fF
+C1056 EnComparator_0/nb2 GND 0.17fF
+C1057 EnAddersub_0/FA_0/OR_0/w_n15_2# VDD 0.07fF
+C1058 EnComparator_0/AND4_1/nandout EnComparator_0/eq2 0.17fF
+C1059 EnComparator_0/nab1 VDD 0.08fF
+C1060 EnComparator_0/AND3_0/a_1_n20# GND 0.03fF
+C1061 A3 EnAddersub_0/Enable_0/AND_7/w_n23_1# 0.08fF
+C1062 EnAddersub_0/FA_1/XOR_0/2 GND 0.04fF
+C1063 EnAddersub_0/FA_2/XOR_1/w_n72_n14# EnAddersub_0/C2 0.08fF
+C1064 VDD B0 0.39fF
+C1065 EnAddersub_0/FA_0/OR_0/w_35_2# EnAddersub_0/FA_0/OR_0/norout 0.10fF
+C1066 EnANDing_0/Enable_0/AND_7/w_n23_1# B2 0.08fF
+C1067 EnAddersub_0/XOR_1/B EnAddersub_0/XOR_1/3 0.08fF
+C1068 EnAddersub_0/FA_3/AND_0/w_n23_1# EnAddersub_0/FA_3/B 0.08fF
+C1069 VDD A1 0.39fF
+C1070 EnComparator_0/l0 VDD 0.03fF
+C1071 EnAddersub_0/OR_0/Y EnAddersub_0/Enable_0/AND_7/w_n23_1# 0.67fF
+C1072 EnAddersub_0/FA_1/XOR_0/a_n57_n33# GND 0.04fF
+C1073 Decoder_0/VDD VDD 0.47fF
+C1074 EnAddersub_0/FA_1/XOR_1/w_32_n14# VDD 0.09fF
+C1075 EnComparator_0/Be0 EnComparator_0/Enable_0/AND_7/nandout 0.07fF
+C1076 EnComparator_0/Be1 EnComparator_0/Enable_0/AND_6/nandout 0.07fF
+C1077 EnAddersub_0/FA_0/XOR_1/a_47_n33# GND 0.04fF
+C1078 EnComparator_0/eq3 VDD 0.49fF
+C1079 EnAddersub_0/FA_1/XOR_1/w_32_n14# EnAddersub_0/FA_1/XOR_1/2 0.08fF
+C1080 EnAddersub_0/FA_0/AxBandC EnAddersub_0/FA_0/OR_0/w_n15_2# 0.08fF
+C1081 D3 B2 0.13fF
+C1082 EnAddersub_0/FA_0/A B3 0.03fF
+C1083 VDD EnAddersub_0/FA_2/B 0.69fF
+C1084 EnComparator_0/AND3_1/nandout GND 0.06fF
+C1085 EnComparator_0/AND_0/nandout VDD 0.16fF
+C1086 EnAddersub_0/FA_2/XOR_0/w_32_n14# EnAddersub_0/FA_2/XOR_0/2 0.08fF
+C1087 EnAddersub_0/FA_1/XOR_1/3 VDD 0.05fF
+C1088 EnComparator_0/AND3_0/w_n29_2# EnComparator_0/AND3_0/nandout 0.06fF
+C1089 EnComparator_0/OR4_0/w_35_2# VDD 0.05fF
+C1090 EnComparator_0/Enable_0/AND_2/nandout EnComparator_0/Enable_0/AND_2/a_n13_n14# 0.03fF
+C1091 EnComparator_0/AND4_0/a_n27_n20# EnComparator_0/eq3 0.05fF
+C1092 EnAddersub_0/XOR_1/a_47_n33# GND 0.04fF
+C1093 EnComparator_0/OR4_0/w_n43_2# EnComparator_0/g3 0.08fF
+C1094 EnComparator_0/Be2 EnComparator_0/NOT_2/w_n12_11# 0.07fF
+C1095 EnComparator_0/XNOR_0/w_78_n14# VDD 0.05fF
+C1096 EnComparator_0/Be2 B1 0.03fF
+C1097 EnComparator_0/Be1 B0 0.03fF
+C1098 EnComparator_0/AND3_0/nandout EnComparator_0/g1 0.03fF
+C1099 EnAddersub_0/FA_1/XOR_1/w_n72_n14# EnAddersub_0/C1 0.08fF
+C1100 EnComparator_0/OR4_0/w_35_2# EnComparator_0/OR4_0/norout 0.10fF
+C1101 VDD EnAddersub_0/XOR_0/w_n20_6# 0.09fF
+C1102 EnAddersub_0/Enable_0/AND_7/w_n23_1# EnAddersub_0/Enable_0/AND_4/nandout 0.11fF
+C1103 EnComparator_0/XNOR_2/xorout GND 0.04fF
+C1104 EnComparator_0/OR4_1/w_n43_2# EnComparator_0/OR4_1/a_n13_10# 0.01fF
+C1105 EnComparator_0/eq1 EnComparator_0/XNOR_1/xorout 0.03fF
+C1106 EnComparator_0/AND4_1/nandout GND 0.06fF
+C1107 VDD EnAddersub_0/XOR_3/w_n20_n60# 0.09fF
+C1108 EnAddersub_0/FA_2/XOR_0/w_n72_n14# VDD 0.08fF
+C1109 EnAddersub_0/FA_2/AND_0/w_n23_1# EnAddersub_0/FA_2/B 0.08fF
+C1110 EnComparator_0/eq2 VDD 0.33fF
+C1111 EnComparator_0/XNOR_0/1 VDD 0.43fF
+C1112 C EnAddersub_0/C3 0.10fF
+C1113 VDD EnAddersub_0/FA_3/OR_0/w_35_2# 0.05fF
+C1114 EnAddersub_0/FA_3/XOR_0/w_n20_6# EnAddersub_0/FA_3/A 0.08fF
+C1115 EnComparator_0/AND_6/w_n23_1# EnComparator_0/AND_6/nandout 0.11fF
+C1116 EnAddersub_0/FA_0/XOR_1/w_32_n14# EnAddersub_0/FA_0/XOR_1/2 0.08fF
+C1117 EnANDing_0/B1 B0 0.03fF
+C1118 EnComparator_0/AND_5/nandout VDD 0.16fF
+C1119 EnAddersub_0/FA_1/XOR_0/w_32_n14# EnAddersub_0/FA_1/XOR_0/2 0.08fF
+C1120 EnComparator_0/Be3 EnComparator_0/NOT_3/w_n12_11# 0.07fF
+C1121 A0 B0 0.22fF
+C1122 B2 B1 0.22fF
+C1123 EnComparator_0/XNOR_3/xorout GND 0.04fF
+C1124 EnComparator_0/nba1 EnComparator_0/eq3 0.04fF
+C1125 EnAddersub_0/FA_0/B EnAddersub_0/FA_0/XOR_0/w_n20_n60# 0.08fF
+C1126 EnANDing_0/Enable_0/AND_3/nandout VDD 0.16fF
+C1127 EnComparator_0/OR4_1/w_n43_2# EnComparator_0/l1 0.08fF
+C1128 EnAddersub_0/FA_0/A EnAddersub_0/XOR_1/B 0.00fF
+C1129 EnComparator_0/OR4_0/w_n43_2# EnComparator_0/g2 0.08fF
+C1130 A1 A0 0.22fF
+C1131 EnAddersub_0/FA_3/XOR_1/2 GND 0.04fF
+C1132 EnAddersub_0/XOR_3/w_n20_6# D1 0.08fF
+C1133 EnANDing_0/Enable_0/AND_7/w_n23_1# A3 0.08fF
+C1134 EnComparator_0/AND4_1/w_35_2# X2 0.03fF
+C1135 EnComparator_0/g3 EnComparator_0/g2 0.20fF
+C1136 EnComparator_0/Ae1 GND 1.12fF
+C1137 VDD EnAddersub_0/Enable_0/AND_3/nandout 0.16fF
+C1138 EnAddersub_0/FA_3/XOR_1/a_n57_n33# GND 0.04fF
+C1139 EnComparator_0/Be2 EnComparator_0/XNOR_2/w_n72_n14# 0.07fF
+C1140 EnComparator_0/g3 EnComparator_0/eq1 0.08fF
+C1141 D1 EnAddersub_0/XOR_3/2 0.08fF
+C1142 EnAddersub_0/XOR_3/w_32_n14# EnAddersub_0/XOR_3/3 0.07fF
+C1143 EnAddersub_0/FA_1/AND_0/w_n23_1# EnAddersub_0/FA_1/B 0.08fF
+C1144 EnAddersub_0/FA_3/A EnAddersub_0/XOR_3/B 0.01fF
+C1145 EnAddersub_0/FA_0/AxB EnAddersub_0/FA_0/AND_1/w_n23_1# 0.08fF
+C1146 D3 A3 0.13fF
+C1147 EnAddersub_0/FA_2/XOR_0/w_n20_6# EnAddersub_0/FA_2/A 0.08fF
+C1148 EnAddersub_0/FA_1/OR_0/w_35_2# VDD 0.05fF
+C1149 VDD EnAddersub_0/XOR_1/w_n20_6# 0.09fF
+C1150 EnComparator_0/Enable_0/AND_7/nandout EnComparator_0/Enable_0/AND_7/a_n13_n14# 0.03fF
+C1151 D2 A2 0.31fF
+C1152 EnANDing_0/B3 VDD 0.26fF
+C1153 EnComparator_0/nab2 EnComparator_0/eq3 0.02fF
+C1154 EnComparator_0/XNOR_0/2 GND 0.04fF
+C1155 EnComparator_0/g0 EnComparator_0/AND4_0/nandout 0.03fF
+C1156 EnAddersub_0/FA_1/XOR_0/w_n20_n60# EnAddersub_0/FA_1/B 0.08fF
+C1157 EnComparator_0/Ae1 EnComparator_0/nb1 0.02fF
+C1158 VDD GND 8.27fF
+C1159 Decoder_0/nandout2 Decoder_0/a_n13_n14# 0.03fF
+C1160 EnAddersub_0/FA_0/AND_0/a_n13_n14# GND 0.08fF
+C1161 EnComparator_0/AND_3/nandout EnComparator_0/g3 0.04fF
+C1162 EnAddersub_0/FA_1/XOR_1/2 GND 0.04fF
+C1163 EnANDing_0/VDD Z1 0.04fF
+C1164 EnANDing_0/Enable_0/AND_5/nandout GND 0.13fF
+C1165 EnComparator_0/Ae0 EnComparator_0/XNOR_0/w_n20_6# 0.08fF
+C1166 EnComparator_0/l3 EnComparator_0/l2 0.57fF
+C1167 VDD EnAddersub_0/XOR_2/w_32_n14# 0.09fF
+C1168 EnAddersub_0/FA_2/XOR_0/a_n5_n29# GND 0.04fF
+C1169 EnAddersub_0/FA_1/AND_0/nandout GND 0.13fF
+C1170 EnComparator_0/g2 EnComparator_0/eq1 0.09fF
+C1171 Decoder_0/ns1 S0 0.01fF
+C1172 VDD EnAddersub_0/FA_2/XOR_1/w_n72_n14# 0.08fF
+C1173 EnComparator_0/AND_2/w_n23_1# EnComparator_0/nb2 0.08fF
+C1174 EnAddersub_0/FA_1/XOR_1/a_n57_n33# GND 0.04fF
+C1175 EnAddersub_0/FA_0/XOR_0/2 GND 0.04fF
+C1176 EnComparator_0/Ae0 EnComparator_0/XNOR_0/w_n72_n14# 0.08fF
+C1177 EnComparator_0/AND4_0/a_n27_n20# GND 0.03fF
+C1178 EnComparator_0/OR4_0/norout GND 0.17fF
+C1179 VDD EnAddersub_0/XOR_2/3 0.05fF
+C1180 EnComparator_0/XNOR_2/w_n20_6# EnComparator_0/XNOR_2/2 0.02fF
+C1181 EnAddersub_0/FA_1/A EnAddersub_0/XOR_3/B 0.00fF
+C1182 VDD EnAddersub_0/FA_3/XOR_0/2 0.28fF
+C1183 EnComparator_0/Ae0 EnComparator_0/nb0 0.02fF
+C1184 VDD EnAddersub_0/FA_3/XOR_0/w_32_n14# 0.09fF
+C1185 A3 B1 0.22fF
+C1186 EnAddersub_0/FA_0/AxBandC GND 0.08fF
+C1187 EnComparator_0/nb1 VDD 0.12fF
+C1188 S1 VDD 0.23fF
+C1189 EnComparator_0/Enable_0/AND_2/nandout GND 0.13fF
+C1190 EnComparator_0/AND4_1/w_n43_2# EnComparator_0/AND4_1/nandout 0.06fF
+C1191 EnComparator_0/Be1 GND 1.73fF
+C1192 EnComparator_0/AND_3/w_n23_1# EnComparator_0/nb3 0.08fF
+C1193 EnAddersub_0/OR_0/Y B1 0.13fF
+C1194 EnAddersub_0/FA_2/AxBandC GND 0.08fF
+C1195 EnAddersub_0/FA_1/AB GND 0.24fF
+C1196 EnAddersub_0/FA_0/XOR_0/1 EnAddersub_0/FA_0/XOR_0/w_n20_n60# 0.07fF
+C1197 EnANDing_0/VDD EnANDing_0/nandout2 0.11fF
+C1198 EnComparator_0/OR4_1/w_35_2# VDD 0.06fF
+C1199 EnAddersub_0/FA_3/A D1 0.07fF
+C1200 EnAddersub_0/XOR_3/a_47_n33# GND 0.04fF
+C1201 VDD EnAddersub_0/C2 0.79fF
+C1202 EnComparator_0/nb2 VDD 0.12fF
+C1203 EnAddersub_0/FA_0/XOR_1/w_n72_n14# VDD 0.08fF
+C1204 EnANDing_0/B1 GND 0.25fF
+C1205 EnComparator_0/nba1 GND 0.14fF
+C1206 EnAddersub_0/OR_0/w_n15_2# EnAddersub_0/OR_0/a_1_10# 0.01fF
+C1207 EnAddersub_0/FA_0/AND_1/w_n23_1# D1 0.08fF
+C1208 EnAddersub_0/FA_1/XOR_0/2 VDD 0.28fF
+C1209 EnComparator_0/AND_4/w_n23_1# EnComparator_0/na0 0.06fF
+C1210 EnComparator_0/AND3_1/w_35_2# EnComparator_0/AND3_1/nandout 0.11fF
+C1211 EnComparator_0/g1 EnComparator_0/g0 0.04fF
+C1212 EnComparator_0/XNOR_3/w_n20_6# EnComparator_0/XNOR_3/2 0.02fF
+C1213 A0 GND 0.07fF
+C1214 EnAddersub_0/FA_1/XOR_0/w_32_n14# VDD 0.09fF
+C1215 EnANDing_0/A3 EnANDing_0/B3 0.02fF
+C1216 EnANDing_0/B0 EnANDing_0/nandout0 0.14fF
+C1217 EnComparator_0/AND_8/nandout EnComparator_0/g2 0.04fF
+C1218 EnComparator_0/na2 GND 0.17fF
+C1219 EnANDing_0/Enable_0/AND_7/a_n13_n14# EnANDing_0/Enable_0/AND_7/nandout 0.03fF
+C1220 EnComparator_0/XNOR_0/3 EnComparator_0/XNOR_0/w_n20_n60# 0.02fF
+C1221 EnComparator_0/Enable_0/AND_7/nandout GND 0.13fF
+C1222 Decoder_0/nandout0 Decoder_0/VDD 0.11fF
+C1223 Decoder_0/ns0 Decoder_0/VDD 0.17fF
+C1224 EnANDing_0/A3 GND 0.22fF
+C1225 EnAddersub_0/FA_0/AB EnAddersub_0/C1 0.01fF
+C1226 EnComparator_0/nab0 EnComparator_0/AND4_2/w_n43_2# 0.08fF
+C1227 EnAddersub_0/XOR_1/w_n20_n60# EnAddersub_0/XOR_1/1 0.07fF
+C1228 EnComparator_0/AND_1/nandout EnComparator_0/AND_1/a_n13_n14# 0.03fF
+C1229 EnComparator_0/Enable_0/AND_3/a_n13_n14# GND 0.08fF
+C1230 EnComparator_0/nab2 GND 0.18fF
+C1231 EnAddersub_0/FA_1/A D1 0.07fF
+C1232 EnAddersub_0/FA_3/XOR_1/w_n20_6# EnAddersub_0/FA_3/XOR_1/2 0.02fF
+C1233 EnComparator_0/Be3 EnComparator_0/Enable_0/AND_7/w_n23_1# 0.04fF
+C1234 EnComparator_0/Enable_0/AND_7/w_n23_1# EnComparator_0/Enable_0/AND_5/nandout 0.11fF
+C1235 EnComparator_0/NOT_5/w_n12_11# EnComparator_0/na1 0.03fF
+C1236 EnAddersub_0/FA_2/AxBandC EnAddersub_0/C2 0.01fF
+C1237 A2 B2 0.22fF
+C1238 VDD EnAddersub_0/FA_2/OR_0/w_n15_2# 0.07fF
+C1239 EnAddersub_0/FA_0/XOR_1/1 D1 0.08fF
+C1240 EnAddersub_0/FA_3/AxBandC EnAddersub_0/FA_3/OR_0/w_n15_2# 0.08fF
+C1241 EnComparator_0/na3 GND 0.17fF
+C1242 EnComparator_0/XNOR_2/w_n20_n60# VDD 0.09fF
+C1243 EnComparator_0/AND4_1/w_n43_2# VDD 0.16fF
+C1244 EnAddersub_0/XOR_1/w_n72_n14# EnAddersub_0/XOR_1/B 0.07fF
+C1245 EnANDing_0/VDD EnANDing_0/nandout0 0.11fF
+C1246 EnComparator_0/XNOR_1/w_78_n14# VDD 0.05fF
+C1247 EnAddersub_0/FA_3/XOR_0/w_n20_n60# EnAddersub_0/FA_3/B 0.08fF
+C1248 EnAddersub_0/XOR_2/2 GND 0.12fF
+C1249 EnComparator_0/XNOR_2/xorout VDD 0.07fF
+C1250 EnAddersub_0/FA_3/XOR_0/1 GND 0.18fF
+C1251 EnComparator_0/Be0 EnComparator_0/XNOR_0/w_n20_n60# 0.08fF
+C1252 EnAddersub_0/XOR_2/w_32_n14# EnAddersub_0/XOR_2/2 0.08fF
+C1253 EnAddersub_0/XOR_2/B GND 1.55fF
+C1254 EnAddersub_0/FA_3/AND_1/nandout GND 0.13fF
+C1255 Decoder_0/nandout1 D1 0.07fF
+C1256 EnComparator_0/Ae2 EnComparator_0/Ae0 0.18fF
+C1257 EnComparator_0/Enable_0/AND_7/w_n23_1# B3 0.08fF
+C1258 EnAddersub_0/XOR_2/a_n57_n33# GND 0.04fF
+C1259 EnAddersub_0/FA_0/B EnAddersub_0/XOR_0/3 0.08fF
+C1260 EnComparator_0/XNOR_3/w_n20_n60# VDD 0.09fF
+C1261 EnComparator_0/AND_1/nandout GND 0.13fF
+C1262 EnAddersub_0/FA_3/XOR_0/a_n5_n13# GND 0.04fF
+C1263 EnAddersub_0/Enable_0/AND_6/nandout EnAddersub_0/XOR_1/B 0.07fF
+C1264 VDD EnAddersub_0/FA_3/XOR_1/w_n20_6# 0.09fF
+C1265 EnComparator_0/Be3 EnComparator_0/XNOR_3/3 0.08fF
+C1266 EnAddersub_0/FA_2/XOR_1/a_n5_n29# GND 0.04fF
+C1267 EnAddersub_0/XOR_0/B D1 0.08fF
+C1268 EnAddersub_0/FA_2/XOR_1/w_n20_6# EnAddersub_0/FA_2/XOR_1/2 0.02fF
+C1269 Z2 GND 0.20fF
+C1270 EnAddersub_0/FA_0/A EnAddersub_0/FA_0/XOR_0/w_n20_6# 0.08fF
+C1271 EnComparator_0/XNOR_3/xorout VDD 0.07fF
+C1272 EnAddersub_0/XOR_2/B EnAddersub_0/XOR_2/3 0.08fF
+C1273 EnAddersub_0/FA_3/A EnAddersub_0/FA_3/B 0.51fF
+C1274 EnComparator_0/XNOR_1/2 EnComparator_0/XNOR_1/w_n20_6# 0.02fF
+C1275 EnAddersub_0/FA_2/AxBandC EnAddersub_0/FA_2/OR_0/w_n15_2# 0.08fF
+C1276 EnComparator_0/AND_2/w_n23_1# VDD 0.13fF
+C1277 VDD EnAddersub_0/FA_3/XOR_1/2 0.28fF
+C1278 D0 D1 0.17fF
+C1279 EnAddersub_0/FA_3/XOR_0/3 EnAddersub_0/FA_3/AxB 0.08fF
+C1280 EnAddersub_0/FA_0/AND_0/nandout EnAddersub_0/FA_0/AB 0.04fF
+C1281 EnComparator_0/Ae1 VDD 1.13fF
+C1282 EnComparator_0/AND_1/nandout EnComparator_0/nb1 0.14fF
+C1283 EnAddersub_0/XOR_0/w_n20_6# EnAddersub_0/XOR_0/1 0.07fF
+C1284 EnComparator_0/XNOR_1/3 EnComparator_0/XNOR_1/w_32_n14# 0.07fF
+C1285 EnComparator_0/OR4_1/norout GND 0.17fF
+C1286 EnAddersub_0/FA_0/A EnAddersub_0/Enable_0/AND_7/w_n23_1# 0.04fF
+C1287 EnAddersub_0/FA_1/XOR_0/1 GND 0.18fF
+C1288 EnComparator_0/AND_6/nandout EnComparator_0/AND_6/a_n13_n14# 0.03fF
+C1289 EnComparator_0/AND3_1/w_35_2# VDD 0.06fF
+C1290 EnComparator_0/AND_6/nandout GND 0.14fF
+C1291 EnAddersub_0/FA_1/AND_1/nandout GND 0.13fF
+C1292 EnAddersub_0/OR_0/Y EnAddersub_0/Enable_0/AND_7/nandout 0.14fF
+C1293 A3 A2 0.22fF
+C1294 EnAddersub_0/FA_2/A A1 0.03fF
+C1295 EnAddersub_0/FA_3/XOR_0/w_n72_n14# EnAddersub_0/FA_3/A 0.08fF
+C1296 Decoder_0/w_n8_70# VDD 0.06fF
+C1297 EnAddersub_0/FA_1/XOR_0/a_n5_n13# GND 0.04fF
+C1298 EnAddersub_0/FA_1/XOR_1/w_n20_6# VDD 0.09fF
+C1299 EnAddersub_0/FA_0/XOR_1/a_n5_n29# GND 0.04fF
+C1300 EnAddersub_0/FA_1/XOR_1/w_n20_6# EnAddersub_0/FA_1/XOR_1/2 0.02fF
+C1301 EnComparator_0/XNOR_0/2 VDD 0.28fF
+C1302 EnComparator_0/AND_7/w_n23_1# VDD 0.12fF
+C1303 EnComparator_0/AND_2/a_n13_n14# GND 0.08fF
+C1304 EnAddersub_0/XOR_3/B EnAddersub_0/XOR_3/1 0.08fF
+C1305 EnAddersub_0/FA_2/A EnAddersub_0/FA_2/B 0.50fF
+C1306 D2 EnComparator_0/Enable_0/AND_1/nandout 0.14fF
+C1307 EnAddersub_0/OR_0/Y A2 0.13fF
+C1308 EnAddersub_0/FA_1/AxBandC EnAddersub_0/FA_1/OR_0/w_n15_2# 0.08fF
+C1309 EnANDing_0/Enable_0/AND_7/w_n23_1# EnANDing_0/A1 0.04fF
+C1310 EnComparator_0/na1 EnComparator_0/AND_5/nandout 0.14fF
+C1311 Decoder_0/nandout0 GND 0.13fF
+C1312 EnAddersub_0/FA_1/XOR_1/2 VDD 0.28fF
+C1313 Decoder_0/ns0 GND 0.21fF
+C1314 EnANDing_0/Enable_0/AND_5/nandout VDD 0.16fF
+C1315 EnANDing_0/A0 EnANDing_0/Enable_0/AND_3/nandout 0.07fF
+C1316 EnAddersub_0/Enable_0/AND_5/nandout GND 0.13fF
+C1317 EnComparator_0/Be3 EnComparator_0/Ae3 0.01fF
+C1318 EnComparator_0/Be2 EnComparator_0/Ae2 0.11fF
+C1319 EnComparator_0/Be1 EnComparator_0/Ae1 0.02fF
+C1320 EnComparator_0/Be0 EnComparator_0/Ae0 0.01fF
+C1321 EnComparator_0/Enable_0/AND_2/nandout EnComparator_0/Ae1 0.07fF
+C1322 EnANDing_0/VDD EnANDing_0/A1 0.08fF
+C1323 EnComparator_0/XNOR_1/w_n72_n14# EnComparator_0/XNOR_1/1 0.02fF
+C1324 EnAddersub_0/FA_2/XOR_0/3 EnAddersub_0/FA_2/AxB 0.08fF
+C1325 EnAddersub_0/FA_1/AND_0/nandout VDD 0.16fF
+C1326 EnAddersub_0/XOR_1/a_n5_n29# GND 0.04fF
+C1327 EnComparator_0/XNOR_0/2 EnComparator_0/XNOR_0/w_32_n14# 0.08fF
+C1328 EnAddersub_0/XOR_0/a_47_n33# GND 0.04fF
+C1329 EnAddersub_0/FA_2/XOR_0/w_n20_n60# EnAddersub_0/FA_2/XOR_0/3 0.02fF
+C1330 EnAddersub_0/FA_0/XOR_0/2 VDD 0.28fF
+C1331 EnComparator_0/XNOR_0/w_32_n14# VDD 0.09fF
+C1332 EnAddersub_0/Enable_0/AND_2/nandout GND 0.13fF
+C1333 EnAddersub_0/Enable_0/AND_7/w_n23_1# B3 0.08fF
+C1334 EnANDing_0/Enable_0/AND_4/a_n13_n14# EnANDing_0/Enable_0/AND_4/nandout 0.03fF
+C1335 EnComparator_0/OR4_1/w_35_2# EnComparator_0/OR4_1/norout 0.10fF
+C1336 VDD EnAddersub_0/XOR_3/w_n72_n14# 0.09fF
+C1337 EnANDing_0/Enable_0/AND_7/nandout GND 0.13fF
+C1338 EnAddersub_0/FA_2/XOR_0/w_n72_n14# EnAddersub_0/FA_2/A 0.08fF
+C1339 EnAddersub_0/FA_2/AND_0/w_n23_1# VDD 0.12fF
+C1340 EnAddersub_0/FA_0/AxBandC VDD 0.08fF
+C1341 EnComparator_0/AND4_2/a_n13_n20# EnComparator_0/eq2 0.05fF
+C1342 EnComparator_0/AND_7/a_n13_n14# GND 0.08fF
+C1343 D2 EnComparator_0/Enable_0/AND_6/nandout 0.14fF
+C1344 EnComparator_0/AND_6/w_n23_1# EnComparator_0/Be2 0.06fF
+C1345 EnAddersub_0/Enable_0/AND_5/nandout EnAddersub_0/Enable_0/AND_5/a_n13_n14# 0.03fF
+C1346 EnComparator_0/OR4_0/w_35_2# X3 0.03fF
+C1347 Decoder_0/ns0 S1 0.40fF
+C1348 EnAddersub_0/FA_0/XOR_1/w_n20_6# EnAddersub_0/FA_0/XOR_1/2 0.02fF
+C1349 EnComparator_0/XNOR_2/a_n57_n33# GND 0.04fF
+C1350 EnComparator_0/Ae1 A0 0.03fF
+C1351 EnComparator_0/Be1 VDD 0.68fF
+C1352 EnANDing_0/A0 EnANDing_0/B3 0.01fF
+C1353 EnComparator_0/Enable_0/AND_2/nandout VDD 0.16fF
+C1354 EnAddersub_0/FA_1/A EnAddersub_0/FA_1/B 0.51fF
+C1355 EnComparator_0/Ae2 EnComparator_0/XNOR_2/w_n20_6# 0.08fF
+C1356 EnAddersub_0/XOR_0/1 GND 0.18fF
+C1357 EnAddersub_0/FA_2/AxBandC VDD 0.08fF
+C1358 EnAddersub_0/FA_1/AB VDD 0.09fF
+C1359 EnAddersub_0/FA_0/XOR_0/w_n72_n14# VDD 0.08fF
+C1360 EnANDing_0/A0 GND 0.22fF
+C1361 EnComparator_0/XNOR_0/w_n20_n60# EnComparator_0/XNOR_0/1 0.07fF
+C1362 EnComparator_0/AND_4/w_n23_1# EnComparator_0/nab0 0.03fF
+C1363 EnAddersub_0/FA_3/XOR_1/1 GND 0.18fF
+C1364 EnAddersub_0/FA_1/XOR_0/3 EnAddersub_0/FA_1/AxB 0.08fF
+C1365 EnComparator_0/na1 GND 0.18fF
+C1366 EnANDing_0/B1 VDD 0.26fF
+C1367 EnComparator_0/eq1 EnComparator_0/AND4_2/a_1_n20# 0.05fF
+C1368 EnComparator_0/nba1 VDD 0.17fF
+C1369 EnAddersub_0/Enable_0/AND_4/a_n13_n14# GND 0.08fF
+C1370 EnAddersub_0/FA_1/AND_0/nandout EnAddersub_0/FA_1/AB 0.04fF
+C1371 EnAddersub_0/FA_0/OR_0/norout EnAddersub_0/C1 0.03fF
+C1372 EnAddersub_0/FA_0/XOR_0/a_n5_n13# GND 0.04fF
+C1373 EnComparator_0/XNOR_3/a_n57_n33# GND 0.04fF
+C1374 EnComparator_0/XNOR_1/xorout EnComparator_0/XNOR_1/3 0.08fF
+C1375 D2 B0 0.22fF
+C1376 EnAddersub_0/FA_3/XOR_1/a_n5_n13# GND 0.04fF
+C1377 VDD A0 0.39fF
+C1378 EnAddersub_0/XOR_3/w_32_n14# EnAddersub_0/XOR_3/2 0.08fF
+C1379 D2 A1 0.31fF
+C1380 Decoder_0/VDD D2 0.04fF
+C1381 EnAddersub_0/FA_1/XOR_0/w_n72_n14# EnAddersub_0/FA_1/A 0.08fF
+C1382 EnComparator_0/na2 VDD 0.14fF
+C1383 EnAddersub_0/XOR_0/2 D1 0.08fF
+C1384 EnComparator_0/Enable_0/AND_7/nandout VDD 0.16fF
+C1385 EnComparator_0/AND4_0/w_35_2# VDD 0.06fF
+C1386 EnAddersub_0/Enable_0/AND_7/w_n23_1# EnAddersub_0/XOR_1/B 0.04fF
+C1387 EnComparator_0/Be0 EnComparator_0/Be2 0.15fF
+C1388 EnAddersub_0/FA_3/OR_0/w_35_2# EnAddersub_0/FA_3/OR_0/norout 0.10fF
+C1389 EnComparator_0/Be2 EnComparator_0/XNOR_2/1 0.08fF
+C1390 EnComparator_0/l1 EnComparator_0/l2 0.04fF
+C1391 EnANDing_0/A3 VDD 0.16fF
+C1392 EnComparator_0/nab2 VDD 0.11fF
+C1393 EnAddersub_0/FA_2/A GND 0.46fF
+C1394 EnComparator_0/AND4_2/a_n13_n20# GND 0.03fF
+C1395 Decoder_0/nandout3 Decoder_0/a_n59_n14# 0.03fF
+C1396 EnComparator_0/Enable_0/AND_0/nandout EnComparator_0/Enable_0/AND_0/a_n13_n14# 0.03fF
+C1397 EnComparator_0/na3 EnComparator_0/AND_7/w_n23_1# 0.06fF
+C1398 EnAddersub_0/FA_1/XOR_1/1 GND 0.18fF
+C1399 EnAddersub_0/FA_0/B GND 1.40fF
+C1400 EnComparator_0/na3 VDD 0.07fF
+C1401 VDD EnAddersub_0/XOR_2/w_n20_6# 0.09fF
+C1402 Decoder_0/ns1 Decoder_0/w_32_70# 0.03fF
+C1403 EnAddersub_0/FA_0/AxB EnAddersub_0/FA_0/XOR_0/w_32_n14# 0.02fF
+C1404 EnANDing_0/Enable_0/AND_7/w_n23_1# B3 0.08fF
+C1405 EnComparator_0/XNOR_1/a_47_n33# GND 0.04fF
+C1406 EnAddersub_0/FA_1/XOR_1/a_n5_n13# GND 0.04fF
+C1407 EnANDing_0/Enable_0/AND_0/nandout GND 0.13fF
+C1408 EnComparator_0/AND_8/w_n23_1# EnComparator_0/eq3 0.08fF
+C1409 VDD EnAddersub_0/XOR_2/2 0.28fF
+C1410 EnComparator_0/XNOR_2/w_n20_6# EnComparator_0/XNOR_2/1 0.07fF
+C1411 EnComparator_0/Be3 EnComparator_0/Enable_0/AND_4/nandout 0.07fF
+C1412 EnComparator_0/AND4_2/w_35_2# EnComparator_0/AND4_2/nandout 0.11fF
+C1413 VDD EnAddersub_0/FA_3/XOR_0/1 0.43fF
+C1414 EnANDing_0/Enable_0/AND_7/w_n23_1# EnANDing_0/B2 0.04fF
+C1415 EnComparator_0/AND_4/w_n23_1# EnComparator_0/AND_4/nandout 0.11fF
+C1416 VDD EnAddersub_0/XOR_2/B 0.58fF
+C1417 VDD EnAddersub_0/FA_3/AND_1/nandout 0.16fF
+C1418 EnAddersub_0/FA_2/OR_0/w_35_2# EnAddersub_0/FA_2/OR_0/norout 0.10fF
+C1419 D3 B3 0.13fF
+C1420 EnComparator_0/AND_9/w_n23_1# EnComparator_0/l2 0.03fF
+C1421 X3 GND 0.08fF
+C1422 EnComparator_0/XNOR_2/w_32_n14# EnComparator_0/XNOR_2/xorout 0.02fF
+C1423 EnComparator_0/AND_1/nandout VDD 0.16fF
+C1424 EnAddersub_0/FA_1/B EnAddersub_0/XOR_1/w_32_n14# 0.02fF
+C1425 EnANDing_0/B2 EnANDing_0/VDD 0.08fF
+C1426 EnComparator_0/AND4_0/w_n43_2# EnComparator_0/eq1 0.08fF
+C1427 EnAddersub_0/Enable_0/AND_0/nandout EnAddersub_0/OR_0/Y 0.14fF
+C1428 Z2 VDD 0.08fF
+C1429 EnAddersub_0/OR_0/w_n15_2# D0 0.10fF
+C1430 EnAddersub_0/FA_3/OR_0/norout GND 0.11fF
+C1431 EnComparator_0/AND3_0/w_35_2# VDD 0.06fF
+C1432 EnComparator_0/AND4_0/nandout EnComparator_0/eq1 0.20fF
+C1433 EnComparator_0/AND4_1/a_1_n20# EnComparator_0/eq3 0.05fF
+C1434 EnComparator_0/AND3_0/nandout EnComparator_0/eq3 0.17fF
+C1435 EnAddersub_0/XOR_3/a_n5_n29# GND 0.04fF
+C1436 EnAddersub_0/Enable_0/AND_7/w_n23_1# EnAddersub_0/Enable_0/AND_6/nandout 0.11fF
+C1437 EnAddersub_0/XOR_1/w_32_n14# EnAddersub_0/XOR_1/3 0.07fF
+C1438 EnAddersub_0/FA_1/XOR_0/1 VDD 0.43fF
+C1439 EnAddersub_0/FA_0/AND_1/a_n13_n14# EnAddersub_0/FA_0/AND_1/nandout 0.03fF
+C1440 EnComparator_0/g1 EnComparator_0/OR4_0/w_n43_2# 0.08fF
+C1441 VDD EnAddersub_0/FA_3/AND_1/w_n23_1# 0.12fF
+C1442 EnAddersub_0/FA_1/OR_0/w_35_2# EnAddersub_0/FA_1/OR_0/norout 0.10fF
+C1443 EnAddersub_0/FA_1/AND_1/nandout VDD 0.16fF
+C1444 EnComparator_0/XNOR_3/w_n20_6# EnComparator_0/XNOR_3/1 0.07fF
+C1445 EnComparator_0/AND_6/nandout VDD 0.16fF
+C1446 EnAddersub_0/FA_0/XOR_0/a_47_n33# GND 0.04fF
+C1447 EnANDing_0/nandout1 EnANDing_0/VDD 0.11fF
+C1448 EnComparator_0/Enable_0/AND_4/nandout EnComparator_0/Enable_0/AND_4/a_n13_n14# 0.03fF
+C1449 B2 B0 0.22fF
+C1450 B3 B1 0.22fF
+C1451 EnComparator_0/nba2 EnComparator_0/eq3 0.02fF
+C1452 EnComparator_0/XNOR_3/w_32_n14# EnComparator_0/XNOR_3/xorout 0.02fF
+C1453 Decoder_0/nandout2 Decoder_0/VDD 0.11fF
+C1454 Decoder_0/ns0 Decoder_0/w_n8_70# 0.03fF
+C1455 D2 GND 0.48fF
+C1456 EnAddersub_0/FA_0/A EnAddersub_0/XOR_0/B 0.00fF
+C1457 A1 B2 0.22fF
+C1458 EnAddersub_0/FA_0/AB EnAddersub_0/FA_0/OR_0/norout 0.21fF
+C1459 EnAddersub_0/FA_1/OR_0/norout GND 0.11fF
+C1460 EnComparator_0/AND_1/nandout EnComparator_0/nba1 0.04fF
+C1461 EnANDing_0/B2 B1 0.03fF
+C1462 EnComparator_0/Ae0 GND 0.39fF
+C1463 EnComparator_0/AND3_0/nandout EnComparator_0/eq2 0.20fF
+C1464 Decoder_0/ns0 VDD 0.19fF
+C1465 Decoder_0/nandout0 VDD 0.16fF
+C1466 EnAddersub_0/FA_3/XOR_1/w_n20_6# EnAddersub_0/FA_3/XOR_1/1 0.07fF
+C1467 EnComparator_0/AND3_1/a_n13_n20# EnComparator_0/eq3 0.05fF
+C1468 VDD EnAddersub_0/Enable_0/AND_5/nandout 0.16fF
+C1469 EnAddersub_0/FA_0/XOR_1/w_n20_n60# D1 0.08fF
+C1470 EnAddersub_0/FA_0/A EnAddersub_0/FA_0/AND_0/w_n23_1# 0.06fF
+C1471 EnAddersub_0/FA_2/OR_0/norout EnAddersub_0/C3 0.03fF
+C1472 EnAddersub_0/FA_0/XOR_0/1 GND 0.18fF
+C1473 EnComparator_0/AND_9/w_n23_1# EnComparator_0/AND_9/nandout 0.11fF
+C1474 EnComparator_0/XNOR_2/w_32_n14# VDD 0.09fF
+C1475 EnComparator_0/AND3_0/w_n29_2# EnComparator_0/eq1 0.07fF
+C1476 EnAddersub_0/FA_3/XOR_1/w_n20_n60# EnAddersub_0/FA_3/XOR_1/3 0.02fF
+C1477 EnAddersub_0/FA_3/XOR_1/w_32_n14# Y3 0.02fF
+C1478 EnAddersub_0/OR_0/Y EnAddersub_0/OR_0/norout 0.03fF
+C1479 EnAddersub_0/FA_1/AND_1/w_n23_1# VDD 0.12fF
+C1480 EnComparator_0/g1 EnComparator_0/g2 0.04fF
+C1481 VDD EnAddersub_0/Enable_0/AND_2/nandout 0.16fF
+C1482 EnAddersub_0/XOR_2/1 GND 0.18fF
+C1483 EnComparator_0/Ae3 EnComparator_0/Enable_0/AND_7/w_n23_1# 0.04fF
+C1484 EnAddersub_0/FA_0/AND_1/nandout EnAddersub_0/FA_0/AND_1/w_n23_1# 0.11fF
+C1485 EnANDing_0/Enable_0/AND_7/nandout VDD 0.16fF
+C1486 EnAddersub_0/FA_3/XOR_1/3 Y3 0.08fF
+C1487 EnAddersub_0/XOR_2/w_n20_6# EnAddersub_0/XOR_2/2 0.02fF
+C1488 EnComparator_0/Be3 EnComparator_0/XNOR_3/w_n72_n14# 0.07fF
+C1489 EnAddersub_0/XOR_2/a_n5_n13# GND 0.04fF
+C1490 EnComparator_0/XNOR_3/w_32_n14# VDD 0.09fF
+C1491 EnAddersub_0/FA_3/AxB GND 0.21fF
+C1492 VDD EnAddersub_0/XOR_0/1 0.43fF
+C1493 EnAddersub_0/FA_2/XOR_1/w_n20_6# EnAddersub_0/FA_2/XOR_1/1 0.07fF
+C1494 Z0 GND 0.16fF
+C1495 EnANDing_0/A0 VDD 0.16fF
+C1496 EnAddersub_0/FA_1/OR_0/norout EnAddersub_0/C2 0.03fF
+C1497 EnComparator_0/na2 EnComparator_0/AND_6/nandout 0.14fF
+C1498 EnAddersub_0/FA_1/A EnAddersub_0/XOR_1/B 0.01fF
+C1499 EnAddersub_0/Enable_0/AND_1/nandout EnAddersub_0/Enable_0/AND_7/w_n23_1# 0.11fF
+C1500 VDD EnAddersub_0/FA_3/XOR_1/1 0.43fF
+C1501 EnComparator_0/na1 VDD 0.14fF
+C1502 EnAddersub_0/OR_0/norout D1 0.21fF
+C1503 EnAddersub_0/FA_2/XOR_1/w_n20_n60# EnAddersub_0/FA_2/XOR_1/3 0.02fF
+C1504 EnAddersub_0/FA_2/XOR_1/w_32_n14# Y2 0.02fF
+C1505 EnANDing_0/a_33_n14# EnANDing_0/nandout1 0.03fF
+C1506 A3 B0 0.22fF
+C1507 EnAddersub_0/FA_3/B EnAddersub_0/FA_3/XOR_0/3 0.08fF
+C1508 EnComparator_0/AND4_1/a_1_n20# GND 0.03fF
+C1509 EnComparator_0/AND3_0/nandout GND 0.06fF
+C1510 EnAddersub_0/FA_3/XOR_0/w_32_n14# EnAddersub_0/FA_3/AxB 0.02fF
+C1511 A3 A1 0.22fF
+C1512 EnAddersub_0/FA_2/XOR_1/3 Y2 0.08fF
+C1513 EnComparator_0/AND_6/nandout EnComparator_0/nab2 0.04fF
+C1514 EnComparator_0/Be2 GND 1.73fF
+C1515 EnComparator_0/Enable_0/AND_3/nandout GND 0.13fF
+C1516 EnAddersub_0/OR_0/Y B0 0.13fF
+C1517 EnAddersub_0/XOR_1/B EnAddersub_0/XOR_1/1 0.08fF
+C1518 A1 EnAddersub_0/OR_0/Y 0.13fF
+C1519 EnAddersub_0/FA_3/AND_0/w_n23_1# EnAddersub_0/FA_3/A 0.06fF
+C1520 X1 GND 0.08fF
+C1521 EnAddersub_0/FA_1/AxB GND 0.21fF
+C1522 Decoder_0/VDD S0 0.17fF
+C1523 EnAddersub_0/XOR_0/w_n72_n14# EnAddersub_0/XOR_0/B 0.07fF
+C1524 EnAddersub_0/FA_1/XOR_1/w_n20_6# EnAddersub_0/FA_1/XOR_1/1 0.07fF
+C1525 EnAddersub_0/XOR_3/B EnAddersub_0/XOR_3/w_n20_n60# 0.08fF
+C1526 EnANDing_0/Enable_0/AND_1/a_n13_n14# EnANDing_0/Enable_0/AND_1/nandout 0.03fF
+C1527 EnComparator_0/nba2 GND 0.15fF
+C1528 EnANDing_0/B3 B2 0.03fF
+C1529 EnComparator_0/Enable_0/AND_0/nandout EnComparator_0/Enable_0/AND_7/w_n23_1# 0.11fF
+C1530 EnAddersub_0/FA_2/A VDD 0.95fF
+C1531 EnComparator_0/Ae1 EnComparator_0/XNOR_1/w_n20_6# 0.08fF
+C1532 EnComparator_0/na1 EnComparator_0/Be1 0.02fF
+C1533 Decoder_0/a_79_n14# GND 0.08fF
+C1534 Decoder_0/nandout2 GND 0.13fF
+C1535 EnAddersub_0/FA_3/AND_1/nandout EnAddersub_0/FA_3/AND_1/w_n23_1# 0.11fF
+C1536 EnAddersub_0/FA_1/XOR_1/1 VDD 0.43fF
+C1537 EnAddersub_0/FA_0/B VDD 0.69fF
+C1538 EnAddersub_0/XOR_0/2 EnAddersub_0/XOR_0/w_32_n14# 0.08fF
+C1539 EnAddersub_0/FA_1/XOR_1/w_n20_n60# EnAddersub_0/FA_1/XOR_1/3 0.02fF
+C1540 EnAddersub_0/FA_1/XOR_1/w_32_n14# Y1 0.02fF
+C1541 B2 GND 0.07fF
+C1542 EnAddersub_0/FA_2/B EnAddersub_0/FA_2/XOR_0/3 0.08fF
+C1543 EnANDing_0/B1 EnANDing_0/A0 0.01fF
+C1544 EnComparator_0/AND3_1/a_n13_n20# GND 0.03fF
+C1545 Decoder_0/a_n59_n14# GND 0.08fF
+C1546 EnAddersub_0/FA_2/XOR_0/w_32_n14# EnAddersub_0/FA_2/AxB 0.02fF
+C1547 EnANDing_0/B2 EnANDing_0/A2 0.02fF
+C1548 EnANDing_0/Enable_0/AND_0/nandout VDD 0.16fF
+C1549 EnComparator_0/XNOR_0/w_n20_n60# VDD 0.09fF
+C1550 EnAddersub_0/FA_1/XOR_1/3 Y1 0.08fF
+C1551 EnANDing_0/a_n13_n14# EnANDing_0/nandout2 0.03fF
+C1552 EnAddersub_0/XOR_1/w_n72_n14# EnAddersub_0/XOR_1/1 0.02fF
+C1553 EnAddersub_0/FA_2/AND_0/w_n23_1# EnAddersub_0/FA_2/A 0.06fF
+C1554 Decoder_0/VDD D1 0.04fF
+C1555 EnComparator_0/XNOR_1/w_n20_6# VDD 0.09fF
+C1556 EnComparator_0/l3 GND 0.24fF
+C1557 X3 VDD 0.07fF
+C1558 EnComparator_0/Enable_0/AND_5/a_n13_n14# GND 0.08fF
+C1559 EnAddersub_0/Enable_0/AND_5/nandout EnAddersub_0/XOR_2/B 0.07fF
+C1560 EnComparator_0/Enable_0/AND_7/w_n23_1# EnComparator_0/Enable_0/AND_4/nandout 0.11fF
+C1561 EnComparator_0/OR4_0/w_n43_2# EnComparator_0/OR4_0/a_1_10# 0.01fF
+C1562 Decoder_0/nandout2 S1 0.14fF
+C1563 A2 B3 0.22fF
+C1564 EnAddersub_0/FA_0/XOR_1/w_n20_6# EnAddersub_0/FA_0/XOR_1/1 0.07fF
+C1565 EnComparator_0/XNOR_2/a_n5_n13# GND 0.04fF
+C1566 EnComparator_0/OR4_1/w_35_2# X1 0.03fF
+C1567 EnAddersub_0/FA_0/AND_0/nandout EnAddersub_0/FA_0/AND_0/w_n23_1# 0.11fF
+C1568 EnComparator_0/OR4_1/w_n43_2# EnComparator_0/l2 0.08fF
+C1569 EnANDing_0/A1 EnANDing_0/Enable_0/AND_2/nandout 0.07fF
+C1570 EnAddersub_0/FA_3/XOR_0/w_n20_6# EnAddersub_0/FA_3/XOR_0/2 0.02fF
+C1571 EnAddersub_0/FA_2/AND_1/nandout EnAddersub_0/FA_2/AND_1/w_n23_1# 0.11fF
+C1572 EnComparator_0/XNOR_1/w_n20_n60# VDD 0.09fF
+C1573 EnComparator_0/AND4_2/w_n43_2# EnComparator_0/eq3 0.10fF
+C1574 EnComparator_0/OR4_0/norout X3 0.03fF
+C1575 EnAddersub_0/FA_0/XOR_1/w_n20_n60# EnAddersub_0/FA_0/XOR_1/3 0.02fF
+C1576 EnAddersub_0/FA_0/XOR_1/w_32_n14# Y0 0.02fF
+C1577 EnAddersub_0/FA_1/B EnAddersub_0/FA_1/XOR_0/3 0.08fF
+C1578 EnAddersub_0/FA_0/XOR_0/w_n72_n14# EnAddersub_0/FA_0/B 0.07fF
+C1579 EnAddersub_0/FA_0/AxB GND 0.21fF
+C1580 EnAddersub_0/FA_1/XOR_0/w_32_n14# EnAddersub_0/FA_1/AxB 0.02fF
+C1581 EnComparator_0/AND4_2/nandout EnComparator_0/l0 0.03fF
+C1582 EnAddersub_0/XOR_3/B GND 1.56fF
+C1583 EnAddersub_0/FA_0/XOR_1/3 Y0 0.08fF
+C1584 EnComparator_0/Ae1 EnComparator_0/Ae0 1.08fF
+C1585 EnComparator_0/XNOR_3/a_n5_n13# GND 0.04fF
+C1586 EnComparator_0/AND4_2/nandout EnComparator_0/eq3 0.17fF
+C1587 EnComparator_0/Enable_0/AND_7/w_n23_1# B1 0.08fF
+C1588 EnComparator_0/AND_4/nandout EnComparator_0/AND_4/a_n13_n14# 0.03fF
+C1589 EnAddersub_0/XOR_0/w_n20_6# D1 0.08fF
+C1590 EnComparator_0/NOT_0/w_n12_11# EnComparator_0/nb0 0.03fF
+C1591 EnComparator_0/AND_2/nandout GND 0.13fF
+C1592 EnAddersub_0/OR_0/Y EnAddersub_0/Enable_0/AND_3/nandout 0.14fF
+C1593 Y3 GND 0.04fF
+C1594 EnAddersub_0/XOR_3/w_n20_6# EnAddersub_0/XOR_3/2 0.02fF
+C1595 EnAddersub_0/FA_1/AND_0/w_n23_1# EnAddersub_0/FA_1/A 0.06fF
+C1596 EnAddersub_0/FA_0/XOR_0/3 EnAddersub_0/FA_0/XOR_0/w_n20_n60# 0.02fF
+C1597 EnAddersub_0/FA_3/AxB EnAddersub_0/FA_3/XOR_1/w_n20_6# 0.08fF
+C1598 EnComparator_0/Be2 EnComparator_0/XNOR_2/w_n20_n60# 0.08fF
+C1599 A3 GND 0.07fF
+C1600 EnComparator_0/AND_3/w_n23_1# VDD 0.13fF
+C1601 D2 VDD 0.73fF
+C1602 EnANDing_0/Enable_0/AND_4/a_n13_n14# GND 0.08fF
+C1603 EnAddersub_0/FA_0/AND_0/w_n23_1# EnAddersub_0/FA_0/AB 0.03fF
+C1604 EnAddersub_0/FA_2/XOR_0/w_n20_6# EnAddersub_0/FA_2/XOR_0/2 0.02fF
+C1605 EnAddersub_0/FA_1/AND_1/nandout EnAddersub_0/FA_1/AND_1/w_n23_1# 0.11fF
+C1606 EnComparator_0/Be1 EnComparator_0/XNOR_1/w_n20_n60# 0.08fF
+C1607 EnComparator_0/Ae0 EnComparator_0/XNOR_0/2 0.08fF
+C1608 EnComparator_0/AND4_2/w_n43_2# EnComparator_0/eq2 0.10fF
+C1609 EnAddersub_0/FA_3/AxB EnAddersub_0/FA_3/XOR_1/2 0.08fF
+C1610 EnComparator_0/Ae0 VDD 1.10fF
+C1611 EnAddersub_0/OR_0/Y GND 0.35fF
+C1612 EnANDing_0/a_79_n14# GND 0.08fF
+C1613 S0 GND 0.12fF
+C1614 EnComparator_0/Enable_0/AND_0/nandout EnComparator_0/Ae3 0.07fF
+C1615 EnComparator_0/XNOR_1/2 EnComparator_0/XNOR_1/w_32_n14# 0.08fF
+C1616 EnAddersub_0/FA_0/XOR_0/1 VDD 0.43fF
+C1617 EnANDing_0/Enable_0/AND_0/nandout EnANDing_0/A3 0.07fF
+C1618 EnComparator_0/AND4_2/nandout EnComparator_0/eq2 0.17fF
+C1619 EnComparator_0/AND_7/nandout GND 0.14fF
+C1620 GND GND 37.85fF
+C1621 EnAddersub_0/XOR_3/a_47_n33# GND 0.01fF
+C1622 EnAddersub_0/XOR_3/a_n57_n33# GND 0.01fF
+C1623 EnAddersub_0/XOR_3/a_n5_n29# GND 0.01fF
+C1624 EnAddersub_0/XOR_3/a_n5_n13# GND 0.01fF
+C1625 EnAddersub_0/XOR_3/3 GND 0.50fF
+C1626 EnAddersub_0/XOR_3/2 GND 0.11fF
+C1627 EnAddersub_0/XOR_3/1 GND 0.62fF
+C1628 D1 GND 3.14fF
+C1629 EnAddersub_0/XOR_3/w_n20_n60# GND 0.64fF
+C1630 EnAddersub_0/XOR_3/w_32_n14# GND 0.64fF
+C1631 EnAddersub_0/XOR_3/w_n72_n14# GND 0.64fF
+C1632 EnAddersub_0/XOR_3/w_n20_6# GND 0.28fF
+C1633 EnAddersub_0/XOR_2/a_47_n33# GND 0.01fF
+C1634 EnAddersub_0/XOR_2/a_n57_n33# GND 0.01fF
+C1635 EnAddersub_0/XOR_2/a_n5_n29# GND 0.01fF
+C1636 EnAddersub_0/XOR_2/a_n5_n13# GND 0.01fF
+C1637 EnAddersub_0/XOR_2/3 GND 0.50fF
+C1638 EnAddersub_0/XOR_2/2 GND 0.11fF
+C1639 EnAddersub_0/XOR_2/1 GND 0.62fF
+C1640 EnAddersub_0/XOR_2/w_n20_n60# GND 0.64fF
+C1641 EnAddersub_0/XOR_2/w_32_n14# GND 0.64fF
+C1642 EnAddersub_0/XOR_2/w_n72_n14# GND 0.64fF
+C1643 EnAddersub_0/XOR_2/w_n20_6# GND 0.28fF
+C1644 EnAddersub_0/XOR_1/a_47_n33# GND 0.01fF
+C1645 EnAddersub_0/XOR_1/a_n57_n33# GND 0.01fF
+C1646 EnAddersub_0/XOR_1/a_n5_n29# GND 0.01fF
+C1647 EnAddersub_0/XOR_1/a_n5_n13# GND 0.01fF
+C1648 EnAddersub_0/XOR_1/3 GND 0.50fF
+C1649 EnAddersub_0/XOR_1/2 GND 0.11fF
+C1650 EnAddersub_0/XOR_1/1 GND 0.62fF
+C1651 EnAddersub_0/XOR_1/w_n20_n60# GND 0.64fF
+C1652 EnAddersub_0/XOR_1/w_32_n14# GND 0.64fF
+C1653 EnAddersub_0/XOR_1/w_n72_n14# GND 0.64fF
+C1654 EnAddersub_0/XOR_1/w_n20_6# GND 0.28fF
+C1655 EnAddersub_0/XOR_0/a_47_n33# GND 0.01fF
+C1656 EnAddersub_0/XOR_0/a_n57_n33# GND 0.01fF
+C1657 EnAddersub_0/XOR_0/a_n5_n29# GND 0.01fF
+C1658 EnAddersub_0/XOR_0/a_n5_n13# GND 0.01fF
+C1659 EnAddersub_0/XOR_0/3 GND 0.50fF
+C1660 EnAddersub_0/XOR_0/2 GND 0.11fF
+C1661 EnAddersub_0/XOR_0/1 GND 0.62fF
+C1662 EnAddersub_0/XOR_0/w_n20_n60# GND 0.64fF
+C1663 EnAddersub_0/XOR_0/w_32_n14# GND 0.64fF
+C1664 EnAddersub_0/XOR_0/w_n72_n14# GND 0.64fF
+C1665 EnAddersub_0/XOR_0/w_n20_6# GND 0.28fF
+C1666 EnAddersub_0/OR_0/norout GND 0.38fF
+C1667 D0 GND 0.87fF
+C1668 EnAddersub_0/OR_0/w_35_2# GND 0.50fF
+C1669 EnAddersub_0/OR_0/w_n15_2# GND 0.88fF
+C1670 EnAddersub_0/Enable_0/AND_7/a_n13_n14# GND 0.01fF
+C1671 EnAddersub_0/XOR_0/B GND 0.82fF
+C1672 EnAddersub_0/Enable_0/AND_7/nandout GND 0.19fF
+C1673 EnAddersub_0/Enable_0/AND_6/a_n13_n14# GND 0.01fF
+C1674 EnAddersub_0/XOR_1/B GND 0.81fF
+C1675 EnAddersub_0/Enable_0/AND_6/nandout GND 0.19fF
+C1676 EnAddersub_0/Enable_0/AND_4/a_n13_n14# GND 0.01fF
+C1677 EnAddersub_0/XOR_3/B GND 0.81fF
+C1678 EnAddersub_0/Enable_0/AND_4/nandout GND 0.19fF
+C1679 EnAddersub_0/Enable_0/AND_5/a_n13_n14# GND 0.01fF
+C1680 EnAddersub_0/XOR_2/B GND 0.81fF
+C1681 EnAddersub_0/Enable_0/AND_5/nandout GND 0.19fF
+C1682 EnAddersub_0/Enable_0/AND_3/a_n13_n14# GND 0.01fF
+C1683 EnAddersub_0/Enable_0/AND_3/nandout GND 0.19fF
+C1684 EnAddersub_0/Enable_0/AND_2/a_n13_n14# GND 0.01fF
+C1685 EnAddersub_0/Enable_0/AND_2/nandout GND 0.19fF
+C1686 EnAddersub_0/Enable_0/AND_1/a_n13_n14# GND 0.01fF
+C1687 EnAddersub_0/Enable_0/AND_1/nandout GND 0.19fF
+C1688 EnAddersub_0/Enable_0/AND_7/w_n23_1# GND 6.28fF
+C1689 EnAddersub_0/Enable_0/AND_0/a_n13_n14# GND 0.01fF
+C1690 EnAddersub_0/Enable_0/AND_0/nandout GND 0.19fF
+C1691 EnAddersub_0/OR_0/Y GND 4.33fF
+C1692 EnAddersub_0/C3 GND 1.63fF
+C1693 EnAddersub_0/FA_3/XOR_1/a_47_n33# GND 0.01fF
+C1694 EnAddersub_0/FA_3/XOR_1/a_n57_n33# GND 0.01fF
+C1695 EnAddersub_0/FA_3/XOR_1/a_n5_n29# GND 0.01fF
+C1696 EnAddersub_0/FA_3/XOR_1/a_n5_n13# GND 0.01fF
+C1697 Y3 GND 0.39fF
+C1698 EnAddersub_0/FA_3/XOR_1/3 GND 0.50fF
+C1699 EnAddersub_0/FA_3/XOR_1/2 GND 0.11fF
+C1700 EnAddersub_0/FA_3/XOR_1/1 GND 0.62fF
+C1701 EnAddersub_0/FA_3/XOR_1/w_n20_n60# GND 0.64fF
+C1702 EnAddersub_0/FA_3/XOR_1/w_32_n14# GND 0.64fF
+C1703 EnAddersub_0/FA_3/XOR_1/w_n72_n14# GND 0.64fF
+C1704 EnAddersub_0/FA_3/XOR_1/w_n20_6# GND 0.28fF
+C1705 C GND 0.44fF
+C1706 EnAddersub_0/FA_3/OR_0/norout GND 0.38fF
+C1707 EnAddersub_0/FA_3/OR_0/w_35_2# GND 0.50fF
+C1708 EnAddersub_0/FA_3/OR_0/w_n15_2# GND 0.88fF
+C1709 EnAddersub_0/FA_3/XOR_0/a_47_n33# GND 0.01fF
+C1710 EnAddersub_0/FA_3/XOR_0/a_n57_n33# GND 0.01fF
+C1711 EnAddersub_0/FA_3/XOR_0/a_n5_n29# GND 0.01fF
+C1712 EnAddersub_0/FA_3/XOR_0/a_n5_n13# GND 0.01fF
+C1713 EnAddersub_0/FA_3/AxB GND 1.03fF
+C1714 EnAddersub_0/FA_3/XOR_0/3 GND 0.50fF
+C1715 EnAddersub_0/FA_3/B GND 1.75fF
+C1716 EnAddersub_0/FA_3/XOR_0/2 GND 0.11fF
+C1717 EnAddersub_0/FA_3/XOR_0/1 GND 0.62fF
+C1718 EnAddersub_0/FA_3/A GND 1.59fF
+C1719 EnAddersub_0/FA_3/XOR_0/w_n20_n60# GND 0.64fF
+C1720 EnAddersub_0/FA_3/XOR_0/w_32_n14# GND 0.64fF
+C1721 EnAddersub_0/FA_3/XOR_0/w_n72_n14# GND 0.64fF
+C1722 EnAddersub_0/FA_3/XOR_0/w_n20_6# GND 0.28fF
+C1723 EnAddersub_0/FA_3/AND_1/a_n13_n14# GND 0.01fF
+C1724 EnAddersub_0/FA_3/AxBandC GND 0.34fF
+C1725 EnAddersub_0/FA_3/AND_1/nandout GND 0.19fF
+C1726 EnAddersub_0/FA_3/AND_1/w_n23_1# GND 0.79fF
+C1727 EnAddersub_0/FA_3/AND_0/a_n13_n14# GND 0.01fF
+C1728 EnAddersub_0/FA_3/AB GND 0.65fF
+C1729 EnAddersub_0/FA_3/AND_0/nandout GND 0.19fF
+C1730 EnAddersub_0/FA_3/AND_0/w_n23_1# GND 0.79fF
+C1731 EnAddersub_0/FA_2/XOR_1/a_47_n33# GND 0.01fF
+C1732 EnAddersub_0/FA_2/XOR_1/a_n57_n33# GND 0.01fF
+C1733 EnAddersub_0/FA_2/XOR_1/a_n5_n29# GND 0.01fF
+C1734 EnAddersub_0/FA_2/XOR_1/a_n5_n13# GND 0.01fF
+C1735 Y2 GND 0.36fF
+C1736 EnAddersub_0/FA_2/XOR_1/3 GND 0.50fF
+C1737 EnAddersub_0/FA_2/XOR_1/2 GND 0.11fF
+C1738 EnAddersub_0/FA_2/XOR_1/1 GND 0.62fF
+C1739 EnAddersub_0/FA_2/XOR_1/w_n20_n60# GND 0.64fF
+C1740 EnAddersub_0/FA_2/XOR_1/w_32_n14# GND 0.64fF
+C1741 EnAddersub_0/FA_2/XOR_1/w_n72_n14# GND 0.64fF
+C1742 EnAddersub_0/FA_2/XOR_1/w_n20_6# GND 0.28fF
+C1743 EnAddersub_0/FA_2/OR_0/norout GND 0.38fF
+C1744 EnAddersub_0/FA_2/OR_0/w_35_2# GND 0.50fF
+C1745 EnAddersub_0/FA_2/OR_0/w_n15_2# GND 0.88fF
+C1746 EnAddersub_0/FA_2/XOR_0/a_47_n33# GND 0.01fF
+C1747 EnAddersub_0/FA_2/XOR_0/a_n57_n33# GND 0.01fF
+C1748 EnAddersub_0/FA_2/XOR_0/a_n5_n29# GND 0.01fF
+C1749 EnAddersub_0/FA_2/XOR_0/a_n5_n13# GND 0.01fF
+C1750 EnAddersub_0/FA_2/AxB GND 1.03fF
+C1751 EnAddersub_0/FA_2/XOR_0/3 GND 0.50fF
+C1752 EnAddersub_0/FA_2/B GND 1.70fF
+C1753 EnAddersub_0/FA_2/XOR_0/2 GND 0.11fF
+C1754 VDD GND 23.73fF
+C1755 EnAddersub_0/FA_2/XOR_0/1 GND 0.62fF
+C1756 EnAddersub_0/FA_2/A GND 1.59fF
+C1757 EnAddersub_0/FA_2/XOR_0/w_n20_n60# GND 0.64fF
+C1758 EnAddersub_0/FA_2/XOR_0/w_32_n14# GND 0.64fF
+C1759 EnAddersub_0/FA_2/XOR_0/w_n72_n14# GND 0.64fF
+C1760 EnAddersub_0/FA_2/XOR_0/w_n20_6# GND 0.28fF
+C1761 EnAddersub_0/FA_2/AND_1/a_n13_n14# GND 0.01fF
+C1762 EnAddersub_0/FA_2/AxBandC GND 0.34fF
+C1763 EnAddersub_0/FA_2/AND_1/nandout GND 0.19fF
+C1764 EnAddersub_0/FA_2/AND_1/w_n23_1# GND 0.79fF
+C1765 EnAddersub_0/FA_2/AND_0/a_n13_n14# GND 0.01fF
+C1766 EnAddersub_0/FA_2/AB GND 0.65fF
+C1767 EnAddersub_0/FA_2/AND_0/nandout GND 0.19fF
+C1768 EnAddersub_0/FA_2/AND_0/w_n23_1# GND 0.79fF
+C1769 EnAddersub_0/C1 GND 1.40fF
+C1770 EnAddersub_0/FA_1/XOR_1/a_47_n33# GND 0.01fF
+C1771 EnAddersub_0/FA_1/XOR_1/a_n57_n33# GND 0.01fF
+C1772 EnAddersub_0/FA_1/XOR_1/a_n5_n29# GND 0.01fF
+C1773 EnAddersub_0/FA_1/XOR_1/a_n5_n13# GND 0.01fF
+C1774 Y1 GND 0.27fF
+C1775 EnAddersub_0/FA_1/XOR_1/3 GND 0.50fF
+C1776 EnAddersub_0/FA_1/XOR_1/2 GND 0.11fF
+C1777 EnAddersub_0/FA_1/XOR_1/1 GND 0.62fF
+C1778 EnAddersub_0/FA_1/XOR_1/w_n20_n60# GND 0.64fF
+C1779 EnAddersub_0/FA_1/XOR_1/w_32_n14# GND 0.64fF
+C1780 EnAddersub_0/FA_1/XOR_1/w_n72_n14# GND 0.64fF
+C1781 EnAddersub_0/FA_1/XOR_1/w_n20_6# GND 0.28fF
+C1782 EnAddersub_0/FA_1/OR_0/norout GND 0.38fF
+C1783 EnAddersub_0/FA_1/OR_0/w_35_2# GND 0.50fF
+C1784 EnAddersub_0/FA_1/OR_0/w_n15_2# GND 0.88fF
+C1785 EnAddersub_0/FA_1/XOR_0/a_47_n33# GND 0.01fF
+C1786 EnAddersub_0/FA_1/XOR_0/a_n57_n33# GND 0.01fF
+C1787 EnAddersub_0/FA_1/XOR_0/a_n5_n29# GND 0.01fF
+C1788 EnAddersub_0/FA_1/XOR_0/a_n5_n13# GND 0.01fF
+C1789 EnAddersub_0/FA_1/AxB GND 1.03fF
+C1790 EnAddersub_0/FA_1/XOR_0/3 GND 0.50fF
+C1791 EnAddersub_0/FA_1/B GND 1.99fF
+C1792 EnAddersub_0/FA_1/XOR_0/2 GND 0.11fF
+C1793 EnAddersub_0/FA_1/XOR_0/1 GND 0.62fF
+C1794 EnAddersub_0/FA_1/A GND 1.59fF
+C1795 EnAddersub_0/FA_1/XOR_0/w_n20_n60# GND 0.64fF
+C1796 EnAddersub_0/FA_1/XOR_0/w_32_n14# GND 0.64fF
+C1797 EnAddersub_0/FA_1/XOR_0/w_n72_n14# GND 0.64fF
+C1798 EnAddersub_0/FA_1/XOR_0/w_n20_6# GND 0.28fF
+C1799 EnAddersub_0/FA_1/AND_1/a_n13_n14# GND 0.01fF
+C1800 EnAddersub_0/FA_1/AxBandC GND 0.34fF
+C1801 EnAddersub_0/FA_1/AND_1/nandout GND 0.19fF
+C1802 EnAddersub_0/FA_1/AND_1/w_n23_1# GND 0.79fF
+C1803 EnAddersub_0/FA_1/AND_0/a_n13_n14# GND 0.01fF
+C1804 EnAddersub_0/FA_1/AB GND 0.65fF
+C1805 EnAddersub_0/FA_1/AND_0/nandout GND 0.19fF
+C1806 EnAddersub_0/FA_1/AND_0/w_n23_1# GND 0.79fF
+C1807 EnAddersub_0/FA_0/XOR_1/a_47_n33# GND 0.01fF
+C1808 EnAddersub_0/FA_0/XOR_1/a_n57_n33# GND 0.01fF
+C1809 EnAddersub_0/FA_0/XOR_1/a_n5_n29# GND 0.01fF
+C1810 EnAddersub_0/FA_0/XOR_1/a_n5_n13# GND 0.01fF
+C1811 Y0 GND 0.19fF
+C1812 EnAddersub_0/FA_0/XOR_1/3 GND 0.50fF
+C1813 EnAddersub_0/FA_0/XOR_1/2 GND 0.11fF
+C1814 EnAddersub_0/FA_0/XOR_1/1 GND 0.62fF
+C1815 EnAddersub_0/FA_0/XOR_1/w_n20_n60# GND 0.64fF
+C1816 EnAddersub_0/FA_0/XOR_1/w_32_n14# GND 0.64fF
+C1817 EnAddersub_0/FA_0/XOR_1/w_n72_n14# GND 0.64fF
+C1818 EnAddersub_0/FA_0/XOR_1/w_n20_6# GND 0.28fF
+C1819 EnAddersub_0/FA_0/OR_0/norout GND 0.38fF
+C1820 EnAddersub_0/FA_0/OR_0/w_35_2# GND 0.50fF
+C1821 EnAddersub_0/FA_0/OR_0/w_n15_2# GND 0.88fF
+C1822 EnAddersub_0/FA_0/XOR_0/a_47_n33# GND 0.01fF
+C1823 EnAddersub_0/FA_0/XOR_0/a_n57_n33# GND 0.01fF
+C1824 EnAddersub_0/FA_0/XOR_0/a_n5_n29# GND 0.01fF
+C1825 EnAddersub_0/FA_0/XOR_0/a_n5_n13# GND 0.01fF
+C1826 EnAddersub_0/FA_0/AxB GND 1.03fF
+C1827 EnAddersub_0/FA_0/XOR_0/3 GND 0.50fF
+C1828 EnAddersub_0/FA_0/B GND 2.15fF
+C1829 EnAddersub_0/FA_0/XOR_0/2 GND 0.11fF
+C1830 EnAddersub_0/FA_0/XOR_0/1 GND 0.62fF
+C1831 EnAddersub_0/FA_0/A GND 1.59fF
+C1832 EnAddersub_0/FA_0/XOR_0/w_n20_n60# GND 0.64fF
+C1833 EnAddersub_0/FA_0/XOR_0/w_32_n14# GND 0.64fF
+C1834 EnAddersub_0/FA_0/XOR_0/w_n72_n14# GND 0.64fF
+C1835 EnAddersub_0/FA_0/XOR_0/w_n20_6# GND 0.28fF
+C1836 EnAddersub_0/FA_0/AND_1/a_n13_n14# GND 0.01fF
+C1837 EnAddersub_0/FA_0/AxBandC GND 0.34fF
+C1838 EnAddersub_0/FA_0/AND_1/nandout GND 0.19fF
+C1839 EnAddersub_0/FA_0/AND_1/w_n23_1# GND 0.79fF
+C1840 EnAddersub_0/FA_0/AND_0/a_n13_n14# GND 0.01fF
+C1841 EnAddersub_0/FA_0/AB GND 0.65fF
+C1842 EnAddersub_0/FA_0/AND_0/nandout GND 0.19fF
+C1843 EnAddersub_0/FA_0/AND_0/w_n23_1# GND 0.79fF
+C1844 EnANDing_0/a_79_n14# GND 0.01fF
+C1845 EnANDing_0/a_33_n14# GND 0.01fF
+C1846 EnANDing_0/a_n13_n14# GND 0.01fF
+C1847 EnANDing_0/a_n59_n14# GND 0.01fF
+C1848 Z0 GND 0.13fF
+C1849 Z1 GND 0.39fF
+C1850 Z2 GND 0.39fF
+C1851 Z3 GND 0.00fF
+C1852 EnANDing_0/nandout1 GND 0.19fF
+C1853 EnANDing_0/nandout3 GND 0.19fF
+C1854 EnANDing_0/VDD GND 3.18fF
+C1855 EnANDing_0/Enable_0/AND_7/a_n13_n14# GND 0.01fF
+C1856 EnANDing_0/B0 GND 0.50fF
+C1857 EnANDing_0/Enable_0/AND_7/nandout GND 0.19fF
+C1858 EnANDing_0/Enable_0/AND_6/a_n13_n14# GND 0.01fF
+C1859 EnANDing_0/B1 GND 1.12fF
+C1860 EnANDing_0/Enable_0/AND_6/nandout GND 0.19fF
+C1861 EnANDing_0/Enable_0/AND_4/a_n13_n14# GND 0.01fF
+C1862 EnANDing_0/B3 GND 1.26fF
+C1863 EnANDing_0/Enable_0/AND_4/nandout GND 0.19fF
+C1864 EnANDing_0/Enable_0/AND_5/a_n13_n14# GND 0.01fF
+C1865 EnANDing_0/Enable_0/AND_5/nandout GND 0.19fF
+C1866 EnANDing_0/Enable_0/AND_3/a_n13_n14# GND 0.01fF
+C1867 EnANDing_0/A0 GND 0.61fF
+C1868 EnANDing_0/Enable_0/AND_3/nandout GND 0.19fF
+C1869 EnANDing_0/Enable_0/AND_2/a_n13_n14# GND 0.01fF
+C1870 EnANDing_0/A1 GND 0.61fF
+C1871 EnANDing_0/Enable_0/AND_2/nandout GND 0.19fF
+C1872 EnANDing_0/Enable_0/AND_1/a_n13_n14# GND 0.01fF
+C1873 EnANDing_0/A2 GND 0.61fF
+C1874 EnANDing_0/Enable_0/AND_1/nandout GND 0.19fF
+C1875 EnANDing_0/Enable_0/AND_7/w_n23_1# GND 6.28fF
+C1876 EnANDing_0/Enable_0/AND_0/a_n13_n14# GND 0.01fF
+C1877 EnANDing_0/A3 GND 0.61fF
+C1878 EnANDing_0/Enable_0/AND_0/nandout GND 0.19fF
+C1879 D3 GND 4.26fF
+C1880 EnComparator_0/eq2 GND 1.57fF
+C1881 EnComparator_0/eq3 GND 8.36fF
+C1882 EnComparator_0/na0 GND 0.53fF
+C1883 EnComparator_0/NOT_4/w_n12_11# GND 0.44fF
+C1884 EnComparator_0/nb3 GND 0.49fF
+C1885 EnComparator_0/NOT_3/w_n12_11# GND 0.44fF
+C1886 EnComparator_0/nb2 GND 0.35fF
+C1887 EnComparator_0/NOT_2/w_n12_11# GND 0.44fF
+C1888 EnComparator_0/XNOR_3/a_47_n33# GND 0.01fF
+C1889 EnComparator_0/XNOR_3/a_n57_n33# GND 0.01fF
+C1890 EnComparator_0/XNOR_3/a_n5_n29# GND 0.01fF
+C1891 EnComparator_0/XNOR_3/a_n5_n13# GND 0.01fF
+C1892 EnComparator_0/XNOR_3/xorout GND 0.31fF
+C1893 EnComparator_0/XNOR_3/3 GND 0.50fF
+C1894 EnComparator_0/XNOR_3/2 GND 0.11fF
+C1895 EnComparator_0/XNOR_3/1 GND 0.62fF
+C1896 EnComparator_0/XNOR_3/w_n20_n60# GND 0.64fF
+C1897 EnComparator_0/XNOR_3/w_78_n14# GND 0.45fF
+C1898 EnComparator_0/XNOR_3/w_32_n14# GND 0.64fF
+C1899 EnComparator_0/XNOR_3/w_n72_n14# GND 0.64fF
+C1900 EnComparator_0/XNOR_3/w_n20_6# GND 0.28fF
+C1901 EnComparator_0/nb0 GND 0.49fF
+C1902 EnComparator_0/NOT_0/w_n12_11# GND 0.44fF
+C1903 EnComparator_0/nb1 GND 0.12fF
+C1904 EnComparator_0/NOT_1/w_n12_11# GND 0.44fF
+C1905 EnComparator_0/XNOR_2/a_47_n33# GND 0.01fF
+C1906 EnComparator_0/XNOR_2/a_n57_n33# GND 0.01fF
+C1907 EnComparator_0/XNOR_2/a_n5_n29# GND 0.01fF
+C1908 EnComparator_0/XNOR_2/a_n5_n13# GND 0.01fF
+C1909 EnComparator_0/XNOR_2/xorout GND 0.31fF
+C1910 EnComparator_0/XNOR_2/3 GND 0.50fF
+C1911 EnComparator_0/XNOR_2/2 GND 0.11fF
+C1912 EnComparator_0/XNOR_2/1 GND 0.62fF
+C1913 EnComparator_0/XNOR_2/w_n20_n60# GND 0.64fF
+C1914 EnComparator_0/XNOR_2/w_78_n14# GND 0.45fF
+C1915 EnComparator_0/XNOR_2/w_32_n14# GND 0.64fF
+C1916 EnComparator_0/XNOR_2/w_n72_n14# GND 0.64fF
+C1917 EnComparator_0/XNOR_2/w_n20_6# GND 0.28fF
+C1918 EnComparator_0/XNOR_1/a_47_n33# GND 0.01fF
+C1919 EnComparator_0/XNOR_1/a_n57_n33# GND 0.01fF
+C1920 EnComparator_0/XNOR_1/a_n5_n29# GND 0.01fF
+C1921 EnComparator_0/XNOR_1/a_n5_n13# GND 0.01fF
+C1922 EnComparator_0/XNOR_1/xorout GND 0.31fF
+C1923 EnComparator_0/XNOR_1/3 GND 0.50fF
+C1924 EnComparator_0/XNOR_1/2 GND 0.11fF
+C1925 EnComparator_0/XNOR_1/1 GND 0.62fF
+C1926 EnComparator_0/XNOR_1/w_n20_n60# GND 0.64fF
+C1927 EnComparator_0/XNOR_1/w_78_n14# GND 0.45fF
+C1928 EnComparator_0/XNOR_1/w_32_n14# GND 0.64fF
+C1929 EnComparator_0/XNOR_1/w_n72_n14# GND 0.64fF
+C1930 EnComparator_0/XNOR_1/w_n20_6# GND 0.28fF
+C1931 EnComparator_0/XNOR_0/a_47_n33# GND 0.01fF
+C1932 EnComparator_0/XNOR_0/a_n57_n33# GND 0.01fF
+C1933 EnComparator_0/XNOR_0/a_n5_n29# GND 0.01fF
+C1934 EnComparator_0/XNOR_0/a_n5_n13# GND 0.01fF
+C1935 EnComparator_0/XNOR_0/xorout GND 0.31fF
+C1936 EnComparator_0/XNOR_0/3 GND 0.50fF
+C1937 EnComparator_0/XNOR_0/2 GND 0.11fF
+C1938 EnComparator_0/XNOR_0/1 GND 0.62fF
+C1939 EnComparator_0/XNOR_0/w_n20_n60# GND 0.64fF
+C1940 EnComparator_0/XNOR_0/w_78_n14# GND 0.45fF
+C1941 EnComparator_0/XNOR_0/w_32_n14# GND 0.64fF
+C1942 EnComparator_0/XNOR_0/w_n72_n14# GND 0.64fF
+C1943 EnComparator_0/XNOR_0/w_n20_6# GND 0.28fF
+C1944 EnComparator_0/Enable_0/AND_7/a_n13_n14# GND 0.01fF
+C1945 EnComparator_0/Enable_0/AND_7/nandout GND 0.19fF
+C1946 EnComparator_0/Enable_0/AND_6/a_n13_n14# GND 0.01fF
+C1947 EnComparator_0/Enable_0/AND_6/nandout GND 0.19fF
+C1948 EnComparator_0/Enable_0/AND_4/a_n13_n14# GND 0.01fF
+C1949 EnComparator_0/Enable_0/AND_4/nandout GND 0.19fF
+C1950 EnComparator_0/Enable_0/AND_5/a_n13_n14# GND 0.01fF
+C1951 EnComparator_0/Enable_0/AND_5/nandout GND 0.19fF
+C1952 EnComparator_0/Enable_0/AND_3/a_n13_n14# GND 0.01fF
+C1953 EnComparator_0/Ae0 GND 1.22fF
+C1954 EnComparator_0/Enable_0/AND_3/nandout GND 0.19fF
+C1955 EnComparator_0/Enable_0/AND_2/a_n13_n14# GND 0.01fF
+C1956 EnComparator_0/Ae1 GND 1.22fF
+C1957 EnComparator_0/Enable_0/AND_2/nandout GND 0.19fF
+C1958 EnComparator_0/Enable_0/AND_1/a_n13_n14# GND 0.01fF
+C1959 EnComparator_0/Ae2 GND 1.22fF
+C1960 EnComparator_0/Enable_0/AND_1/nandout GND 0.19fF
+C1961 EnComparator_0/Enable_0/AND_7/w_n23_1# GND 6.28fF
+C1962 EnComparator_0/Enable_0/AND_0/a_n13_n14# GND 0.01fF
+C1963 EnComparator_0/Ae3 GND 1.22fF
+C1964 EnComparator_0/Enable_0/AND_0/nandout GND 0.19fF
+C1965 D2 GND 4.34fF
+C1966 EnComparator_0/AND4_2/a_1_n20# GND 0.01fF
+C1967 EnComparator_0/AND4_2/a_n13_n20# GND 0.01fF
+C1968 EnComparator_0/AND4_2/a_n27_n20# GND 0.01fF
+C1969 EnComparator_0/l0 GND 0.66fF
+C1970 EnComparator_0/AND4_2/nandout GND 0.48fF
+C1971 EnComparator_0/eq1 GND 0.76fF
+C1972 EnComparator_0/AND4_2/w_35_2# GND 0.44fF
+C1973 EnComparator_0/AND4_2/w_n43_2# GND 1.45fF
+C1974 EnComparator_0/AND4_1/a_1_n20# GND 0.01fF
+C1975 EnComparator_0/AND4_1/a_n13_n20# GND 0.01fF
+C1976 EnComparator_0/AND4_1/a_n27_n20# GND 0.01fF
+C1977 X2 GND 0.36fF
+C1978 EnComparator_0/AND4_1/nandout GND 0.48fF
+C1979 EnComparator_0/eq0 GND 0.48fF
+C1980 EnComparator_0/AND4_1/w_35_2# GND 0.44fF
+C1981 EnComparator_0/AND4_1/w_n43_2# GND 1.45fF
+C1982 EnComparator_0/AND4_0/a_1_n20# GND 0.01fF
+C1983 EnComparator_0/AND4_0/a_n13_n20# GND 0.01fF
+C1984 EnComparator_0/AND4_0/a_n27_n20# GND 0.01fF
+C1985 EnComparator_0/AND4_0/nandout GND 0.48fF
+C1986 EnComparator_0/AND4_0/w_35_2# GND 0.44fF
+C1987 EnComparator_0/AND4_0/w_n43_2# GND 1.45fF
+C1988 EnComparator_0/AND_9/a_n13_n14# GND 0.01fF
+C1989 EnComparator_0/AND_9/nandout GND 0.19fF
+C1990 EnComparator_0/AND_9/w_n23_1# GND 0.79fF
+C1991 EnComparator_0/AND_8/a_n13_n14# GND 0.01fF
+C1992 EnComparator_0/g2 GND 0.10fF
+C1993 EnComparator_0/AND_8/nandout GND 0.19fF
+C1994 EnComparator_0/AND_8/w_n23_1# GND 0.79fF
+C1995 EnComparator_0/AND_7/a_n13_n14# GND 0.01fF
+C1996 EnComparator_0/AND_7/nandout GND 0.19fF
+C1997 EnComparator_0/AND_7/w_n23_1# GND 0.79fF
+C1998 EnComparator_0/AND_6/a_n13_n14# GND 0.01fF
+C1999 EnComparator_0/nab2 GND 0.32fF
+C2000 EnComparator_0/AND_6/nandout GND 0.19fF
+C2001 EnComparator_0/Be2 GND 1.14fF
+C2002 EnComparator_0/AND_6/w_n23_1# GND 0.79fF
+C2003 EnComparator_0/AND_5/a_n13_n14# GND 0.01fF
+C2004 EnComparator_0/nab1 GND 0.49fF
+C2005 EnComparator_0/AND_5/nandout GND 0.19fF
+C2006 EnComparator_0/AND_5/w_n23_1# GND 0.79fF
+C2007 EnComparator_0/AND_4/a_n13_n14# GND 0.01fF
+C2008 EnComparator_0/nab0 GND 0.49fF
+C2009 EnComparator_0/AND_4/nandout GND 0.19fF
+C2010 EnComparator_0/Be0 GND 1.19fF
+C2011 EnComparator_0/AND_4/w_n23_1# GND 0.79fF
+C2012 EnComparator_0/AND_3/a_n13_n14# GND 0.01fF
+C2013 EnComparator_0/g3 GND 0.94fF
+C2014 EnComparator_0/AND_3/nandout GND 0.19fF
+C2015 EnComparator_0/AND_3/w_n23_1# GND 0.79fF
+C2016 EnComparator_0/AND_2/a_n13_n14# GND 0.01fF
+C2017 EnComparator_0/nba2 GND 0.05fF
+C2018 EnComparator_0/AND_2/nandout GND 0.19fF
+C2019 EnComparator_0/AND_2/w_n23_1# GND 0.79fF
+C2020 EnComparator_0/AND_1/a_n13_n14# GND 0.01fF
+C2021 EnComparator_0/nba1 GND 0.49fF
+C2022 EnComparator_0/AND_1/nandout GND 0.19fF
+C2023 EnComparator_0/AND_1/w_n23_1# GND 0.79fF
+C2024 EnComparator_0/AND_0/a_n13_n14# GND 0.01fF
+C2025 EnComparator_0/nba0 GND 0.49fF
+C2026 EnComparator_0/AND_0/nandout GND 0.19fF
+C2027 EnComparator_0/AND_0/w_n23_1# GND 0.79fF
+C2028 EnComparator_0/na3 GND 0.55fF
+C2029 EnComparator_0/NOT_7/w_n12_11# GND 0.44fF
+C2030 EnComparator_0/AND3_1/a_1_n20# GND 0.01fF
+C2031 EnComparator_0/AND3_1/a_n13_n20# GND 0.01fF
+C2032 EnComparator_0/l1 GND 0.70fF
+C2033 EnComparator_0/AND3_1/nandout GND 0.44fF
+C2034 EnComparator_0/AND3_1/w_35_2# GND 0.50fF
+C2035 EnComparator_0/AND3_1/w_n29_2# GND 1.17fF
+C2036 EnComparator_0/na2 GND 0.48fF
+C2037 EnComparator_0/NOT_6/w_n12_11# GND 0.44fF
+C2038 X1 GND 0.85fF
+C2039 EnComparator_0/OR4_1/norout GND 0.48fF
+C2040 EnComparator_0/OR4_1/w_35_2# GND 0.44fF
+C2041 EnComparator_0/OR4_1/w_n43_2# GND 1.45fF
+C2042 EnComparator_0/AND3_0/a_1_n20# GND 0.01fF
+C2043 EnComparator_0/AND3_0/a_n13_n20# GND 0.01fF
+C2044 EnComparator_0/g1 GND 0.73fF
+C2045 EnComparator_0/AND3_0/nandout GND 0.44fF
+C2046 EnComparator_0/AND3_0/w_35_2# GND 0.50fF
+C2047 EnComparator_0/AND3_0/w_n29_2# GND 1.17fF
+C2048 EnComparator_0/na1 GND 0.43fF
+C2049 EnComparator_0/NOT_5/w_n12_11# GND 0.44fF
+C2050 EnComparator_0/OR4_0/norout GND 0.48fF
+C2051 EnComparator_0/g0 GND 0.68fF
+C2052 EnComparator_0/OR4_0/w_35_2# GND 0.44fF
+C2053 EnComparator_0/OR4_0/w_n43_2# GND 1.45fF
+C2054 Decoder_0/a_79_n14# GND 0.01fF
+C2055 Decoder_0/a_33_n14# GND 0.01fF
+C2056 Decoder_0/a_n13_n14# GND 0.01fF
+C2057 Decoder_0/a_n59_n14# GND 0.01fF
+C2058 Decoder_0/nandout0 GND 0.19fF
+C2059 Decoder_0/nandout1 GND 0.19fF
+C2060 Decoder_0/nandout2 GND 0.19fF
+C2061 Decoder_0/nandout3 GND 0.19fF
+C2062 Decoder_0/ns1 GND 1.16fF
+C2063 Decoder_0/ns0 GND 0.60fF
+C2064 S1 GND 0.78fF
+C2065 S0 GND 1.29fF
+C2066 Decoder_0/VDD GND 1.59fF
+C2067 Decoder_0/w_32_70# GND 0.46fF
+C2068 Decoder_0/w_n8_70# GND 0.46fF
+
+.tran 0.1n 400n
+
+.control
+run
+* set color0 = rgb:e/f/f
+* set color1 = black
+plot v(S0)+2 v(S1)
+plot v(A0) v(A1)+2 v(A2)+4 v(A3)+6
+plot v(B0) v(B1)+2 v(B2)+4 v(B3)+6 
+plot v(Y0) v(Y1)+2 v(Y2)+4 v(Y3)+6 v(C)+8
+plot v(Z0) v(Z1)+2 v(Z2)+4 v(Z3)+6 
+plot v(X1) v(X2)+2 v(X3)+4  
+* hardcopy out_alu.ps v(Z0) v(Z1)+2 v(Z2)+4 v(Z3)+6 v(X1)+10 v(X2)+12 v(X3)+14  v(Y0)+18 v(Y1)+20 v(Y2)+22 v(Y3)+24 
+
+* hardcopy in_alu.ps v(B0) v(B1)+2 v(B2)+4 v(B3)+6 v(A0)+10 v(A1)+12 v(A2)+14 v(A3)+16 v(S0)+20 v(S1)+22
+.endc
+.end

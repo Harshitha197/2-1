@@ -1,0 +1,10 @@
+.subckt decoder A0 A1 D0 D1 D2 D3 vdd gnd
+
+    X1 A0 w1 vdd gnd NOT
+    X2 A1 w2 vdd gnd NOT
+    X3 w1 w2 D0 vdd gnd AND
+    X4 w1 A1 D1 vdd gnd AND
+    X5 A0 w2 D2 vdd gnd AND
+    X6 A0 A1 D3 vdd gnd AND
+
+.ends decoder

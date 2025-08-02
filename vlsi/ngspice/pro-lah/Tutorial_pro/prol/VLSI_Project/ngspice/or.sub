@@ -1,0 +1,14 @@
+.subckt or A B out vdd gnd
+    m1 tempout A gnd gnd NMOS W={W_P} L={X} 
+    + AS={5*W_P*X} PS={10*X+2*W_P} AD={5*W_P*X} PD={10*X+2*W_P}
+    m2 tempout B gnd gnd NMOS W={W_P} L={X} 
+    + AS={5*W_P*X} PS={10*X+2*W_P} AD={5*W_P*X} PD={10*X+2*W_P}
+    mp1 x B vdd vdd PMOS W={W_P} L={X} 
+    + AS={5*W_P*X} PS={10*X+2*W_P} AD={5*W_P*X} PD={10*X+2*W_P}
+    mp2 tempout A x vdd PMOS W={W_P} L={X} 
+    + AS={5*W_P*X} PS={10*X+2*W_P} AD={5*W_P*X} PD={10*X+2*W_P}
+    mp3 out tempout vdd vdd PMOS W={W_P} L={X} 
+    + AS={5*W_P*X} PS={10*X+2*W_P} AD={5*W_P*X} PD={10*X+2*W_P}
+    m3 out tempout gnd gnd NMOS W={W_P} L={X} 
+    + AS={5*W_P*X} PS={10*X+2*W_P} AD={5*W_P*X} PD={10*X+2*W_P}
+.ends or

@@ -1,0 +1,89 @@
+magic
+tech scmos
+timestamp 1701296637
+<< polysilicon >>
+rect -63 -51 307 -49
+rect -51 -66 -49 -56
+rect -41 -66 -39 -51
+rect -5 -66 -3 -56
+rect 5 -66 7 -51
+rect 41 -66 43 -56
+rect 51 -66 53 -51
+rect 87 -66 89 -56
+rect 97 -66 99 -51
+rect 133 -66 135 -56
+rect 143 -66 145 -51
+rect 179 -66 181 -56
+rect 189 -66 191 -51
+rect 225 -66 227 -56
+rect 235 -66 237 -51
+rect 271 -66 273 -56
+rect 281 -66 283 -51
+rect -18 -107 -16 -83
+rect 28 -107 30 -83
+rect 74 -107 76 -83
+rect 120 -107 122 -83
+rect 166 -107 168 -83
+rect 212 -107 214 -83
+rect 258 -107 260 -83
+rect 304 -107 306 -83
+<< polycontact >>
+rect -19 -83 -15 -79
+rect 27 -83 31 -79
+rect 73 -83 77 -79
+rect 119 -83 123 -79
+rect 165 -83 169 -79
+rect 211 -83 215 -79
+rect 257 -83 261 -79
+rect 303 -83 307 -79
+use AND  AND_0
+timestamp 1699888350
+transform 1 0 -40 0 1 -80
+box -23 -21 23 18
+use AND  AND_1
+timestamp 1699888350
+transform 1 0 6 0 1 -80
+box -23 -21 23 18
+use AND  AND_2
+timestamp 1699888350
+transform 1 0 52 0 1 -80
+box -23 -21 23 18
+use AND  AND_3
+timestamp 1699888350
+transform 1 0 98 0 1 -80
+box -23 -21 23 18
+use AND  AND_4
+timestamp 1699888350
+transform 1 0 144 0 1 -80
+box -23 -21 23 18
+use AND  AND_5
+timestamp 1699888350
+transform 1 0 190 0 1 -80
+box -23 -21 23 18
+use AND  AND_6
+timestamp 1699888350
+transform 1 0 236 0 1 -80
+box -23 -21 23 18
+use AND  AND_7
+timestamp 1699888350
+transform 1 0 282 0 1 -80
+box -23 -21 23 18
+<< labels >>
+rlabel polysilicon -51 -51 -49 -49 1 E
+rlabel polysilicon -51 -58 -49 -56 1 A3
+rlabel polysilicon -5 -58 -3 -56 1 A2
+rlabel polysilicon 41 -58 43 -56 1 A1
+rlabel polysilicon 87 -58 89 -56 1 A0
+rlabel polysilicon 133 -58 135 -56 1 B3
+rlabel polysilicon 179 -58 181 -56 1 B2
+rlabel polysilicon 225 -58 227 -56 1 B1
+rlabel polysilicon 271 -58 273 -56 1 B0
+rlabel polysilicon -18 -107 -16 -105 1 AA3
+rlabel polysilicon 28 -107 30 -105 1 AA2
+rlabel polysilicon 74 -107 76 -105 1 AA1
+rlabel polysilicon 120 -107 122 -105 1 AA0
+rlabel polysilicon 166 -107 168 -105 1 BB3
+rlabel polysilicon 212 -107 214 -105 1 BB2
+rlabel polysilicon 258 -107 260 -105 1 BB1
+rlabel polysilicon 304 -107 306 -105 8 BB0
+<< end >>

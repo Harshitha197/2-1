@@ -1,0 +1,99 @@
+ALU CIRCUIT IMPLEMEMTATION
+
+.include TSMC_180nm.txt
+.include NAND.sub
+.include NAND3.sub
+.include NAND4.sub
+.include NOR.sub 
+.include NOR4.sub
+.include NOT.sub
+.include AND.sub
+.include AND3.sub
+.include AND4.sub
+.include OR.sub
+.include OR4.sub
+.include XOR.sub
+.include XNOR.sub
+.include decoder.sub
+.include enable.sub
+.include halfadder.sub
+.include fulladder.sub
+.include addersub.sub
+.include comparator.sub
+.include anding.sub
+
+.param SUPPLY = 1.8
+.param LAMBDA = 0.18u
+
+
+.param wn1 = {10*LAMBDA}
+.param wn2 = {10*LAMBDA}
+.param ln1 = {2*LAMBDA}
+.param ln2 = {2*LAMBDA}
+
+.param wp1 = wn1
+.param wp2 = wn1
+.param lp1 = {LAMBDA}
+.param lp2 = {LAMBDA}
+
+.global gnd
+
+Vdd vdd gnd 'SUPPLY'
+
+* V_in_s0 S0 gnd PULSE(0 1.8 200ns 100ps 100ps 200ns 400ns)
+* V_in_s1 S1 gnd PULSE(0 1.8 100ns 100ps 100ps 200ns 400ns)
+
+* V_in_a3 A3 gnd PULSE(1.8 0 0 100ps 100ps 200ns 400ns)
+* V_in_a2 A2 gnd PULSE(0 1.8 0 100ps 100ps 200ns 400ns)
+* V_in_a1 A1 gnd PULSE(0 1.8 0 100ps 100ps 200ns 400ns)
+* V_in_a0 A0 gnd PULSE(0 1.8 0 100ps 100ps 200ns 400ns)
+
+* V_in_b3 B3 gnd PULSE(0 1.8 0 100ps 100ps 50ns 100ns)
+* V_in_b2 B2 gnd PULSE(0 1.8 0 100ps 100ps 50ns 100ns)
+* V_in_b1 B1 gnd PULSE(0 1.8 0 100ps 100ps 50ns 100ns)
+* V_in_b0 B0 gnd PULSE(1.8 0 0 100ps 100ps 50ns 100ns)
+
+V_in_s0 S0 gnd PULSE(0 1.8 200ns 100ps 100ps 200ns 400ns)
+V_in_s1 S1 gnd PULSE(0 1.8 100ns 100ps 100ps 200ns 400ns)
+
+V_in_a3 A3 gnd PULSE(0 1.8 0 100ps 100ps 200ns 400ns)
+V_in_a2 A2 gnd PULSE(0 1.8 0 100ps 100ps 200ns 400ns)
+V_in_a1 A1 gnd PULSE(0 1.8 0 100ps 100ps 200ns 400ns)
+V_in_a0 A0 gnd PULSE(1.8 0 0 100ps 100ps 200ns 400ns)
+
+V_in_b3 B3 gnd PULSE(1.8 0 0 100ps 100ps 200ns 400ns)
+V_in_b2 B2 gnd PULSE(0 1.8 0 100ps 100ps 200ns 400ns)
+V_in_b1 B1 gnd PULSE(1.8 0 0 100ps 100ps 200ns 400ns)
+V_in_b0 B0 gnd PULSE(0 1.80 100ps 100ps 200ns 400ns)
+
+
+X1 S0 S1 D0 D1 D2 D3 vdd gnd decoder
+X2 D0 D1 D vdd gnd OR
+
+X3 A3 A2 A1 A0 B3 B2 B1 B0 D H3 H2 H1 H0 I3 I2 I1 I0 vdd gnd enable
+X4 D1 H3 H2 H1 H0 I3 I2 I1 I0 Y0 Y1 Y2 Y3 C vdd gnd addersub
+
+X5 A3 A2 A1 A0 B3 B2 B1 B0 D2 L3 L2 L1 L0 M3 M2 M1 M0 vdd gnd enable
+X6 L3 L2 L1 L0 M3 M2 M1 M0 X1 X2 X3 vdd gnd comparator
+
+X7 A3 A2 A1 A0 B3 B2 B1 B0 D3 N3 N2 N1 N0 O3 O2 O1 O0 vdd gnd enable
+X8 N3 N2 N1 N0 O3 O2 O1 O0 Z3 Z2 Z1 Z0 vdd gnd anding
+
+.tran 10n 400ns
+
+.control
+run
+plot v(S0)+2 v(S1)
+plot v(A3)+16 v(A2)+14 v(A1)+12 v(A0)+10 v(B3)+8 v(B2)+6 v(B1)+4 v(B0)+2
+* plot v(D) v(D1)+2 v(D0)
+* plot V(C)+22 v(X3)+20 v(X2)+18 v(X1)+16 v(Y3)+14 v(Y2)+12 v(Y1)+10 v(Y0)+8 v(Z3)+6 v(Z2)+4 v(Z1)+2 v(Z0)
+plot v(C)+8 v(Y3)+6 v(Y2)+4 v(Y1)+2 v(Y0)
+plot v(X3)+6 v(X2)+4 v(X1)+2 
+plot v(Z3)+6 v(Z2)+4 v(Z1)+2 v(Z0)
+* hardcopy Selectlines.ps v(S0) v(S1)
+* hardcopy Inputs_AB.ps v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0)
+* hardcopy image Outputs C X[3:1] Y[3:0] Z[3:0].ps V(C) v(X3) v(X2) v(X1) v(Y3) v(Y2) v(Y1) v(Y0) v(Z3) v(Z2) v(Z1) v(Z0)
+*  hardcopy Outputs_CY[3:0].ps v(C) v(Y3) v(Y2) v(Y1) v(Y0)
+* hardcopy image Outputs C Z[3:0].ps v(Z3) v(Z2) v(Z1) v(Z0)
+.end
+.endc

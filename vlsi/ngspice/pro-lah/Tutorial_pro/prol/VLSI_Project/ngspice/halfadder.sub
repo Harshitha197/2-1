@@ -1,0 +1,6 @@
+* .include and.sub
+* .include xor.sub
+.subckt halfadder A B sum carry in gnd
+    x1 A B carry in gnd and
+    x2 A B sum in gnd xor
+.ends xor

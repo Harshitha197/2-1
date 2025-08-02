@@ -1,0 +1,23 @@
+magic
+tech scmos
+timestamp 1701536189
+<< labels >>
+rlabel metal1 8 -10 9 -8 1 A0
+rlabel metal1 42 23 45 25 5 VDD
+rlabel metal1 103 -10 104 -8 1 B0
+rlabel metal1 197 -10 198 -8 1 A1
+rlabel metal1 286 -10 287 -8 1 B1
+rlabel metal1 356 -10 359 -8 1 B1out
+rlabel metal1 78 -10 81 -8 1 A0out
+rlabel metal1 173 -10 176 -8 1 B0out
+rlabel metal1 267 -10 270 -8 1 A1out
+rlabel metal1 -33 -11 -29 -9 3 S0
+rlabel metal1 -32 -75 -28 -73 3 S1
+rlabel metal1 -4 -31 -1 -29 1 gnd
+rlabel metal1 119 -11 120 -7 1 B0E
+rlabel metal1 213 -11 214 -7 1 A1E
+rlabel metal1 302 -11 303 -7 1 B1E
+rlabel metal1 -10 -12 -7 -10 1 nS0
+rlabel metal1 -9 -76 -6 -74 1 nS1
+rlabel metal1 23 -11 25 -8 1 A0E
+<< end >>

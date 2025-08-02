@@ -1,0 +1,6 @@
+.subckt AND VA VB Vout vdd gnd
+
+    X1 VA VB Vp vdd gnd NAND
+    X2 Vp Vout vdd gnd NOT
+
+.ends AND

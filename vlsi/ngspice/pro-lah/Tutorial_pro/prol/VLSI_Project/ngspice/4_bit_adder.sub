@@ -1,0 +1,8 @@
+* .include halfadder.sub
+* .include fulladder.sub
+.subckt 4_bit_adder A0 A1 A2 A3 B0 B1 B2 B3 carry s3 s2 s1 s0 vdd gnd
+    xha1 A0 B0 s0 c1 vdd gnd halfadder
+    xfa1 A1 B1 c1 s1 c2 vdd gnd fulladder
+    xfa2 A2 B2 c2 s2 c3 vdd gnd fulladder
+    xfa3 A3 B3 c3 s3 carry vdd gnd fulladder
+.ends 4_bit_adder

@@ -1,0 +1,52 @@
+*2021102038
+*creating interconnection of elements(Net_List)
+*including file
+.include 22nm_MGK.pm
+*giving input
+.param SUPPLY = 1 
+*declaring technology node
+.param X = 22n
+.include halfadder.sub
+.include or.sub
+.include and.sub
+.include fulladder.sub
+
+* .include halfadder.sub
+.include xor.sub
+.include nand.sub
+.include four_bit_adder.sub
+.include 4_4_multiplier.sub
+* .include nand.sub
+ *intiating transisor sizing
+ *width of NMOS 
+.param W_N =  {2*X}
+ 
+ *width of PMOS 1
+.param W_P =  {2*X}
+
+ *declaring variable globally 
+ .global in gnd
+
+*creating voltage source
+VDS in gnd 'SUPPLY'
+va A0 gnd pulse 0 1 0ns 100ps 100ps 10ns 20ns
+vb A1 gnd pulse 0 1 0ns 100ps 100ps 10ns 20ns
+vc A2 gnd pulse 0 1 0ns 100ps 100ps 10ns 20ns
+vd A3 gnd pulse 0 1 0ns 100ps 100ps 10ns 20ns
+ve B0 gnd pulse 0 1 0ns 100ps 100ps 10ns 20ns
+vf B1 gnd pulse 0 1 0ns 100ps 100ps 10ns 20ns
+vg B2 gnd pulse 0 1 0ns 100ps 100ps 10ns 20ns
+vh B3 gnd pulse 0 1 0ns 100ps 100ps 10ns 20ns
+
+x1 A0 A1 A2 A3 B0 B1 B2 B3 P7 P6 P5 P4 P3 P2 P1 P0 vdd gnd 4_4_multiplier
+
+.tran 1n 120n
+
+ 
+.control
+run
+
+tran 1n 120n
+plot v(P7) v(P6)+2 v(P5)+4 v(P4)+6 v(P3)+8 v(P2)+10 v(P1)+12 v(P0)+14
+.endc
+.end

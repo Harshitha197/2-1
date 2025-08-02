@@ -1,0 +1,5 @@
+.subckt fulladder A B Cin sum carry in gnd
+    x1 A B temp c1 in gnd halfadder
+    x2 temp Cin sum c2 in gnd halfadder
+    x3 c2 c1 carry in gnd or
+.ends fulladder

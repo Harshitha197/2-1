@@ -1,0 +1,94 @@
+timestamp 1701523059
+version 8.3
+tech scmos
+style TSMC0.18um(tsmc18)from:t11b
+scale 1000 1 9
+resistclasses 6700 7500 929000 929000 1 7700 7700 80 80 80 70 70 40
+use XOR XOR_3 0 1 80 -1 0 71
+use XOR XOR_2 0 1 79 -1 0 227
+use XOR XOR_1 0 1 78 -1 0 386
+use XOR XOR_0 0 1 79 -1 0 548
+use fulladder fulladder_0 1 0 451 0 1 611
+use fulladder fulladder_1 1 0 457 0 1 356
+use fulladder fulladder_2 1 0 456 0 1 102
+use fulladder fulladder_3 1 0 456 0 1 -153
+use enable enable_1 0 1 -522 -1 0 679
+node "m1_61_n11#" 7 4477.67 61 -11 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 45 30 1901 798 0 0 0 0 0 0 0 0
+node "m1_60_148#" 6 3366.91 60 148 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 40 26 1311 604 0 0 0 0 0 0 0 0
+node "m1_59_308#" 7 4072.33 59 308 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 30 22 1458 732 0 0 0 0 0 0 0 0
+node "m1_60_469#" 9 5045.15 60 469 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 33 24 1921 908 0 0 0 0 0 0 0 0
+node "a_n505_n43#" 1638 4154.51 -505 -43 p 0 0 0 0 0 0 0 0 0 0 1854 1262 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_n505_46#" 2679 8074.73 -505 46 p 0 0 0 0 0 0 0 0 0 0 3898 2336 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_n506_140#" 1525 3980.17 -506 140 p 0 0 0 0 0 0 0 0 0 0 1799 1200 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_n505_235#" 2741 7144.21 -505 235 p 0 0 0 0 0 0 0 0 0 0 3234 2152 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_n506_330#" 1560 4056.49 -506 330 p 0 0 0 0 0 0 0 0 0 0 1831 1224 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_n507_419#" 2644 6379.41 -507 419 p 0 0 0 0 0 0 0 0 0 0 2786 1962 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_n508_513#" 1643 4294.49 -508 513 p 0 0 0 0 0 0 0 0 0 0 1943 1294 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_n511_608#" 1858 7203.95 -511 608 p 0 0 0 0 0 0 0 0 0 0 3851 1936 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+subcap "a_n505_n43#" -4042.11
+cap "enable_1/VDD" "enable_1/VDD" 77.0985
+cap "enable_1/w_707_0#" "enable_1/VDD" 7.03
+subcap "a_n505_46#" -7982.23
+cap "enable_1/VDD" "enable_1/VDD" 77.0985
+cap "enable_1/VDD" "enable_1/w_618_0#" 26.935
+cap "enable_1/VDD" "enable_1/w_618_0#" -3.006
+cap "a_n505_n43#" "XOR_3/GND" 63.459
+subcap "a_n506_140#" -3887.68
+cap "enable_1/VDD" "enable_1/VDD" 77.0985
+cap "enable_1/VDD" "enable_1/w_524_0#" -3.006
+cap "enable_1/VDD" "enable_1/w_524_0#" 26.935
+cap "a_n506_140#" "XOR_2/GND" 49.8195
+subcap "m1_60_148#" -2551.4
+subcap "a_n505_235#" -6527.55
+cap "enable_1/VDD" "enable_1/w_429_0#" 26.935
+cap "enable_1/VDD" "enable_1/w_429_0#" -3.006
+cap "enable_1/VDD" "enable_1/VDD" 77.0985
+cap "XOR_2/B" "XOR_2/GND" 49.8195
+subcap "m1_59_308#" -3290.4
+subcap "a_n506_330#" -3944.09
+subcap "a_n507_419#" -6345.48
+cap "enable_1/w_245_0#" "enable_1/VDD" -2.004
+cap "enable_1/w_334_0#" "enable_1/VDD" 7.03
+cap "enable_1/VDD" "enable_1/VDD" 90.738
+cap "enable_1/VDD" "enable_1/VDD" 76.572
+cap "enable_1/w_245_0#" "enable_1/VDD" 24.89
+cap "a_n506_330#" "XOR_1/GND" 63.459
+subcap "a_n507_419#" -6358.28
+subcap "a_n508_513#" -4195.76
+cap "enable_1/VDD" "enable_1/VDD" 90.738
+cap "enable_1/VDD" "enable_1/w_151_0#" -3.006
+cap "enable_1/VDD" "enable_1/w_151_0#" 26.935
+cap "enable_1/VDD" "enable_1/w_245_0#" -1.002
+cap "enable_1/VDD" "enable_1/VDD" 62.406
+cap "enable_1/VDD" "enable_1/w_245_0#" 22.845
+subcap "m1_60_469#" -4254.73
+subcap "a_n508_513#" -4401.74
+subcap "a_n511_608#" -7058.84
+cap "enable_1/VDD" "enable_1/VDD" 90.738
+cap "enable_1/w_56_0#" "enable_1/VDD" 26.935
+cap "enable_1/w_56_0#" "enable_1/VDD" -3.006
+cap "XOR_0/GND" "a_n508_513#" 63.459
+merge "fulladder_0/a_n115_86#" "XOR_0/B" -1049.74 0 0 0 0 0 0 0 0 0 0 -414 -334 0 0 -32 -24 0 0 0 0 0 0 0 0 0 0
+merge "XOR_0/B" "fulladder_1/a_n115_86#"
+merge "fulladder_1/a_n115_86#" "XOR_1/B"
+merge "XOR_1/B" "XOR_2/B"
+merge "XOR_2/B" "XOR_3/B"
+merge "XOR_3/B" "enable_1/VDD"
+merge "enable_1/VDD" "a_n505_n43#"
+merge "a_n505_n43#" "fulladder_3/a_n115_86#"
+merge "fulladder_3/a_n115_86#" "a_n505_46#"
+merge "a_n505_46#" "a_n506_140#"
+merge "a_n506_140#" "fulladder_2/a_n115_86#"
+merge "fulladder_2/a_n115_86#" "a_n505_235#"
+merge "a_n505_235#" "a_n507_419#"
+merge "a_n507_419#" "a_n506_330#"
+merge "a_n506_330#" "a_n508_513#"
+merge "a_n508_513#" "a_n511_608#"
+merge "XOR_3/Y" "fulladder_3/a_n48_n94#" -67.578 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -8 20 -12 0 0 0 0 0 0 0 0
+merge "fulladder_3/a_n48_n94#" "m1_61_n11#"
+merge "fulladder_1/a_n48_n94#" "XOR_1/Y" -74.94 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -8 40 -10 0 0 0 0 0 0 0 0
+merge "XOR_1/Y" "m1_59_308#"
+merge "fulladder_2/a_n48_n94#" "XOR_2/Y" -65.2695 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -8 35 -12 0 0 0 0 0 0 0 0
+merge "XOR_2/Y" "m1_60_148#"
+merge "fulladder_0/a_n48_n94#" "XOR_0/Y" -60.216 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -8 0 -10 0 0 0 0 0 0 0 0
+merge "XOR_0/Y" "m1_60_469#"

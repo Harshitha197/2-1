@@ -1,0 +1,8 @@
+.subckt XOR VA VB Vout vdd gnd
+
+    X1 VA VB Vp1 vdd gnd NAND
+    X2 VA Vp1 Vp2 vdd gnd NAND
+    X3 VB Vp1 Vp3 vdd gnd NAND
+    X4 Vp2 Vp3 Vout vdd gnd NAND
+
+.ends XOR

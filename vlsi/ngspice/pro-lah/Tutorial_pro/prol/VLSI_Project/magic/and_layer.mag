@@ -1,0 +1,82 @@
+magic
+tech scmos
+timestamp 1669620947
+<< nwell >>
+rect -13 19 23 39
+rect -7 -40 33 -20
+<< polysilicon >>
+rect -81 45 27 47
+rect -81 19 -79 45
+rect 25 40 27 45
+rect 33 40 35 55
+rect -107 17 -79 19
+rect -107 13 -53 15
+rect -107 6 -79 8
+rect -107 -2 -84 0
+rect -86 -15 -84 -2
+rect -81 -10 -79 6
+rect -47 -5 -45 1
+rect 33 -5 35 0
+rect -47 -7 41 -5
+rect -81 -12 -47 -10
+rect -86 -17 -57 -15
+rect -59 -64 -57 -17
+rect -49 -19 -47 -12
+rect -41 -19 -39 -7
+rect 39 -19 41 -7
+rect 31 -64 33 -58
+rect -59 -66 33 -64
+<< metal1 >>
+rect -82 44 -66 48
+rect -52 45 -42 47
+rect 81 44 85 55
+rect -82 -11 -78 44
+rect 80 11 109 14
+rect 4 -8 17 -4
+rect 84 -8 104 -4
+rect -82 -15 -60 -11
+rect 86 -48 94 -45
+rect 90 -53 94 -48
+rect 100 -63 104 -8
+rect 10 -67 23 -63
+rect 90 -67 104 -63
+rect 92 -75 96 -67
+<< metal2 >>
+rect 4 11 9 15
+rect 5 7 90 11
+rect 86 3 109 7
+rect 10 -48 109 -44
+rect 94 -57 109 -53
+<< m2contact >>
+rect 0 11 4 15
+rect 6 -48 10 -44
+rect 90 -57 94 -53
+use and  and_3
+timestamp 1668441579
+transform 1 0 97 0 1 -33
+box -81 -34 -1 22
+use and  and_2
+timestamp 1668441579
+transform 1 0 17 0 1 -33
+box -81 -34 -1 22
+use and  and_1
+timestamp 1668441579
+transform 1 0 91 0 1 26
+box -81 -34 -1 22
+use and  and_0
+timestamp 1668441579
+transform 1 0 11 0 1 26
+box -81 -34 -1 22
+<< labels >>
+rlabel polysilicon -106 18 -106 18 3 A3
+rlabel polysilicon -106 14 -106 14 3 A2
+rlabel polysilicon -106 7 -106 7 3 A1
+rlabel polysilicon -105 -1 -105 -1 3 A0
+rlabel metal1 106 11 109 14 7 a3b
+rlabel metal2 105 3 109 7 7 a2b
+rlabel metal2 106 -47 106 -47 7 a1b
+rlabel metal2 107 -55 107 -55 7 a0b
+rlabel metal1 81 51 85 55 5 VDD
+rlabel metal1 92 -75 96 -71 1 GND
+rlabel polysilicon 33 53 35 55 5 B
+<< end >>

@@ -1,0 +1,157 @@
+* SPICE3 file created from ANDgate5.ext - technology: scmos
+
+.include TSMC_180nm.txt
+.option scale=0.09u
+
+
+
+.param SUPPLY = 1.8
+.param LAMBDA = 0.18u
+
+.param wn1 = {10*LAMBDA}
+.param wn2 = {10*LAMBDA}
+.param ln1 = {2*LAMBDA}
+.param ln2 = {2*LAMBDA}
+
+.param wp1 = wn1
+.param wp2 = wn1
+.param lp1 = {LAMBDA}
+.param lp2 = {LAMBDA}
+
+.global gnd
+
+Vdd vdd gnd 'SUPPLY'
+V_in_a A gnd PULSE(0 1.8 0ns 100ps 100ps 10ns 20ns) 
+V_in_b B gnd PULSE(0 1.8 0ns 100ps 100ps 20ns 40ns)
+V_in_c C gnd PULSE(0 1.8 0ns 100ps 100ps 30ns 50ns)
+V_in_d D gnd PULSE(0 1.8 0ns 100ps 100ps 35ns 55ns)
+V_in_e E gnd PULSE(0 1.8 0ns 100ps 100ps 45ns 65ns)
+* V_in_out out gnd PULSE(0 1.8 0ns 100ps 100ps 45ns 65ns)
+
+M1000 a_n19_20# E vdd w_n34_12# CMOSP w=6 l=2
++  ad=174 pd=94 as=273 ps=138
+M1001 vdd D a_n19_20# w_n34_12# CMOSP w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1002 vdd B a_n19_20# w_n34_12# CMOSP w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1003 a_7_n19# C a_n8_n19# Gnd CMOSN w=6 l=2
++  ad=72 pd=36 as=78 ps=38
+M1004 a_21_n19# D a_7_n19# Gnd CMOSN w=6 l=2
++  ad=90 pd=42 as=0 ps=0
+M1005 out a_n19_20# gnd Gnd CMOSN w=5 l=2
++  ad=50 pd=30 as=93 ps=56
+M1006 a_n19_n19# A gnd Gnd CMOSN w=6 l=2
++  ad=54 pd=30 as=0 ps=0
+M1007 a_n8_n19# B a_n19_n19# Gnd CMOSN w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1008 a_n19_20# E a_21_n19# Gnd CMOSN w=6 l=2
++  ad=54 pd=30 as=0 ps=0
+M1009 a_n19_20# A vdd w_n34_12# CMOSP w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1010 a_n19_20# C vdd w_n34_12# CMOSP w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1011 out a_n19_20# vdd w_60_12# CMOSP w=7 l=2
++  ad=70 pd=34 as=0 ps=0
+C0 C w_n34_12# 0.08fF
+C1 D w_n34_12# 0.08fF
+C2 vdd w_n34_12# 0.13fF
+C3 w_60_12# vdd 0.06fF
+C4 B w_n34_12# 0.08fF
+C5 E w_n34_12# 0.08fF
+C6 a_7_n19# gnd 0.03fF
+C7 a_n19_20# C 0.16fF
+C8 a_n19_n19# gnd 0.05fF
+C9 a_n19_20# D 0.16fF
+C10 gnd a_21_n19# 0.03fF
+C11 a_n19_20# vdd 0.09fF
+C12 a_n19_20# B 0.14fF
+C13 gnd a_n19_20# 0.02fF
+C14 C D 0.05fF
+C15 w_60_12# out 0.03fF
+C16 A B 0.10fF
+C17 a_n19_20# E 0.20fF
+C18 B C 0.03fF
+C19 gnd a_n8_n19# 0.03fF
+C20 a_n19_20# w_n34_12# 0.08fF
+C21 a_n19_20# w_60_12# 0.07fF
+C22 A w_n34_12# 0.08fF
+C23 a_n19_n19# Gnd 0.00fF
+C24 gnd Gnd 0.43fF
+C25 out Gnd 0.09fF
+C26 vdd Gnd 0.16fF
+C27 a_n19_20# Gnd 0.26fF
+C28 E Gnd 0.24fF
+C29 D Gnd 0.24fF
+C30 C Gnd 0.24fF
+C31 B Gnd 0.24fF
+C32 A Gnd 0.24fF
+C33 w_60_12# Gnd 0.78fF
+C34 w_n34_12# Gnd 1.77fF
+
+
+.tran 0.1n 100n 
+
+.measure tran trise1 
++ TRIG v(A) VAL = 'SUPPLY/2' RISE = 1
++ TARG v(out) VAL = 'SUPPLY/2' FALL = 1 
+
+.measure tran tfall1 
++ TRIG v(A) VAL = 'SUPPLY/2' FALL = 1 
++ TARG v(out) VAL = 'SUPPLY/2' RISE = 1
+
+.measure tran tpd1 param = '(trise1 + tfall1)/2' goal = 0
+
+
+.measure tran trise2
++ TRIG v(B) VAL = 'SUPPLY/2' RISE = 1
++ TARG v(out) VAL = 'SUPPLY/2' FALL = 1 
+
+.measure tran tfall2
++ TRIG v(B) VAL = 'SUPPLY/2' FALL = 1 
++ TARG v(out) VAL = 'SUPPLY/2' RISE = 1
+
+.measure tran tpd2 param = '(trise2 + tfall2)/2' goal = 0
+
+
+
+.measure tran trise3
++ TRIG v(C) VAL = 'SUPPLY/2' RISE = 1
++ TARG v(out) VAL = 'SUPPLY/2' FALL = 1 
+
+.measure tran tfall3
++ TRIG v(C) VAL = 'SUPPLY/2' FALL = 1 
++ TARG v(out) VAL = 'SUPPLY/2' RISE = 1
+
+.measure tran tpd3 param = '(trise3 + tfall3)/2' goal = 0
+
+
+.measure tran trise4
++ TRIG v(D) VAL = 'SUPPLY/2' RISE = 1
++ TARG v(out) VAL = 'SUPPLY/2' FALL = 1 
+
+.measure tran tfall4
++ TRIG v(D) VAL = 'SUPPLY/2' FALL = 1 
++ TARG v(out) VAL = 'SUPPLY/2' RISE = 1
+
+.measure tran tpd4 param = '(trise4 + tfall4)/2' goal = 0
+
+
+
+.measure tran trise5
++ TRIG v(E) VAL = 'SUPPLY/2' RISE = 1
++ TARG v(out) VAL = 'SUPPLY/2' FALL = 1 
+
+.measure tran tfall5
++ TRIG v(E) VAL = 'SUPPLY/2' FALL = 1 
++ TARG v(out) VAL = 'SUPPLY/2' RISE = 1
+
+.measure tran tpd5 param = '(trise5 + tfall5)/2' goal = 0
+
+
+.measure tran tpd_all param = '(tpd1+tpd2+tpd3+tpd4+tpd5)/5' goal = 0
+.control
+run
+plot v(out)+10 v(A)+8 v(B)+6 v(C)+4 v(B)+2 v(A)
+hardcopy inputoutput.ps v(out)+10 v(A)+8 v(B)+6 v(C)+4 v(B)+2 v(A)
+.endc
+.end

@@ -1,0 +1,26 @@
+magic
+tech scmos
+timestamp 1701548155
+use OR2  OR2_1
+timestamp 1700562273
+transform 1 0 421 0 1 -39
+box -9 -10 60 0
+use AND2  AND2_2
+timestamp 1701545150
+transform 1 0 84 0 1 -66
+box 0 0 102 56
+use AND2  AND2_3
+timestamp 1701545150
+transform 1 0 245 0 1 -67
+box 0 0 102 56
+use XOR  XOR_1
+timestamp 1699194308
+transform 1 0 358 0 1 71
+box -72 -78 72 33
+use XOR  XOR_0
+timestamp 1699194308
+transform 1 0 72 0 1 78
+box -72 -78 72 33
+<< labels >>
+rlabel polysilicon 52 -83 58 -81 1 D1
+<< end >>

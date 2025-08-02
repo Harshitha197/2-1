@@ -1,0 +1,49 @@
+.include NOT.sub
+.include XOR.sub
+.include OR.sub
+.include AND.sub
+.include NAND.sub
+.include NOR.sub
+.include FA.sub
+.include HA.sub
+.include TSMC_180nm.txt
+
+
+.param SUPPLY = 1.8
+.param LAMBDA = 0.18u
+
+.param wn1 = {10*LAMBDA}
+.param wn2 = {10*LAMBDA}
+.param ln1 = {2*LAMBDA}
+.param ln2 = {2*LAMBDA}
+
+.param wp1 = wn1
+.param wp2 = wn1
+.param lp1 = {LAMBDA}
+.param lp2 = {LAMBDA}
+
+.global gnd
+
+Vdd vdd gnd 'SUPPLY'
+
+V_in_a3 A3 gnd PULSE(0 1.8 0ns 100ps 100ps 10ns 30ns)
+V_in_a2 A2 gnd PULSE(0 1.8 0ns 100ps 100ps 15ns 40ns)
+V_in_a1 A1 gnd PULSE(0 1.8 0ns 100ps 100ps 20ns 50ns)
+V_in_a0 A0 gnd PULSE(0 1.8 0ns 100ps 100ps 20ns 40ns)
+
+X1 A3 A0 w1 VDD GND XOR
+X2 A3 A1 w2 VDD GND XOR
+X3 A3 A2 w3 VDD GND XOR
+X4 0 w1 A3 Y0 c0 VDD GND FA
+X5 0 w2 c0 Y1 c1 VDD GND FA
+X6 0 w3 c1 Y2 Y3 VDD GND FA
+
+.tran 10ps 100n
+
+.control
+run
+plot V(Y3)+6 V(Y2)+4 V(Y1)+2 V(Y0)
+plot V(A3)+6 V(A2)+4 V(A1)+2 V(A0) 
+hardcopy output.ps V(Y3)+6 V(Y2)+4 V(Y1)+2 V(Y0)
+hardcopy output.ps V(A3)+6 V(A2)+4 V(A1)+2 V(A0)
+.endc

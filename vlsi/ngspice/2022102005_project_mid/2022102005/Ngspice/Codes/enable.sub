@@ -1,0 +1,12 @@
+.subckt enable A3 A2 A1 A0 B3 B2 B1 B0 E P3 P2 P1 P0 Q3 Q2 Q1 Q0 vdd gnd
+
+    X1 A3 E P3 vdd gnd AND
+    X2 A2 E P2 vdd gnd AND
+    X3 A1 E P1 vdd gnd AND
+    X4 A0 E P0 vdd gnd AND
+    X5 B3 E Q3 vdd gnd AND
+    X6 B2 E Q2 vdd gnd AND 
+    X7 B1 E Q1 vdd gnd AND
+    X8 B0 E Q0 vdd gnd AND
+
+.ends enable

@@ -1,0 +1,54 @@
+magic
+tech scmos
+timestamp 1701546988
+<< polysilicon >>
+rect 248 -1 251 36
+rect 320 16 325 37
+rect 265 15 325 16
+rect 263 13 325 15
+rect 469 18 473 36
+rect 548 20 552 39
+rect 469 13 501 18
+rect 515 17 552 20
+rect 697 17 700 38
+rect 263 -1 267 13
+rect 499 -1 502 13
+rect 515 -2 519 17
+rect 697 12 785 17
+rect 811 14 815 37
+rect 780 9 785 12
+rect 796 10 815 14
+rect 925 15 929 36
+rect 781 -6 785 9
+rect 797 -6 801 10
+rect 925 9 973 15
+rect 1039 10 1043 37
+rect 970 -9 975 9
+rect 986 8 1044 10
+rect 986 -8 991 8
+<< metal1 >>
+rect 313 -31 381 -26
+rect 564 -31 632 -26
+rect 847 -36 915 -31
+rect 1037 -39 1105 -34
+use Enable  Enable_0
+timestamp 1701545949
+transform 1 0 168 0 1 30
+box 0 0 894 58
+use AND2  AND2_0
+timestamp 1701545150
+transform 1 0 219 0 1 -50
+box 0 0 102 56
+use AND2  AND2_2
+timestamp 1701545150
+transform 1 0 753 0 1 -55
+box 0 0 102 56
+use AND2  AND2_3
+timestamp 1701545150
+transform 1 0 943 0 1 -57
+box 0 0 102 56
+use AND2  AND2_1
+timestamp 1701545150
+transform 1 0 471 0 1 -50
+box 0 0 102 56
+<< end >>
